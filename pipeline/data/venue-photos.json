@@ -1457,6 +1457,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Dawna Pralnia Loft Design|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/dawna-pralnia-loft-design-wroclaw.jpg",
+  "ratio": 1.333,
+  "author": "Olgierd Rudak",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dawna_Pralnia_Loft_Design_Wroc%C5%82aw_Poland_(2026-11-01)_1.jpg",
+  "auto": "venue"
+ },
  "Dereniowa 11|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/dereniowa-11-warszawa.jpg",
   "ratio": 1.631,
@@ -9241,6 +9249,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Drzwi_do_Teatru_BARAKAH_w_Krakowie.jpg",
   "auto": "venue"
  },
+ "Teatr Bez Rzędów|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Teatr Cortiqué Anny Niedźwiedź|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -9907,6 +9923,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Wiejska 22u/9|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
  "Wilcza 31/4A|Warszawa": {
