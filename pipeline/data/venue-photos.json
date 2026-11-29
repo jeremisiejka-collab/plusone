@@ -5717,6 +5717,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Moje Miasto Bydgoszcz|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Molo Gdynia Orlowo|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/molo-gdynia-orlowo-gdynia.jpg",
   "ratio": 1.333,
@@ -6420,6 +6428,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Open Gallery Monika Krupowicz|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
+ },
  "Opera Krakowska|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/opera-krakowska-krakow.jpg",
   "ratio": 1.858,
@@ -6451,6 +6467,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
+ },
+ "Opera na Zamku|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/opera-na-zamku-szczecin.jpg",
+  "ratio": 1.499,
+  "author": "Opera na Zamku 1",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_-_skrzyd%C5%82o_po%C5%82udniowe_Zamku_Ksi%C4%85%C5%BC%C4%85t_Pomorskich.jpg",
+  "auto": "venue"
  },
  "Opolska 22|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/opolska-22-katowice.jpg",
@@ -7229,6 +7253,14 @@
   "author": "Szymon Staniec",
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
+ "Policka 3|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
  "Politechnika Wrocławska|Wrocław": {
