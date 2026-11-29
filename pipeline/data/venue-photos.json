@@ -1630,6 +1630,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Dom Sąsiedzki ul. Bukowa 2a|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
  "Dom Słowian|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -2393,6 +2401,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Galeria_Handlowa_Turzyn_(2).jpg",
   "auto": "venue"
+ },
+ "Galeria U Jezuitów|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
  },
  "Galeria Świdnicka|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
@@ -8680,6 +8696,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Sroda Slaska|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/sroda-slaska-wroclaw.jpg",
+  "ratio": 1.66,
+  "author": "Beata Zdyb",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Sroda_Slaska_Rynek.jpg",
+  "auto": "venue"
+ },
  "Stacja Dialog - Kawiarnia|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -8934,6 +8958,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Stary Rynek 56|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/stary-rynek-56-poznan.jpg",
+  "ratio": 1.433,
+  "author": "Historia3012",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stary_Rynek_Pozna%C5%84.jpg",
+  "auto": "venue"
  },
  "Stary Rynek 6|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/stary-rynek-6-poznan.jpg",
@@ -9953,6 +9985,14 @@
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
+ },
+ "Unii Lubelskiej 3|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/unii-lubelskiej-3-poznan.jpg",
+  "ratio": 1.333,
+  "author": "MOs810",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Unii_Lubelskiej_Tram_Loop_in_Poznan_(3).jpg",
+  "auto": "venue"
  },
  "Unity Centre|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/unity-centre-krakow.jpg",
@@ -11188,6 +11228,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:%C5%9Al%C4%85ska_Street_in_Szczecin,_2021.jpg",
   "auto": "venue"
+ },
+ "Śniadeckich 12b|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
  },
  "Św. Marcin 80/82|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/sw-marcin-80-82-poznan.jpg",
