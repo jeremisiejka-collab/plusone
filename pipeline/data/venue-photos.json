@@ -480,6 +480,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Baza Pub|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Bazar \"Namysłowska\"|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -919,6 +927,14 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
+ },
+ "Centrum Edukacji Przyrodniczej UJ|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/centrum-edukacji-przyrodniczej-uj-krakow.jpg",
+  "ratio": 1.778,
+  "author": "Slawojar2",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nature_Education_Centre,_Jagiellonian_University_-_building.jpg",
+  "auto": "venue"
  },
  "Centrum Handlowe Auchan Bydgoszcz|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
@@ -1464,6 +1480,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Dobra 42|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Dobra 490|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
@@ -5273,6 +5298,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rynek_Nowego_Miasta_w_Warszawie_2016.jpg",
   "auto": "venue"
  },
+ "Mickiewicza 21|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/mickiewicza-21-warszawa.jpg",
+  "ratio": 0.631,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Pomnik_Adama_Mickiewicza_w_Warszawie_2019c.jpg",
+  "auto": "venue"
+ },
  "Mickiewicza 3/111|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
   "ratio": 0.667,
@@ -5472,6 +5505,14 @@
   "author": "Kapitel",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Plac_Mariacki_szkola.jpg",
+  "auto": "venue"
+ },
+ "Morskie Oko 2|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/morskie-oko-2-warszawa.jpg",
+  "ratio": 1.994,
+  "author": "No machine-readable author provided. Tomasz O. assumed (based on copyright claim",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Przelecz_pod_chlopkiem.jpg",
   "auto": "venue"
  },
  "Mostowa 2|Kraków": {
@@ -6184,6 +6225,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wn%C4%99trze_Starej_Cegielni_Fabianowo,_Pozna%C5%84.jpg",
   "auto": "venue"
  },
+ "Osiedle Jazdów w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/osiedle-jazdow-w-warszawie-warszawa.jpg",
+  "ratio": 1.407,
+  "author": "Nieznany/unknown",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Budowa_domk%C3%B3w_fi%C5%84skich_Warszawa_marzec_1945.jpg",
+  "auto": "venue"
+ },
  "Osiedle Przyjaźni 136|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -6438,6 +6487,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
+ },
+ "Park Kombatantów w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/park-kombatantow-w-warszawie-warszawa.jpg",
+  "ratio": 1.499,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Park_Kombatant%C3%B3w_w_Warszawie_2019a.jpg",
+  "auto": "venue"
  },
  "Park Mogilno|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
@@ -6801,6 +6858,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Osiedle_Podborzanska_(5).jpg",
   "auto": "venue"
  },
+ "Podgórska 34|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Podlaska Adamczycha|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/podlaska-adamczycha-bialystok.jpg",
   "ratio": 1.501,
@@ -6960,6 +7025,15 @@
   "license": "CC BY 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Budynek_przy_ul._Nowolipki_2a_w_Warszawie_2025.jpg",
   "auto": "venue"
+ },
+ "Potok : Drugi Dom Ludzi Rocka|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Potęgowo (gmina)|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
@@ -9950,6 +10024,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:2025_Warszawa_Wolska,_przej%C5%9Bcie_podziemne,_2.jpg",
   "auto": "venue"
  },
+ "Wozownia Bar|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Wratislavia Statek|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/wratislavia-statek-wroclaw.jpg",
   "ratio": 1.333,
@@ -10183,6 +10266,15 @@
   "auto": "city"
  },
  "ZODIAK Warszawski Pawilon Architektury|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
+ "Zachęta|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
   "author": "Scotch Mist",
@@ -10496,6 +10588,14 @@
   "author": "Mach240390",
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:OsiedleSzkolne-WidokOdPo%C5%82udnia-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
+ "osiedle Zgody 7|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/osiedle-zgody-7-krakow.jpg",
+  "ratio": 1.882,
+  "author": "Mach240390",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:OsiedleZgody-WidokZPo%C5%82udnia-POL,_Krak%C3%B3w.jpg",
   "auto": "venue"
  },
  "otwarta.art|Kraków": {
