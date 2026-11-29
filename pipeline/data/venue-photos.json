@@ -581,6 +581,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Urz%C4%85d_Miejski_i_Starostwo_Powiatowe_w_Bielsku_Podlaskim_(cropped).JPG",
   "auto": "venue"
  },
+ "Bielski Dom Kultury|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Big Book Cafe|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -2738,6 +2746,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Hajnowski Dom Kultury|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
  "Hala Cracovia|Kraków": {
@@ -6713,6 +6729,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:BO%C5%9A_Bia%C5%82ystok_(Pi%C4%99kna_1).JPG",
   "auto": "venue"
  },
+ "Piłsudskiego 1|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/pilsudskiego-1-bialystok.jpg",
+  "ratio": 1.778,
+  "author": "Rakoon",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:20201211_164445_Pi%C5%82sudskiego_Square_in_Bia%C5%82ystok.jpg",
+  "auto": "venue"
+ },
  "Piłsudskiego 4|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/pilsudskiego-4-rzeszow.jpg",
   "ratio": 1.333,
@@ -8391,6 +8415,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
+ },
+ "Stanisława Noakowskiego 16|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/stanislawa-noakowskiego-16-warszawa.jpg",
+  "ratio": 1.417,
+  "author": "Adrian Grycuk",
+  "license": "CC BY 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Stanis%C5%82awa_Noakowskiego_w_Warszawie_2026.jpg",
+  "auto": "venue"
  },
  "Staniątki 315|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
