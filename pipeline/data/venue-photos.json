@@ -565,6 +565,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Cultural_Centre.jpg",
   "auto": "venue"
  },
+ "Białostocki Park Naukowo-Technologiczny|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialostocki-park-naukowo-technologiczny-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Rakoon",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:6730_BPNT_in_Bialystok_November_2019.jpg",
+  "auto": "venue"
+ },
  "Białystok|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
   "ratio": 1.501,
@@ -9248,6 +9256,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Strzelnica Bielsk Podlaski|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Strzelnica Playground im Patryka Kalskiego|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
   "ratio": 2.27,
@@ -9295,6 +9311,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Studio Ruchu Inself|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
  "Studio Tańca Anna Kowalska|Szczecin": {
