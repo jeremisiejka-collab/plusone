@@ -2107,6 +2107,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
+ "Factory Drift|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Filharmonia Podkarpacka im. Artura Malawskiego w Rzeszowie|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/filharmonia-podkarpacka-im-artura-malawskiego-w-rzeszowie-rzeszow.jpg",
   "ratio": 1.333,
@@ -2146,6 +2154,14 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
+ },
+ "Fort 52 Borek|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/fort-52-borek-krakow.jpg",
+  "ratio": 1.499,
+  "author": "Januszk57",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul_Forteczna_146_Fort_52_Borek_Plac_broni.jpg",
+  "auto": "venue"
  },
  "Fort Sokolnickiego|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/fort-sokolnickiego-warszawa.jpg",
@@ -3399,6 +3415,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Jamaica Wrocław|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Jana III Sobieskiego 27|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/jana-iii-sobieskiego-27-katowice.jpg",
   "ratio": 1.494,
@@ -3626,6 +3650,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "KU AZS Uniwersytetu Rolniczego w Krakowie|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "KZ Sienna|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/kz-sienna-warszawa.jpg",
   "ratio": 0.783,
@@ -3642,6 +3674,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Kamienica pod Aniołami|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
  },
  "Kamienna 2-4|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/kamienna-2-4-krakow.jpg",
@@ -4209,6 +4249,14 @@
   "auto": "city"
  },
  "Klub Piękny Pies|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
+ "Klub Pod Jaszczurami|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
   "author": "Ingo Mehling",
@@ -5596,6 +5644,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
  },
+ "Mistrz i Małgorzata|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/mistrz-i-malgorzata-wroclaw.jpg",
+  "ratio": 0.75,
+  "author": "Brad Verter",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MasterandMargaritaFirstEdition.jpg",
+  "auto": "venue"
+ },
  "Międzynarodowe Centrum Kongresowe w Katowicach|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/miedzynarodowe-centrum-kongresowe-w-katowicach-katowice.jpg",
   "ratio": 1.49,
@@ -6316,6 +6372,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
+ "Oliwa Pub|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Opera Krakowska|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/opera-krakowska-krakow.jpg",
   "ratio": 1.858,
@@ -6714,6 +6778,14 @@
   "author": "A.Savin",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_07-13_img29_View_from_Palace_of_Culture_and_Science.jpg",
+  "auto": "venue"
+ },
+ "Parkowa 1|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/parkowa-1-wroclaw.jpg",
+  "ratio": 1.506,
+  "author": "Neo[EZN]",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ul_Parkowa_we_Wroc%C5%82awiu_(2011).jpg",
   "auto": "venue"
  },
  "Park|Poznań": {
@@ -7671,6 +7743,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "Rancho Groblice|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Rancho Lavender - agroturystyka|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -7911,6 +7991,14 @@
   "author": "SuperGlob",
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
+ "Rynek Bochnia|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Rynek Gniezno|Poznań": {
@@ -8363,6 +8451,14 @@
   "author": "Ingo Mehling",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
+ "Serbska 5a|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
  "Sheraton Poznan Hotel|Poznań": {
@@ -11131,6 +11227,14 @@
   "author": "Neo[EZN]",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:%C5%9Awidnica,_Linia_kolejowa_nr_285_Wroc%C5%82aw_G%C5%82%C3%B3wny_-_Jedlina_Zdr%C3%B3j._-_fotopolska.eu_(159939).jpg",
+  "auto": "venue"
+ },
+ "Świdnicka 12-16|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/swidnicka-12-16-wroclaw.jpg",
+  "ratio": 1.542,
+  "author": "mamik",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_%C5%9Awidnicka_12-16_-_fotopolska.eu_(293524).jpg",
   "auto": "venue"
  },
  "Świdnicka 40|Wrocław": {
