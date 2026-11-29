@@ -3890,6 +3890,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Kino_Rialto_Pozna%C5%84_RB1.JPG",
   "auto": "venue"
  },
+ "Kino SOKÓŁ w Sokółce|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Kino Teatr Apollo|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/kino-teatr-apollo-poznan.jpg",
   "ratio": 1.322,
@@ -4528,6 +4536,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "Kościół Chrystusowy Sopot|Sopot": {
+  "image": "https://plusoneapp.pl/img/obiekty/kosciol-chrystusowy-sopot-sopot.jpg",
+  "ratio": 0.666,
+  "author": "Krzysztof Rakowski",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sopot._Ko%C5%9Bci%C3%B3%C5%82_Chrystusowy_-_panoramio.jpg",
+  "auto": "venue"
+ },
  "Kościół pw. Przemienienia Pańskiego w Krakowie|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/kosciol-pw-przemienienia-panskiego-w-krakowie-krakow.jpg",
   "ratio": 1.333,
@@ -4550,6 +4566,14 @@
   "author": "Januszk57",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul._Stawarza_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Benedykta_A-202M_(1).jpg",
+  "auto": "venue"
+ },
+ "Krakowska 20|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakowska-20-rzeszow.jpg",
+  "ratio": 2.415,
+  "author": "pl:Wikipedysta:FilMys",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Os.Krakowska_Pld_w_Rzeszowie.JPG",
   "auto": "venue"
  },
  "Krakowska 2|Kraków": {
@@ -4867,6 +4891,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:New_bridge_(R%C4%99dzi%C5%84ski)2.jpg",
   "auto": "venue"
  },
+ "Las Turczyński|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Las Zabierzowski|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/las-zabierzowski-krakow.jpg",
   "ratio": 1.399,
@@ -5175,6 +5207,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Make Up Academy by Dorota LANGE|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
  },
  "Malta SKI|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/malta-ski-poznan.jpg",
@@ -5865,6 +5905,14 @@
   "author": "Lestat (Jan Mehlich)",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
+  "auto": "city"
+ },
+ "Nadawki 23|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
  "Nadleśnictwo Hajnówka|Białystok": {
@@ -6978,6 +7026,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
+ "Pogwizdów Stary|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
  "Point Dance Studio|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -6994,6 +7050,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Poleska 85|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
  },
  "Politechnika Wrocławska|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/politechnika-wroclawska-wroclaw.jpg",
@@ -7458,6 +7522,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
+ "Puszcza Białowieska|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Pyrzycki Dom Kultury|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -7781,6 +7853,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw-RYNEK_-_panorama_z_ko%C5%9Bcio%C5%82a_p.w._%C5%9Bw._El%C5%BCbiety_-_panoramio.jpg",
   "auto": "venue"
  },
+ "Rynek 6 (wejście od Ul. Króla Kazimierza 9)|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
  "Rynek Gniezno|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -7876,6 +7956,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_(Rynek_10)_-_Rzeszowskie_Piwnice_-_tabliczka_informacyjna.jpg",
   "auto": "venue"
+ },
+ "Rzeszów - stolica innowacji|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
  },
  "Rzeszów|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
@@ -8884,6 +8972,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "Studio Tańca Feniks|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Studio Tańca Rytm|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -8892,6 +8988,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Studziwodzka 35 A|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
  },
  "Styczna1|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
@@ -8908,6 +9012,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Supraśl|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/suprasl-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Rakoon",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Grab%C3%B3wka_gmina_Supra%C5%9Bl_bialystok.jpg",
+  "auto": "venue"
  },
  "Surowiec|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
