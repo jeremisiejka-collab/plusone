@@ -4890,6 +4890,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Książnica Podlaska im. Łukasza Górnickiego w Białymstoku|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/ksiaznica-podlaska-im-lukasza-gornickiego-w-bialymstoku-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Rakoon",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:6860_Ksi%C4%85%C5%BCnica_Podlaska_w_Bia%C5%82ymstoku_November_2019.jpg",
+  "auto": "venue"
+ },
  "Książnica Pomorska|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/ksiaznica-pomorska-szczecin.jpg",
   "ratio": 1.501,
@@ -10839,6 +10847,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Zabłotczyzna 12|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
  },
  "Zachęta|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
