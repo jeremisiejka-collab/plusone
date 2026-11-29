@@ -309,6 +309,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Aula Nova|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/aula-nova-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil talk",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aula_Nova_RB18.JPG",
+  "auto": "venue"
+ },
  "Aula UAM|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/aula-uam-poznan.jpg",
   "ratio": 1.394,
@@ -2353,6 +2361,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Galeria_Malta_-_Pozna%C5%84.JPG",
   "auto": "venue"
  },
+ "Galeria Miejska Arsenał|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/galeria-miejska-arsenal-poznan.png",
+  "ratio": 1,
+  "author": "Arsenałgaleria",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:GaMA_900x900px_72dpi.png",
+  "auto": "venue"
+ },
  "Galeria Miejska bwa w Bydgoszczy (Bydgoszcz)|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
   "ratio": 3.422,
@@ -2790,6 +2806,14 @@
   "author": "autor nieznany",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Hala_sportowo_widowiskowa_globus,_lublin.jpg"
+ },
+ "HUBO|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
  },
  "HUTA|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
@@ -7078,6 +7102,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Pocztowa 16|Katowice": {
+  "image": "https://plusoneapp.pl/img/obiekty/pocztowa-16-katowice.jpg",
+  "ratio": 1.501,
+  "author": "Adrian Tync",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Katowice_ul._Pocztowa_2023.jpg",
+  "auto": "venue"
+ },
  "Pod Blankami 33|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/pod-blankami-33-bydgoszcz.jpg",
   "ratio": 0.8,
@@ -7814,6 +7846,14 @@
   "author": "Kapitel",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
+ },
+ "Restauracja Marcepan|Katowice": {
+  "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
+  "ratio": 0.667,
+  "author": "Lestat (Jan Mehlich)",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
   "auto": "city"
  },
  "Restauracja Pałacowa - Pałac Biedrusko|Poznań": {
@@ -10000,6 +10040,14 @@
   "author": "Unitycentre",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Unity_Centre_i_Unity_Tower_.jpg",
+  "auto": "venue"
+ },
+ "Uniwersytet Artystyczny im. Magdaleny Abakanowicz w Poznaniu|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/uniwersytet-artystyczny-im-magdaleny-abakanowicz-w-poznaniu-poznan.jpg",
+  "ratio": 1.501,
+  "author": "Poznaniak",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Akademia_Sztuk_Pi%C4%99knych_w_Poznaniu.jpg",
   "auto": "venue"
  },
  "Uniwersytet Kazimierza Wielkiego w Bydgoszczy|Bydgoszcz": {
