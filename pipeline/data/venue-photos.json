@@ -8161,6 +8161,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Scena w Malarni|Katowice": {
+  "image": "https://plusoneapp.pl/img/obiekty/scena-w-malarni-katowice.jpg",
+  "ratio": 0.75,
+  "author": "Abraham",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Scena_w_Malarni_Teatr_%C5%9Al%C4%85ski_Katowice.jpg",
+  "auto": "venue"
+ },
  "Schron|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/schron-poznan.jpg",
   "ratio": 1.501,
