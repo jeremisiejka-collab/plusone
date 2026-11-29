@@ -1671,6 +1671,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Dożynkowa 32|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Drzewo Życia - studio jogi we Wrocławiu|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -2619,6 +2627,14 @@
   "license": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Bdg_Artego_Arena_2_09-2014.jpg",
   "auto": "venue"
+ },
+ "Gryfiński Dom Kultury|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
  },
  "Grzybowska 61B|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
@@ -3730,6 +3746,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Badeni_Palace,_7-9_Pijarska_street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
   "auto": "venue"
  },
+ "Kawiarnia Pomorska15|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Kazimierza Wielkiego 19a-21|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -4471,6 +4495,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Kościuszki 14|Sopot": {
+  "image": "https://plusoneapp.pl/img/obiekty/kosciuszki-14-sopot.jpg",
+  "ratio": 1.501,
+  "author": "Jan Derenda",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sopot,_Dom_Nauczyciela_Zwi%C4%85zku_Nauczycielstwa_Polskiego,_ul._Ko%C5%9Bciuszki_64.jpg",
+  "auto": "venue"
  },
  "Kościuszki 55|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/kosciuszki-55-poznan.jpg",
@@ -9328,6 +9360,14 @@
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:TeatrGroteska-POL,_Krak%C3%B3w.jpg",
   "auto": "venue"
+ },
+ "Teatr Kameralny im. Wandy Rucińskiej w Bydgoszczy|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
  },
  "Teatr Kamienica|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/teatr-kamienica-warszawa.jpg",
