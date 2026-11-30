@@ -4021,6 +4021,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "Kazimierza Górskiego 2|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/kazimierza-gorskiego-2-gdynia.jpg",
+  "ratio": 1.78,
+  "author": "Arne Müseler",
+  "license": "CC BY-SA 3.0 de",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Stadium_Warsaw_aerial_view_2.jpg",
+  "auto": "venue"
+ },
  "Kazimierza Wielkiego 19a-21|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -5391,6 +5399,14 @@
   "author": "SuperGlob",
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
+ "Lęborskie Centrum Kultury \"Fregata\"|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
  "M1 Poznań|Poznań": {
@@ -10297,6 +10313,14 @@
   "author": "Shev.vl.vas",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_Teatr_Muzyczny_Capitol.jpg",
+  "auto": "venue"
+ },
+ "Teatr Muzyczny im. Danuty Baduszkowej w Gdyni|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/teatr-muzyczny-im-danuty-baduszkowej-w-gdyni-gdynia.jpg",
+  "ratio": 1.501,
+  "author": "Andrzej Otrębski",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia_Teatr_Muzyczny.jpg",
   "auto": "venue"
  },
  "Teatr Muzyczny w Gdyni|Gdynia": {
