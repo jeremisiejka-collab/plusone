@@ -7078,6 +7078,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Pozna%C5%84,_pawilon_%22Polska_za_Granic%C4%85%22,_ob._biblioteka_Akademii_Medycznej,_1929_01.JPG",
   "auto": "venue"
  },
+ "Pałac Branickich w Białymstoku|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/palac-branickich-w-bialymstoku-bialystok.jpg",
+  "ratio": 1.522,
+  "author": "Karol508",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Branicki_Palace_in_Bia%C5%82ystok.jpg",
+  "auto": "venue"
+ },
  "Pałac Krzysztofory / Muzeum Krakowa|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/palac-krzysztofory-muzeum-krakowa-krakow.jpg",
   "ratio": 0.664,
@@ -7735,6 +7743,15 @@
   "query": "Warsaw skyline"
  },
  "Pracownia Ochota|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
+ "PragaTu|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
   "author": "Scotch Mist",
@@ -8784,6 +8801,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
+ },
+ "Sienkiewicza 14|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/sienkiewicza-14-warszawa.jpg",
+  "ratio": 1.257,
+  "author": "Panek",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sienkiewicza_warszawa.jpg",
+  "auto": "venue"
  },
  "Sikalafą Freaky Neon Bar|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
@@ -11796,6 +11821,14 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
+ },
+ "Żurawia 13|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/zurawia-13-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Rakoon",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:6731_%C5%BBurawia_Street_in_Bia%C5%82ystok_November_2019.jpg",
+  "auto": "venue"
  },
  "Żurawia 6/12|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
