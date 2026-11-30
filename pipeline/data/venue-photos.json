@@ -246,6 +246,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:2023_Warszawa_prace_archeologiczne_przy_Anielewicza,_6.jpg",
   "auto": "venue"
  },
+ "Apteka Designu|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Arche Cukrownia Żnin|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
   "ratio": 3.422,
@@ -813,6 +821,14 @@
   "author": "Jar.ciurus",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
+ "Brokat Forum|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Browar Mieszczański Wrocław|Wrocław": {
@@ -3209,6 +3225,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Miejskie_Hale_Targowe_S.A.,_Gdynia_-_002.JPG",
   "auto": "venue"
  },
+ "Hangar Czyżyny|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/hangar-czyzyny-krakow.jpg",
+  "ratio": 1.766,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:DawnyHangarLotniczy-UlicaIzydoraStella-Sawickiego41-Czy%C5%BCyny-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
  "Hard Rock Cafe Warsaw|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/hard-rock-cafe-warsaw-warszawa.jpg",
   "ratio": 0.75,
@@ -4801,6 +4825,14 @@
   "author": "Krzysztof Rakowski",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Sopot._Ko%C5%9Bci%C3%B3%C5%82_Chrystusowy_-_panoramio.jpg",
+  "auto": "venue"
+ },
+ "Kościół Ewangelicko-Reformowany|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/kosciol-ewangelicko-reformowany-warszawa.jpg",
+  "ratio": 1.232,
+  "author": "Felix Winkelnkemper",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vilnius,_Lithuania_-_52576691740.jpg",
   "auto": "venue"
  },
  "Kościół pw. Przemienienia Pańskiego w Krakowie|Kraków": {
@@ -11664,6 +11696,14 @@
   "author": "MOs810",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:View_feom_New_Baltic_in_Poznan_Restaurace_(2).jpg",
+  "auto": "venue"
+ },
+ "rynek kleparski|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/rynek-kleparski-krakow.jpg",
+  "ratio": 2.116,
+  "author": "Zygmunt Put Zetpe0202",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kleparski_Market_Square_(view_from_S),_Krak%C3%B3w,_Poland.jpg",
   "auto": "venue"
  },
  "schody.wro|Wrocław": {
