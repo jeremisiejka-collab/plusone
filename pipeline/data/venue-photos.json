@@ -1,4 +1,13 @@
 {
+ "\"Ekoteka\"|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "3mk Arena Ostrów|Ostrów Wielkopolski": {
   "image": "https://plusoneapp.pl/img/obiekty/3mk-arena-ostrow-ostrow-wielkopolski.jpg",
   "ratio": 2.397,
@@ -3674,6 +3683,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Józefa Dietla 64|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/jozefa-dietla-64-krakow.jpg",
+  "ratio": 1.795,
+  "author": "Igor123121",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:J%C3%B3zefa_Dietla_Street,_view_to_N,_Krak%C3%B3w,_Poland.jpg",
+  "auto": "venue"
+ },
  "Józefa Dietla 91|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/jozefa-dietla-91-krakow.jpg",
   "ratio": 1.716,
@@ -5667,6 +5684,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Miejski Ośrodek Kultury w Mszanie Dolnej|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Miejski Stadion Piłkarski Raków|Częstochowa": {
