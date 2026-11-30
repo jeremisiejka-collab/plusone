@@ -6726,6 +6726,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw_-_Biurowiec_%22Quantum_O%C5%82awska%22.jpg",
   "auto": "venue"
  },
+ "Ośrodek Działań Twórczych Światowid|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Ośrodek Kulturalno-Rekreacyjny „Gubałówka”|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -8173,6 +8181,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Rolnicza 9|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Rondo Kaponiera poz -2 lok.9.4|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -8381,6 +8397,14 @@
   "license": "CC BY 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG",
   "auto": "venue"
+ },
+ "Rynek Olesnica|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
  },
  "Rynek Podgórski|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/rynek-podgorski-krakow.jpg",
@@ -8713,6 +8737,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Sarego 7 / 10A|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Saska Kępa|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/saska-kepa-warszawa.jpg",
@@ -11020,6 +11052,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Slaski_tydzien_4973.JPG",
   "auto": "venue"
  },
+ "Wyspa mocy. Twoja wioska w centrum miasta|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Wystawowa 1|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/wystawowa-1-wroclaw.jpg",
   "ratio": 0.667,
@@ -11141,6 +11181,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
+ },
+ "Zajezdnia Popowice|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/zajezdnia-popowice-wroclaw.jpg",
+  "ratio": 1.506,
+  "author": "Neo[EZN]",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_Zajezdnia_tramwajowa_nr_5_-_Popowice_-_fotopolska.eu_(127101).jpg",
+  "auto": "venue"
  },
  "Zaklęte Rewiry|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
