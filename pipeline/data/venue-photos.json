@@ -6191,6 +6191,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "National Forum of Music|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/national-forum-of-music-wroclaw.jpg",
+  "ratio": 0.75,
+  "author": "Abzeronow",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Forum_of_Music,_Wroc%C5%82aw,_20240811.jpg",
+  "auto": "venue"
+ },
  "National Music Forum|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/national-music-forum-wroclaw.jpg",
   "ratio": 0.75,
@@ -11475,6 +11483,14 @@
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
+ },
+ "Łokietka 2/1|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/lokietka-2-1-wroclaw.jpg",
+  "ratio": 0.75,
+  "author": "lzur",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw_%C5%81okietka_3_-_panoramio.jpg",
+  "auto": "venue"
  },
  "Łuczniczka Hala Sportowo-Widowiskowa|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/luczniczka-hala-sportowo-widowiskowa-bydgoszcz.jpg",
