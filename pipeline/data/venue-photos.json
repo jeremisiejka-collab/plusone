@@ -4182,6 +4182,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Kino_Nowe_Horyzonty.jpg",
   "auto": "venue"
  },
+ "Kino Orzeł|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Kino Paradox na ul. Krupniczej|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -12078,6 +12086,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Śródmieście (Gdynia)|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/srodmiescie-gdynia-gdynia.jpg",
+  "ratio": 1.501,
+  "author": "Joymaster",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia_z_lotu_ptaka_-_057.JPG",
+  "auto": "venue"
  },
  "Św. Marcin 80/82|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/sw-marcin-80-82-poznan.jpg",
