@@ -1409,6 +1409,15 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Club Wesele Żurawia róg Parkingowej|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "CoffeePlanet Wrocław|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -4383,6 +4392,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Klub Joker|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
  },
  "Klub Komediowy|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/klub-komediowy-warszawa.jpg",
@@ -7472,6 +7489,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:BO%C5%9A_Bia%C5%82ystok_(Pi%C4%99kna_1).JPG",
   "auto": "venue"
  },
+ "Piłsudskiego 10|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/pilsudskiego-10-rzeszow.jpg",
+  "ratio": 1.333,
+  "author": "Lowdown",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:WO%C5%9AP_footbridge_over_Pi%C5%82sudskiego_Street_in_Rzesz%C3%B3w_(2025)b.jpg",
+  "auto": "venue"
+ },
  "Piłsudskiego 1|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/pilsudskiego-1-bialystok.jpg",
   "ratio": 1.778,
@@ -10512,6 +10537,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
+ },
+ "Tor Stegny|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/tor-stegny-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "Emptywords",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stegny_speed_skating_rink_Warsaw_2021_aerial.jpg",
+  "auto": "venue"
  },
  "Toruńska 18|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/torunska-18-bydgoszcz.jpg",
