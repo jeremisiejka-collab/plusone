@@ -6904,6 +6904,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
+ "Old Rabbit co. (Plac Solny 16)|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Oldskulowa Cafe & Restaurant|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -12386,6 +12394,14 @@
   "author": "Maatex",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:A_213_Zamek_cesarski,_ob._CK_Zamek_Marcin_%C5%9Aw._ul._80_82_Pozna%C5%84_MM.jpg",
+  "auto": "venue"
+ },
+ "Św. Marcina 4|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/sw-marcina-4-wroclaw.jpg",
+  "ratio": 1.501,
+  "author": "Dawid Galus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:598590_Wroc%C5%82aw_k._Marcina_01.JPG",
   "auto": "venue"
  },
  "Św. Michała 62|Poznań": {
