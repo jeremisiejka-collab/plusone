@@ -3991,6 +3991,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Kamienna 12|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/kamienna-12-krakow.jpg",
+  "ratio": 1.333,
+  "author": "Wojciech Domagała",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort_nr_12_LUNETA_WARSZAWSKA_1849-1856_1909_Krak%C3%B3w_ulica_Kamienna_16.jpg",
+  "auto": "venue"
+ },
  "Kamienna 2-4|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/kamienna-2-4-krakow.jpg",
   "ratio": 1.618,
@@ -8600,6 +8608,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Roma Musical Theater|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Rondo Kaponiera poz -2 lok.9.4|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -9846,6 +9863,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
+ },
+ "Stolarska 12|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/stolarska-12-krakow.jpg",
+  "ratio": 1.641,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:UlicaStolarska-WidokNaP%C3%B3%C5%82noc-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
  },
  "Stolarska 13|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/stolarska-13-krakow.jpg",
