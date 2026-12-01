@@ -4965,6 +4965,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul._Stawarza_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Benedykta_A-202M_(1).jpg",
   "auto": "venue"
  },
+ "Krakowska 180|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakowska-180-wroclaw.jpg",
+  "ratio": 0.559,
+  "author": "Aw58",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_ul._Krakowska_nr_180_-_2024.10.11.jpg",
+  "auto": "venue"
+ },
  "Krakowska 20|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/krakowska-20-rzeszow.jpg",
   "ratio": 2.415,
@@ -7296,6 +7304,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Park_Szcz%C4%99%C5%9Bliwicki_w_Warszawie_2021a.jpg",
   "auto": "venue"
  },
+ "Park Zakrzówek|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/park-zakrzowek-krakow.jpg",
+  "ratio": 1.333,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:ZalewZakrz%C3%B3wek-WidokOdZachodu-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
  "Park im. Jana Wojkiewicza|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -8737,6 +8753,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG",
   "auto": "venue"
  },
+ "Rynek Maków Podhalański|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Rynek Olesnica|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -9276,6 +9300,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Sky7 Cracow|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Skład Butelek|Warszawa": {
@@ -9877,6 +9909,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Studio Kolorów|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Studio Koncertowe Polskiego Radia im. Witolda Lutosławskiego|Warszawa": {
@@ -11361,6 +11401,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Wrocław – plener|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Wrocławska 18|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/wroclawska-18-poznan.jpg",
   "ratio": 0.667,
@@ -11682,6 +11730,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Zamkowa_St._Poznan.JPG",
   "auto": "venue"
+ },
+ "Zaraz Wracam|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Zawiszy Czarnego 1|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/zawiszy-czarnego-1-gdynia.jpg",
@@ -12161,6 +12217,14 @@
   "license": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Brda_Bydgoszcz_zima_%C5%81uczniczka.jpg",
   "auto": "venue"
+ },
+ "Łączna 4|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
  },
  "Łąkowa 59 A|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/lakowa-59-a-gdynia.jpg",
