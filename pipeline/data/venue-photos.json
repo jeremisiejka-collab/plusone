@@ -735,6 +735,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Bochnia|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Bohaterów Monte Cassino 31|Sopot": {
   "image": "https://plusoneapp.pl/img/obiekty/bohaterow-monte-cassino-31-sopot.jpg",
   "ratio": 1.333,
@@ -12110,6 +12118,14 @@
   "author": "Szczecinolog",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:%C5%9Al%C4%85ska_Street_in_Szczecin,_2021.jpg",
+  "auto": "venue"
+ },
+ "Ślęza|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/sleza-wroclaw.jpg",
+  "ratio": 0.879,
+  "author": "Marek Grotowski",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Koszykarki_%C5%9Al%C4%99zy_Wroc%C5%82aw_1990.jpg",
   "auto": "venue"
  },
  "Śniadeckich 12b|Poznań": {
