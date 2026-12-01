@@ -366,6 +366,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Aula_UAM_Poznan.JPG",
   "auto": "venue"
  },
+ "Autodrom Bemowo|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Avangarda Beers & More|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
   "ratio": 2.27,
@@ -9302,6 +9311,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Fallout_shelter_in_Pozna%C5%84.JPG",
   "auto": "venue"
  },
+ "Sejm Rzeczypospolitej Polskiej|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/sejm-rzeczypospolitej-polskiej-warszawa.jpg",
+  "ratio": 1.508,
+  "author": "Kalinka261015",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Sejm_Rzeczypospolitej_Polskiej-_Warszawa.jpg",
+  "auto": "venue"
+ },
  "Sekta Selekta|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -11635,6 +11652,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_-_siedziba_Wy%C5%BCszej_Szko%C5%82y_Finans%C3%B3w_i_Zarz%C4%85dzania.JPG",
   "auto": "venue"
  },
+ "Wybrzeże Kościuszkowskie 20|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/wybrzeze-kosciuszkowskie-20-warszawa.jpg",
+  "ratio": 1.463,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Wybrze%C5%BCe_Ko%C5%9Bciuszkowskie_widziana_z_wiaduktu_mostu_Poniatowskiego.jpg",
+  "auto": "venue"
+ },
  "Wybrzeże Wyspiańskiego|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/wybrzeze-wyspianskiego-wroclaw.jpg",
   "ratio": 1.506,
@@ -12273,6 +12298,14 @@
   "author": "Unknown authorUnknown author",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Statuta_Casimiri_Magni._1501-1523_(160073203)_(cropped).jpg",
+  "auto": "venue"
+ },
+ "ul.Nowy Świat 7|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/ul-nowy-swiat-7-warszawa.jpg",
+  "ratio": 1.608,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Nowy_%C5%9Awiat_w_Warszawie_2015.JPG",
   "auto": "venue"
  },
  "ul.noakowskiego 10|Warszawa": {
