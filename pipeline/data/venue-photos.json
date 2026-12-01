@@ -871,6 +871,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Bukszpryt 2.0|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Bulwar Flotylli Pińskiej 1A|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -1308,6 +1316,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Chmielewskiego 18|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/chmielewskiego-18-szczecin.jpg",
+  "ratio": 1.333,
+  "author": "Kapitel",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_ul_Chmielewskiego_18_zabytek.jpg",
+  "auto": "venue"
  },
  "Chmielna 10/23|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/chmielna-10-23-warszawa.jpg",
@@ -9503,6 +9519,14 @@
   "author": "Pit1233",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
+ "Sopoteka|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
  "Sopot|Sopot": {
