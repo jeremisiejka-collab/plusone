@@ -188,6 +188,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
  },
+ "Al.Jana Pawła II 42|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/al-jana-pawla-ii-42-szczecin.jpg",
+  "ratio": 1.501,
+  "author": "Szczecinolog",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jana_Paw%C5%82a_II_Avenue_in_Szczecin,_March_2023_01.jpg",
+  "auto": "venue"
+ },
  "Albigowa 300|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
   "ratio": 0.75,
@@ -2318,6 +2326,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w,_ulica_Fircowskiego.jpg",
   "auto": "venue"
+ },
+ "Fordońska 112a|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
  },
  "Fordońska 141|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
