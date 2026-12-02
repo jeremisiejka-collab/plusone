@@ -2465,6 +2465,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Filharmonia Krakowska|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/filharmonia-krakowska-krakow.jpg",
+  "ratio": 1.501,
+  "author": "KazimierzP",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w,_Filharmonia_Krakowska_-_fotopolska.eu_(338459).jpg",
+  "auto": "venue"
+ },
  "Filharmonia Podkarpacka im. Artura Malawskiego w Rzeszowie|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/filharmonia-podkarpacka-im-artura-malawskiego-w-rzeszowie-rzeszow.jpg",
   "ratio": 1.333,
@@ -7748,6 +7756,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Park_Kombatant%C3%B3w_w_Warszawie_2019a.jpg",
   "auto": "venue"
  },
+ "Park Lotników Polskich|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/park-lotnikow-polskich-krakow.jpg",
+  "ratio": 0.651,
+  "author": "Zygmunt Put",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Monument_in_Memory_of_the_Fallen_Polish_Pilots_in_World_War_II,_1989_design._Bronis%C5%82aw_Chromy,_John_Paul_II_Avenue,_Polish_Pilots_Park,_Krak%C3%B3w,_Poland.jpg",
+  "auto": "venue"
+ },
  "Park Miejski Józefosław|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -9774,6 +9790,14 @@
   "license": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:2024-09_Katowice-Za%C5%82%C4%99%C5%BCe_Scena_Gliwicka_120_(6).jpg",
   "auto": "venue"
+ },
+ "Scena MOS|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Scena Relax|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/scena-relax-warszawa.jpg",
@@ -12582,6 +12606,14 @@
   "author": "MOs810",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Zamkowa_St._Poznan.JPG",
+  "auto": "venue"
+ },
+ "Zamoyskiego 50|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/zamoyskiego-50-krakow.jpg",
+  "ratio": 1.578,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:UlicaJanaZamoyskiego-WidokNaP%C3%B3%C5%82noc-Podg%C3%B3rze-POL,_Krak%C3%B3w.jpg",
   "auto": "venue"
  },
  "Zaraz Wracam|Kraków": {
