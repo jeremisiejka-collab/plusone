@@ -221,6 +221,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Aleje_Jerozolimskie_w_Warszawie_2015.JPG",
   "auto": "venue"
  },
+ "Aleje Jerozolimskie 6|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/aleje-jerozolimskie-6-warszawa.jpg",
+  "ratio": 1.565,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Aleje_Jerozolimskie_w_Warszawie_2015.JPG",
+  "auto": "venue"
+ },
  "Aleje Ujazdowskie 45|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/aleje-ujazdowskie-45-warszawa.jpg",
   "ratio": 1.333,
@@ -879,6 +887,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Budryka 4|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/budryka-4-krakow.jpg",
+  "ratio": 1.171,
+  "author": "Emka57",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul._Budryka_Smok_Student.jpg",
+  "auto": "venue"
  },
  "Bukszpryt 2.0|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
@@ -2137,6 +2153,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Manieczki4.jpg",
   "auto": "city"
  },
+ "Elektoralna 12|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/elektoralna-12-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "MCKiS",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:101_0273.jpg",
+  "auto": "venue"
+ },
  "Elektrownia Powiśle|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/elektrownia-powisle-warszawa.jpg",
   "ratio": 1.333,
@@ -2806,6 +2830,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Gniazdo - Centrum Aktywizmu Klimatycznego|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Gniazdo Piratów Warszawa|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
@@ -5207,6 +5240,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Kraków Old Town|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-old-town-krakow.jpg",
+  "ratio": 1.335,
+  "author": "Igor123121",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Droga_do_Zamku_street,_Old_Town,_bird%27s_eye_view_2025,_Krak%C3%B3w,_Poland.jpg",
+  "auto": "venue"
+ },
  "Kraków Stare Miasto|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-stare-miasto-krakow.jpg",
   "ratio": 1.335,
@@ -6370,6 +6411,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Muzeum Drukarstwa|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/muzeum-drukarstwa-warszawa.jpg",
+  "ratio": 1.612,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Muzeum_Drukarstwa_Warszawskiego_2022.jpg",
+  "auto": "venue"
+ },
  "Muzeum Historii Polski|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/muzeum-historii-polski-warszawa.jpg",
   "ratio": 1.501,
@@ -7505,6 +7554,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Park_Szcz%C4%99%C5%9Bliwicki_w_Warszawie_2021a.jpg",
   "auto": "venue"
+ },
+ "Park Wiejski Zielonki|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Park Zakrzówek|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/park-zakrzowek-krakow.jpg",
@@ -9530,6 +9587,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:FolleJourn%C3%A9e_SinfoniaVarsovia.jpg",
   "auto": "venue"
  },
+ "Skansen Bojowy I Armii Wojska Polskiego w Mniszewie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Skate in Park|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
   "ratio": 0.667,
@@ -10765,6 +10831,14 @@
   "auto": "venue"
  },
  "Teatr Bez Rzędów|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
+ "Teatr Cabaret|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
   "author": "Ingo Mehling",
