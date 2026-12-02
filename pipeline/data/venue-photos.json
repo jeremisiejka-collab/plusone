@@ -2735,6 +2735,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
  },
+ "Galeria Nierzeczywista RSF|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
  "Galeria Pomorska|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/galeria-pomorska-bydgoszcz.jpg",
   "ratio": 1.357,
@@ -5095,6 +5103,14 @@
   "author": "Joee",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_ul._Komuny_Paryskiej_2022-08-06_01.jpg",
+  "auto": "venue"
+ },
+ "Koncert Chopinowski w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/koncert-chopinowski-w-warszawie-warszawa.jpg",
+  "ratio": 1.624,
+  "author": "Tadeusz Rudzki",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:POL_Warszawa_koncert_Jerzego_Romaniuka_w_%C5%81azienkach_02.jpg",
   "auto": "venue"
  },
  "Koncertowa Cafe|Poznań": {
