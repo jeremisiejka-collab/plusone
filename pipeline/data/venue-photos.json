@@ -1735,6 +1735,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Dawna_Pralnia_Loft_Design_Wroc%C5%82aw_Poland_(2026-11-01)_1.jpg",
   "auto": "venue"
  },
+ "Deptak ul. Kościuszki w Łebie|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Dereniowa 11|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/dereniowa-11-warszawa.jpg",
   "ratio": 1.631,
@@ -5669,6 +5677,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Leśny Park Kultury i Wypoczynku \"Myślęcinek\"|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Libero Katowice|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/libero-katowice-katowice.jpg",
   "ratio": 1.333,
@@ -7467,6 +7483,14 @@
   "license": "CC BY 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Warszawa_-_Most_%C5%9Awi%C4%99tokrzyski_%26_PGE_Narodowy.jpg",
   "auto": "venue"
+ },
+ "PIF PAF|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
  },
  "PMDK Otwock|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
@@ -12349,6 +12373,14 @@
   "query": "Warsaw skyline"
  },
  "ZSO nr 8 - ul. Wiczlińska 50a|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
+ "ZSP nr 3 w Gdyni|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
   "ratio": 2.27,
   "author": "Stanisław Węsławski",
