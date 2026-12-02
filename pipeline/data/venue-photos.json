@@ -407,6 +407,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "B-SIDE|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "BARdzo bardzo|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/bardzo-bardzo-warszawa.jpg",
   "ratio": 0.717,
@@ -1455,6 +1464,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
+ },
+ "Chłodna 2/18|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/chlodna-2-18-warszawa.jpg",
+  "ratio": 1.488,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Ch%C5%82odna_w_Warszawie_2021.jpg",
+  "auto": "venue"
  },
  "Ciało|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/cialo-wroclaw.jpg",
@@ -3010,6 +3027,15 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia_Leszczynki,_ul._Sambora_37_-_Green_Loft.jpg",
   "auto": "venue"
+ },
+ "Grochowska 207|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Gromadzka 24c|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
@@ -6137,6 +6163,15 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Wyzwolenia_Avenue_near_Ma%C5%82opolska_Street_in_Szczecin,_2023.jpg",
   "auto": "venue"
+ },
+ "Maślaków 1|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Maślice|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/maslice-wroclaw.jpg",
@@ -11040,6 +11075,14 @@
  },
  "Targowa 50/52|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/targowa-50-52-warszawa.jpg",
+  "ratio": 1.336,
+  "author": "Andrew J.Kurbiko",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Targowa_Street_Synagogue_in_Warsaw_20.jpg",
+  "auto": "venue"
+ },
+ "Targowa 52|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/targowa-52-warszawa.jpg",
   "ratio": 1.336,
   "author": "Andrew J.Kurbiko",
   "license": "CC BY-SA 4.0",
