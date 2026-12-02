@@ -1067,6 +1067,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Cafe Kino|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Cafe Plakatowka|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -13119,6 +13127,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia_z_lotu_ptaka_-_057.JPG",
   "auto": "venue"
  },
+ "Św Piotra 2|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/sw-piotra-2-gdynia.jpg",
+  "ratio": 0.78,
+  "author": "Andrzej Błaszczak",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Parafia_MATKI_BO%C5%BBEJ_NIEUSTAJ%C4%84CEJ_POMOCY_i_%C5%9AW._PIOTRA_RYBAKA_03.jpg",
+  "auto": "venue"
+ },
  "Św. Marcin 80/82|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/sw-marcin-80-82-poznan.jpg",
   "ratio": 1.49,
@@ -13231,6 +13247,14 @@
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
+ },
+ "Świętego Ducha 4|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/swietego-ducha-4-szczecin.jpg",
+  "ratio": 1.501,
+  "author": "Hoa binh",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin,_transformatorownia_przy_ul._%C5%9Aw._Ducha_1.jpg",
+  "auto": "venue"
  },
  "Świętego Krzyża 14|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/swietego-krzyza-14-krakow.jpg",
