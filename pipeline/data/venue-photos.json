@@ -728,6 +728,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
+ "Blaski - Klubobar|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
+ },
  "Bliss House Zakamycze|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/bliss-house-zakamycze-krakow.jpg",
   "ratio": 2.706,
@@ -3862,6 +3870,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wizyta_Jana_Paw%C5%82a_II_w_Sejmie_RP_(1999).JPG",
   "auto": "venue"
  },
+ "Jana Piwnika-Ponurego 10|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Jana Zamoyskiego 79A/3|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -6920,6 +6936,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Nowe Smolno|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Nowogrodzka 31|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/nowogrodzka-31-warszawa.jpg",
   "ratio": 1.073,
@@ -8591,6 +8615,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
+ },
+ "Przystań Bydgoszcz|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/przystan-bydgoszcz-bydgoszcz.jpg",
+  "ratio": 1.7,
+  "author": "1bumer",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bydgoszcz,_Przysta%C5%84_Bydgoszcz,_okna.jpg",
+  "auto": "venue"
  },
  "Przędzalniana 60 lok 10 I piętro|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
@@ -10773,6 +10805,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "TOP Shopping Szczecin|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
  },
  "TRAFO Trafostacja Sztuki / TRAFO Center for Contemporary Art / Szczecin|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
