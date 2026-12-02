@@ -2606,6 +2606,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "GOSiR Komorniki|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
  "Galeria Arsenał elektrownia ul. Elektryczna 13 (wejście od ul. Świętojańskiej)|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
   "ratio": 1.501,
@@ -5863,6 +5871,14 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Hala_sportowo_widowiskowa_globus,_lublin.jpg"
  },
+ "MOSiR Pszczelnik|Katowice": {
+  "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
+  "ratio": 0.667,
+  "author": "Lestat (Jan Mehlich)",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
+  "auto": "city"
+ },
  "MTP Group|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/mtp-group-poznan.jpg",
   "ratio": 1.333,
@@ -5970,6 +5986,14 @@
  },
  "Mariacka 13|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/mariacka-13-katowice.jpg",
+  "ratio": 1.483,
+  "author": "Photograph by Mike Peel (www.mikepeel.net).",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:At_Katowice_2024_078.jpg",
+  "auto": "venue"
+ },
+ "Mariacka 37/1|Katowice": {
+  "image": "https://plusoneapp.pl/img/obiekty/mariacka-37-1-katowice.jpg",
   "ratio": 1.483,
   "author": "Photograph by Mike Peel (www.mikepeel.net).",
   "license": "CC BY-SA 4.0",
@@ -7738,6 +7762,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_ul._Pasteura_17A,_tablica_pami%C4%85tkowa_ku_czci_profesora_J%C3%B3zefa_Dudka.jpg",
   "auto": "venue"
+ },
+ "Patio Prowansja|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
  },
  "Paulińska 28|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/paulinska-28-krakow.jpg",
@@ -10116,6 +10148,14 @@
   "author": "Stanisław Węsławski",
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
+ "Stanisława Kozierowskiego 1|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
  "Stanisława Noakowskiego 16|Warszawa": {
