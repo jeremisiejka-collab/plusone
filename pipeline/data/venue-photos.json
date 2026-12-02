@@ -1359,6 +1359,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
   "auto": "city"
  },
+ "Centrum Wszystkich Dzieci|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Chełmno Rynek|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
   "ratio": 3.422,
@@ -11888,6 +11896,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
+ },
+ "Wawel 5|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/wawel-5-krakow.jpg",
+  "ratio": 1.963,
+  "author": "Zygmunt Put Zetpe0202",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:WKS_Wawel_Stadium,_3_Podchor%C4%85%C5%BCych_street,_Krak%C3%B3w,_Poland.jpg",
+  "auto": "venue"
  },
  "Wejherowska 5 Dobrzewino|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
