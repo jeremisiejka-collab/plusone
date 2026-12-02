@@ -5016,6 +5016,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Kopalnia Wrocław - Strefa Wakacji|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Kopernika 17a|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/kopernika-17a-krakow.jpg",
   "ratio": 1.47,
@@ -5465,6 +5473,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "La Casa del Habano Kraków|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "La Clave|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
@@ -7641,6 +7657,14 @@
   "author": "Aw58",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_ul._Pasteura_17A,_tablica_pami%C4%85tkowa_ku_czci_profesora_J%C3%B3zefa_Dudka.jpg",
+  "auto": "venue"
+ },
+ "Paulińska 28|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/paulinska-28-krakow.jpg",
+  "ratio": 1.333,
+  "author": "Igor123121",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:UlicaPauli%C5%84ska-WidokNaPo%C5%82udniowyZach%C3%B3d-StareMiasto-POL,_Krak%C3%B3w.jpg",
   "auto": "venue"
  },
  "Pawilony Nowy Świat|Warszawa": {
@@ -10974,6 +10998,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Teatr_Studio_w_Warszawie_2016.jpg",
   "auto": "venue"
  },
+ "Teatr Szczęście. Osiedle Zielone 9|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Teatr Szczęście|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -11928,6 +11960,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Ulica_Wybrze%C5%BCe_Ko%C5%9Bciuszkowskie_widziana_z_wiaduktu_mostu_Poniatowskiego.jpg",
   "auto": "venue"
+ },
+ "Wybrzeże Stanisława Wyspiańskiego 27|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
  },
  "Wybrzeże Wyspiańskiego|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/wybrzeze-wyspianskiego-wroclaw.jpg",
