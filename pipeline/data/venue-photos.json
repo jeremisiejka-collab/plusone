@@ -1408,6 +1408,14 @@
   "auto": "venue",
   "query": "Stadion Miejski Białystok"
  },
+ "Churreria Mundo Białystok|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Ciało|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/cialo-wroclaw.jpg",
   "ratio": 1.333,
@@ -5904,6 +5912,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Matejki 10|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/matejki-10-rzeszow.jpg",
+  "ratio": 0.634,
+  "author": "Kroton",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:PL-PK_Rzesz%C3%B3w,_Jana_Matejki_4_2016-08-30--10-35-32-001.jpg",
+  "auto": "venue"
+ },
  "Mazowiecka 2/4|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/mazowiecka-2-4-warszawa.jpg",
   "ratio": 1.007,
@@ -8387,6 +8403,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Pozna%C5%84_-_Przemys%C5%82owa_70_-_Artrac.JPG",
   "auto": "venue"
+ },
+ "Przemysłowa 3|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
  },
  "Przestrzeń Muzyki Współczesnej Hashtag Lab|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/przestrzen-muzyki-wspolczesnej-hashtag-lab-warszawa.jpg",
@@ -11839,6 +11863,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw_-_fotopolska.eu_(142599).jpg",
   "auto": "venue"
  },
+ "Wydział Muzyki - Uniwersytet Rzeszowski|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
  "Wydział Prawa i Administracji UŚ|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/wydzial-prawa-i-administracji-us-katowice.jpg",
   "ratio": 2.166,
@@ -12216,6 +12248,14 @@
   "author": "Jar.ciurus",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
+ "Zwycięstwa 8 lok. 505 (Biurowiec Madro|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
  "Ząbkowska 12|Warszawa": {
