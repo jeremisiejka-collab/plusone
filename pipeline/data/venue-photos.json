@@ -1172,6 +1172,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Centrum Kongresowe ICE|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/centrum-kongresowe-ice-krakow.jpg",
+  "ratio": 1.753,
+  "author": "Mach240390",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:CentrumKongresowe%22ICEKrak%C3%B3w%22-WidokOdWschodu-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
  "Centrum Kultury Agora|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/centrum-kultury-agora-wroclaw.jpg",
   "ratio": 1.501,
@@ -10320,6 +10328,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
+ },
+ "Staromostowa 1|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/staromostowa-1-krakow.jpg",
+  "ratio": 1.501,
+  "author": "Andrzej Otrębski",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_kamienice_Staromostowa.jpg",
+  "auto": "venue"
  },
  "Starostwo Powiatu Warszawskiego Zachodniego ul. Poznańska 129/133|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
