@@ -1638,6 +1638,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Daleka 13|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
  "Dance Fusion|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
   "ratio": 2.27,
@@ -3861,6 +3869,14 @@
   "author": "Kapitel",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
+ },
+ "Jedzielnia/Święta|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
  "Jelcz-Laskowice|Wrocław": {
@@ -7316,6 +7332,14 @@
   "author": "LoMit",
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_Kr%C3%B3lowej_Polski_-_front.jpg",
+  "auto": "venue"
+ },
+ "Parafia Najświętszego Serca Jezusa i św. Floriana w Poznaniu|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/parafia-najswietszego-serca-jezusa-i-sw-floriana-w-poznaniu-poznan.jpg",
+  "ratio": 0.733,
+  "author": "autor nieznany",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kosciol_Najswietszego_Serca_Jezusa_i_sw_Floriana_w_Poznaniu.jpg",
   "auto": "venue"
  },
  "Parafia pw. Trójcy Przenajświętszej w Głogowie Małopolskim|Rzeszów": {
@@ -11718,6 +11742,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Wroniecka 6|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/wroniecka-6-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Four.mg",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ul._Wroniecka_w_Poznaniu.jpg",
+  "auto": "venue"
  },
  "Wrzesiński Ośrodek Kultury|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/wrzesinski-osrodek-kultury-poznan.jpg",
