@@ -1342,6 +1342,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Ul._Chmielna_20,_Warszawa_(3).jpg",
   "auto": "venue"
  },
+ "Chmielna 24|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/chmielna-24-warszawa.jpg",
+  "ratio": 1.372,
+  "author": "Adrian Grycuk",
+  "license": "CC BY 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Chmielna_przy_placu_Pi%C4%99ciu_Rog%C3%B3w_2025.jpg",
+  "auto": "venue"
+ },
  "Chmielna 9|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/chmielna-9-warszawa.jpg",
   "ratio": 1.372,
@@ -3740,6 +3748,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Katowice-%C5%9Ar%C3%B3dmie%C5%9Bcie_N_-_ul._Sobieskiego_(2).jpg",
   "auto": "venue"
  },
+ "Jana Kossakowskiego 26/28|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Jana Matejki 10|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/jana-matejki-10-rzeszow.jpg",
   "ratio": 0.634,
@@ -4350,6 +4367,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Kino_Apollo_Pozna%C5%84.JPG",
+  "auto": "venue"
+ },
+ "Kino Wisła|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/kino-wisla-warszawa.jpg",
+  "ratio": 1.416,
+  "author": "nieznany/unknown",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Plac_Wilsona_i_Kino_Wis%C5%82a_lata_60.jpg",
   "auto": "venue"
  },
  "Kino Światowid|Katowice": {
@@ -6751,6 +6776,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Nowowiejska 10A|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/nowowiejska-10a-warszawa.jpg",
+  "ratio": 1.506,
+  "author": "ZeroJeden",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Warszawa_-_Nowowiejska_10a_-_ZJ003.jpg",
+  "auto": "venue"
+ },
  "Nowowiejskiego 8|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/nowowiejskiego-8-poznan.jpg",
   "ratio": 1.333,
@@ -8488,6 +8521,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Rabka-Zdrój|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/rabka-zdroj-krakow.jpg",
+  "ratio": 1.645,
+  "author": "Mach240390",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:UlicaW%C5%82adys%C5%82awaOrkanaOrazKo%C5%9Bcio%C5%82y-POL,_Rabka.jpg",
+  "auto": "venue"
+ },
  "Radio Kraków|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/radio-krakow-krakow.jpg",
   "ratio": 1.542,
@@ -8519,6 +8560,15 @@
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:UlicaRakowicka-WidokNaPo%C5%82udnie-POL,_Krak%C3%B3w.jpg",
   "auto": "venue"
+ },
+ "Ramona Bar|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Rampa Kultura i Twierdza Design|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
@@ -11006,6 +11056,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Ul Wielopole 4|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/ul-wielopole-4-krakow.jpg",
+  "ratio": 1.766,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:UlicaWielopole-WidokNaPo%C5%82udniowyWsch%C3%B3d-Weso%C5%82a-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
  },
  "Underground Pub|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
