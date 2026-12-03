@@ -514,6 +514,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
+ "Balicka 289|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/balicka-289-krakow.jpg",
+  "ratio": 0.88,
+  "author": "Emka57",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul._Balicka_289_mural.jpg",
+  "auto": "venue"
+ },
  "Barbakan w Krakowie|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/barbakan-w-krakowie-krakow.jpg",
   "ratio": 1.572,
@@ -6694,6 +6702,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Muzeum_Etnograficzne_Pozna%C5%84_RB1.JPG",
   "auto": "venue"
  },
+ "Muzeum Motoryzacji Wena w Oławie|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/muzeum-motoryzacji-wena-w-olawie-wroclaw.jpg",
+  "ratio": 1.775,
+  "author": "Jan Majer Palikot",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gmach_muzeum_wena_olawa.jpg",
+  "auto": "venue"
+ },
  "Muzeum Narodowe - Sukiennice|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/muzeum-narodowe-sukiennice-krakow.jpg",
   "ratio": 0.762,
@@ -7178,6 +7194,14 @@
   "author": "ZeroJeden",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Warszawa_-_Nowowiejska_10a_-_ZJ003.jpg",
+  "auto": "venue"
+ },
+ "Nowowiejska 15/19 AC|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/nowowiejska-15-19-ac-warszawa.jpg",
+  "ratio": 1.511,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Nowowiejska_w_Warszawie_01.JPG",
   "auto": "venue"
  },
  "Nowowiejskiego 8|Poznań": {
@@ -10393,6 +10417,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Stanisława Lema 7|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/stanislawa-lema-7-krakow.jpg",
+  "ratio": 1.376,
+  "author": "Masur",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Lem-first_polish_editions_collection.jpg",
+  "auto": "venue"
+ },
  "Stanisława Noakowskiego 16|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/stanislawa-noakowskiego-16-warszawa.jpg",
   "ratio": 1.417,
@@ -10890,6 +10922,15 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Szembeka Bazar Rozmaitości|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Szkolna 16|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/szkolna-16-poznan.jpg",
