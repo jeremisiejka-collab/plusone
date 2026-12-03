@@ -424,6 +424,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Folio_26r_-_The_Annunciation.jpg",
   "auto": "venue"
  },
+ "BATORY|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/batory-gdynia.jpg",
+  "ratio": 1.78,
+  "author": "Zala",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:KP_Batory_Gdynia_3.jpg",
+  "auto": "venue"
+ },
  "BILL HICKMAN|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -11912,6 +11920,14 @@
   "author": "Mach240390",
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:UlicaWielopole-WidokNaPo%C5%82udniowyWsch%C3%B3d-Weso%C5%82a-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
+ "Ul.Bohaterów Monte Cassino 25|Sopot": {
+  "image": "https://plusoneapp.pl/img/obiekty/ul-bohaterow-monte-cassino-25-sopot.jpg",
+  "ratio": 1.333,
+  "author": "Koefbac",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sopot,_ul._Bohater%C3%B3w_Monte_Cassino_44_-_apteka.jpg",
   "auto": "venue"
  },
  "Underground Pub|Rzeszów": {
