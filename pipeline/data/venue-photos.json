@@ -6445,6 +6445,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
+ "Mielżyńskiego 27/29|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/mielzynskiego-27-29-poznan.jpg",
+  "ratio": 0.669,
+  "author": "JDavid",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pozna%C5%84_Adam_Mickiewicz_statue_Mielzynskiego_2010-07.jpg",
+  "auto": "venue"
+ },
  "Mieszka I 73|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -7438,6 +7446,14 @@
   "auto": "venue"
  },
  "Osiedle Przyjaźni 136|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Osiedle Zwycięstwa 110|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
   "author": "Radomil",
@@ -8826,6 +8842,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Bydgoszcz,_Przysta%C5%84_Bydgoszcz,_okna.jpg",
   "auto": "venue"
+ },
+ "Przystań Kiekrz|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
  },
  "Przędzalniana 60 lok 10 I piętro|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
