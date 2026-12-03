@@ -597,6 +597,15 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Beer&Bones - Craft Beer & Mead|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "BeerStation Żurawia|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -5960,6 +5969,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Stary_Browar_Pozna%C5%84_RB1.JPG",
   "auto": "venue"
  },
+ "MAL Grójecka 109|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "MDK Barcin|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
   "ratio": 3.422,
@@ -8780,6 +8798,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Połczyńska 4|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/polczynska-4-warszawa.jpg",
+  "ratio": 1.48,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Po%C5%82czy%C5%84ska_na_wysoko%C5%9Bci_ul._Sochaczewskiej_w_Warszawie_2018.jpg",
+  "auto": "venue"
+ },
  "Południk 2.0|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -10664,6 +10690,14 @@
   "author": "Halina Frederiksen",
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Stary_Rynek_-_panoramio.jpg",
+  "auto": "venue"
+ },
+ "Stawki 3|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/stawki-3-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "Emptywords",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Osiedle_Stawki_2021_aerial2.jpg",
   "auto": "venue"
  },
  "Stawowa 30|Wrocław": {
