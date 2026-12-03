@@ -1800,6 +1800,15 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "DZiK|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Daleka 13|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -7366,6 +7375,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "OSiR Mokotów|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "OSiR Wągrowiec|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -9934,6 +9952,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Sala Wiejska w Wólce Pełkińskiej|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
  "Sala Witrażowa|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -11468,6 +11494,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Targowa_Street_Synagogue_in_Warsaw_20.jpg",
   "auto": "venue"
  },
+ "Targowa 72|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/targowa-72-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Targowa_w_Warszawie_2022a.jpg",
+  "auto": "venue"
+ },
  "Tawerna Korsarz|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -11476,6 +11510,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Tawerna Żeglarska|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
  },
  "Teatr Atelier Sopot|Sopot": {
   "image": "https://plusoneapp.pl/img/obiekty/teatr-atelier-sopot-sopot.jpg",
@@ -13658,6 +13700,14 @@
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
+ },
+ "Świątynia Opatrzności Bożej w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/swiatynia-opatrznosci-bozej-w-warszawie-warszawa.jpg",
+  "ratio": 1.499,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:%C5%9Awi%C4%85tynia_Opatrzno%C5%9Bci_Bo%C5%BCej_w_Warszawie_2020.jpg",
+  "auto": "venue"
  },
  "Świętego Ducha 4|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/swietego-ducha-4-szczecin.jpg",
