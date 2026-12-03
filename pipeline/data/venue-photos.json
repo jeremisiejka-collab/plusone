@@ -841,6 +841,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
+ "Bolechowo (województwo wielkopolskie)|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/bolechowo-wojewodztwo-wielkopolskie-poznan.jpg",
+  "ratio": 1.667,
+  "author": "Solaris",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Solaris_Bolechowo_(001).jpg",
+  "auto": "venue"
+ },
  "Bolechowo|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -2479,6 +2487,14 @@
   "author": "Ingo Mehling",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
+ "Faraway Cafe&Lunch|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
  "Filharmonia Krakowska|Kraków": {
@@ -6806,6 +6822,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warszawa_Cytadela_(dron2).jpg",
   "auto": "venue"
  },
+ "Muzeum Ziemi Średzkiej \"Dwór w Koszutach\"|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
  "Muzeum i Centrum Ruchu Harcerskiego / Muzeum Krakowa|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -6853,6 +6877,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Bydgoszcz_M%C3%B3zg_2019.jpg",
   "auto": "venue"
+ },
+ "Młodzieżowy Dom Kultury Nr 1 w Poznaniu|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
  },
  "Młynarska 1A|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
@@ -7492,6 +7524,14 @@
   "author": "WikipedyjniAK",
   "license": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Orlen_Stadion_2025.jpg"
+ },
+ "Os. Orła Białego 20|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/os-orla-bialego-20-poznan.jpg",
+  "ratio": 1.178,
+  "author": "Polish govt",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Order_of_White_Eagle_Poland.jpg",
+  "auto": "venue"
  },
  "Osiedle Fabianowo-Kotowo|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/osiedle-fabianowo-kotowo-poznan.jpg",
@@ -11112,6 +11152,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w,_ul._S%C5%82awkowska_10.JPG",
   "auto": "venue"
+ },
+ "Słowiańska 70c|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
  },
  "Służewski Dom Kultury|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/sluzewski-dom-kultury-warszawa.jpg",
