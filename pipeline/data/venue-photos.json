@@ -3844,6 +3844,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Congress_Centre_from_balloon_-_2.jpg",
   "auto": "venue"
  },
+ "IMC Centrum Zdrowia|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "IVY Bar|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -12351,6 +12359,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Dworzec,_perony.jpg",
   "auto": "venue"
  },
+ "Wrocław Jagodno|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/wroclaw-jagodno-wroclaw.jpg",
+  "ratio": 1.916,
+  "author": "autor nieznany",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-Jagodno.jpg",
+  "auto": "venue"
+ },
  "Wrocław – plener|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -12630,6 +12646,14 @@
   "author": "Stanisław Węsławski",
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
+ "ZSP Krzeptów ul.Reymonta 1|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
  "ZSP nr 3 w Gdyni|Gdynia": {
@@ -13382,6 +13406,14 @@
   "author": "mamik",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_%C5%9Awidnicka_12-16_-_fotopolska.eu_(293524).jpg",
+  "auto": "venue"
+ },
+ "Świdnicka 37|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/swidnicka-37-wroclaw.jpg",
+  "ratio": 1.52,
+  "author": "Ausir",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw_Swidnicka_2005_1.jpg",
   "auto": "venue"
  },
  "Świdnicka 40|Wrocław": {
