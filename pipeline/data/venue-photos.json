@@ -6682,6 +6682,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Monopol Katowice|Katowice": {
+  "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
+  "ratio": 0.667,
+  "author": "Lestat (Jan Mehlich)",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
+  "auto": "city"
+ },
  "Monte Cassino 6|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/monte-cassino-6-szczecin.jpg",
   "ratio": 2.116,
@@ -8589,6 +8597,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
+ },
+ "Politechnika Poznańska|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/politechnika-poznanska-poznan.jpg",
+  "ratio": 1.501,
+  "author": "Nostrix",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rektorat_Politechniki_Pozna%C5%84skiej_03.JPG",
+  "auto": "venue"
  },
  "Politechnika Wrocławska|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/politechnika-wroclawska-wroclaw.jpg",
