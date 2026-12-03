@@ -6630,6 +6630,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Muzeum Architektury we Wrocławiu|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/muzeum-architektury-we-wroclawiu-wroclaw.jpg",
+  "ratio": 1.195,
+  "author": "autor nieznany",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw_Muzeum_Architektury.jpg",
+  "auto": "venue"
+ },
  "Muzeum Drukarstwa|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/muzeum-drukarstwa-warszawa.jpg",
   "ratio": 1.612,
@@ -8522,6 +8530,14 @@
   "author": "Kazimierz Mendlik",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Widok_z_parkingu_przy_Alei_Powsta%C5%84c%C3%B3w_Wielkopolskich_Bydgoszcz-%C5%9Ar%C3%B3dmie%C5%9Bcie_-_panoramio.jpg",
+  "auto": "venue"
+ },
+ "Powstańców Wielkopolskich 16|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/powstancow-wielkopolskich-16-poznan.jpg",
+  "ratio": 0.75,
+  "author": "autor nieznany",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pomnik_Powsta%C5%84c%C3%B3w_Wlkp_Pozna%C5%84_detal.jpg",
   "auto": "venue"
  },
  "Powstańców Śląskich 95|Wrocław": {
@@ -12703,6 +12719,14 @@
   "author": "Ingo Mehling",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
+ "Zimin|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
  "Zmiana Klimatu|Białystok": {
