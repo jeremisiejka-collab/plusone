@@ -2914,6 +2914,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
  },
+ "Gdańska 160|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdanska-160-bydgoszcz.jpg",
+  "ratio": 1.333,
+  "author": "Wikibenchris",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bydgoszcz-Gda%C5%84ska-160.jpg",
+  "auto": "venue"
+ },
  "Gdańska 20|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/gdanska-20-bydgoszcz.jpg",
   "ratio": 1.501,
@@ -12480,6 +12488,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Mostek_i_nowe_osiedle_-_nucek_-_panoramio.jpg",
   "auto": "venue"
  },
+ "Willa Tiede|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
+ },
  "William Rabbit & Co. - Magic Spot|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -12568,6 +12584,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Wojska Polskiego 2|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/wojska-polskiego-2-szczecin.jpg",
+  "ratio": 1.333,
+  "author": "Szczecinolog",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wojska_Polskiego_Avenue_in_Szczecin,_2022_(2).jpg",
+  "auto": "venue"
  },
  "Wojska Polskiego 84|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/wojska-polskiego-84-szczecin.jpg",
