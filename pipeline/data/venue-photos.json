@@ -6530,6 +6530,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Miejsce X|Reszel": {
+  "image": "https://plusoneapp.pl/img/obiekty/miejsce-x-reszel.jpg",
+  "ratio": 1.502,
+  "author": "image/photo was taken by Wikipedia and Wikimedia Commons user Ludwig Schneider. ",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Reszel_widok_Starego_Miasta_i_Zamku_05.JPG",
+  "auto": "city"
+ },
  "Miejski Dom Kultury \"Koszutka\"|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/miejski-dom-kultury-koszutka-katowice.jpg",
   "ratio": 1.225,
@@ -10155,6 +10163,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Sanktuarium św. Jakuba Apostoła w Lęborku|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
  },
  "Sarego 7 / 10A|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
