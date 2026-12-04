@@ -8783,6 +8783,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Relief_at_Portowa_4_Street_in_Gdynia.jpg",
   "auto": "venue"
  },
+ "Porucznika Jana Białka 9|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Posąg Światowida w Gajownikach|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/posag-swiatowida-w-gajownikach-bialystok.jpg",
   "ratio": 1.501,
