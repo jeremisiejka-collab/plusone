@@ -6391,6 +6391,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Mastak|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Matejki 10|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/matejki-10-rzeszow.jpg",
   "ratio": 0.634,
@@ -9808,6 +9817,14 @@
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
+ },
+ "Rynek 6|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/rynek-6-wroclaw.jpg",
+  "ratio": 1.497,
+  "author": "czernik.jerzy",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw_Polska_rynek_-_panoramio_(5).jpg",
+  "auto": "venue"
  },
  "Rynek Bochnia|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
