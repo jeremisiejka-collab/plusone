@@ -1594,6 +1594,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "City Hall Club|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
+ },
  "City Hotel Bydgoszcz|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/city-hotel-bydgoszcz-bydgoszcz.jpg",
   "ratio": 1.504,
@@ -6554,6 +6562,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:MdkKoszutka.jpg",
   "auto": "venue"
  },
+ "Miejski Dom Kultury Filia nr 2 Klub miłośników|Katowice": {
+  "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
+  "ratio": 0.667,
+  "author": "Lestat (Jan Mehlich)",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
+  "auto": "city"
+ },
  "Miejski Dom Kultury Koszutka|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/miejski-dom-kultury-koszutka-katowice.jpg",
   "ratio": 1.225,
@@ -8508,6 +8524,14 @@
   "author": "Lowdown",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:WO%C5%9AP_footbridge_over_Pi%C5%82sudskiego_Street_in_Rzesz%C3%B3w_(2025)b.jpg",
+  "auto": "venue"
+ },
+ "Plac Centralny (Plac Defilad)|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/plac-centralny-plac-defilad-warszawa.jpg",
+  "ratio": 1.501,
+  "author": "Cybularny",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_Warszawa_plac_Centralny,_2.jpg",
   "auto": "venue"
  },
  "Playhaus|Kraków": {
