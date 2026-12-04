@@ -2677,6 +2677,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Franciszkańska 2|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/franciszkanska-2-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Four.mg",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ul._Franciszka%C5%84ska_w_Poznaniu.jpg",
+  "auto": "venue"
+ },
  "Francuska 180A|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
   "ratio": 0.667,
