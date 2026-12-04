@@ -2635,6 +2635,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Fort_Sokolnickiego_w_Warszawie_2023.jpg",
   "auto": "venue"
  },
+ "Fort Wola 22|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/fort-wola-22-warszawa.jpg",
+  "ratio": 2.081,
+  "author": "Qkiel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort_Wola,_Warszawa_(1).jpg",
+  "auto": "venue"
+ },
  "Forteca Kręgliccy - Targ|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -11800,6 +11808,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Old_Times_Garage.jpg",
   "auto": "venue"
  },
+ "Teatr Palladium|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Teatr Polski w Poznaniu od 1875|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -12043,6 +12060,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Trojka Bielsk Podlaski|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
  "Trzebawie|Szczecin": {
