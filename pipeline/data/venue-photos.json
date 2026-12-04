@@ -1149,6 +1149,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
+ "Cedyńska 2-4/3|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/cedynska-2-4-3-szczecin.jpg",
+  "ratio": 1.333,
+  "author": "Szczecinolog",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2_Cedy%C5%84ska_Street_in_Szczecin,_2022.jpg",
+  "auto": "venue"
+ },
  "Cegielniana 114|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -13491,6 +13499,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "ul Kruszwicka 1|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/ul-kruszwicka-1-bydgoszcz.jpg",
+  "ratio": 1.333,
+  "author": "rysnal",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bydgoszcz_ul._Kruszwicka_-_panoramio.jpg",
+  "auto": "venue"
  },
  "ul M. Konopnickiej 26|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/ul-m-konopnickiej-26-krakow.jpg",
