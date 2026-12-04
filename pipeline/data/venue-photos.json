@@ -786,6 +786,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Blue City Centrum Handlowe|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/blue-city-centrum-handlowe-warszawa.jpg",
+  "ratio": 1.102,
+  "author": "Panek",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_office_2_warszawa_2023.jpg",
+  "auto": "venue"
+ },
  "Blue City|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/blue-city-warszawa.jpg",
   "ratio": 1.494,
@@ -12221,6 +12229,14 @@
   "author": "Adrian Grycuk",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Uniwersytet_Muzyczny_Fryderyka_Chopina_wej%C5%9Bcie_g%C5%82%C3%B3wne_2018.jpg",
+  "auto": "venue"
+ },
+ "Uniwersytet SWPS|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/uniwersytet-swps-warszawa.jpg",
+  "ratio": 1.502,
+  "author": "Uniwersal2022",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Uniwersytet_SWPS_w_Warszawie.jpg",
   "auto": "venue"
  },
  "Uniwersytet im. Adama Mickiewicza w Poznaniu|Poznań": {
