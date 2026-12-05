@@ -697,6 +697,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:20200509_182918_Bia%C5%82%C3%B3wny_Street_in_Bia%C5%82ystok_May_2020.jpg",
   "auto": "venue"
  },
+ "Biblioteka z Pasją|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Bielany|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/bielany-warszawa.jpg",
   "ratio": 1.333,
@@ -2952,6 +2960,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Galeria im. Sleńdzińskich w Białymstoku|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
  "Galeria Świdnicka|Wrocław": {
@@ -6986,6 +7002,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Muzeum_Narodowe_w_Warszawie.jpg",
   "auto": "venue"
+ },
+ "Muzeum Obojga Narodów w Bielsku Podlaskim|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
  },
  "Muzeum Okręgowe im. Leona Wyczółkowskiego w Bydgoszczy|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/muzeum-okregowe-im-leona-wyczolkowskiego-w-bydgoszczy-bydgoszcz.jpg",
