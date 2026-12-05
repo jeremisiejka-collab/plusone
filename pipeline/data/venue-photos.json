@@ -11307,6 +11307,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
+ "Swoszowice centrum- wiele załatwionych spraw|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Synagoga Pod Białym Bocianem we Wrocławiu|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/synagoga-pod-bialym-bocianem-we-wroclawiu-wroclaw.jpg",
   "ratio": 1.499,
@@ -13199,6 +13207,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
+ },
+ "Zachęta — Narodowa Galeria Sztuki|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/zacheta-narodowa-galeria-sztuki-warszawa.jpg",
+  "ratio": 1.695,
+  "author": "rdrozd",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zach%C4%99ta_-_budynek_z_oddalenia.jpg",
+  "auto": "venue"
  },
  "Zachęta|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
