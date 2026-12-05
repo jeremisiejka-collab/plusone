@@ -8664,6 +8664,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Poczta Główna|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/poczta-glowna-krakow.jpg",
+  "ratio": 1.185,
+  "author": "Taxiarchos228",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakau_-_Hauptpost.jpg",
+  "auto": "venue"
+ },
  "Pocztowa 16|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/pocztowa-16-katowice.jpg",
   "ratio": 1.501,
