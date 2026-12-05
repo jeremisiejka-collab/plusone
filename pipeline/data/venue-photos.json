@@ -657,6 +657,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Białorus Hajnówka|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Białostocki Ośrodek Kultury|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/bialostocki-osrodek-kultury-bialystok.jpg",
   "ratio": 1.501,
@@ -953,6 +961,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Browary Warszawskie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/browary-warszawskie-warszawa.jpg",
+  "ratio": 1.135,
+  "author": "Henryk Jurko",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Warzelniaa_Warszawskie_Zak%C5%82ady_Piwowarskie_lata_70..jpg",
+  "auto": "venue"
  },
  "Budryka 4|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/budryka-4-krakow.jpg",
@@ -7617,6 +7633,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Ogrodowa 28|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
  "Ogrody Ulricha|Warszawa": {
