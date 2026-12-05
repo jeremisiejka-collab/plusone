@@ -10856,6 +10856,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Stadion_Piasta_Gliwice_05.JPG"
  },
+ "Stadion Narodowy w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/stadion-narodowy-w-warszawie-warszawa.jpg",
+  "ratio": 1.78,
+  "author": "Arne Müseler",
+  "license": "CC BY-SA 3.0 de",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Stadium_Warsaw_aerial_view_2.jpg",
+  "auto": "venue"
+ },
  "Stadion Radomiaka|Radom": {
   "image": "https://plusoneapp.pl/img/obiekty/stadion-radomiaka-radom.jpg",
   "ratio": 1.5,
@@ -11639,6 +11647,14 @@
   "author": "Michalwitulski",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w,_ul._S%C5%82awkowska_10.JPG",
+  "auto": "venue"
+ },
+ "Słodowiec|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/slodowiec-warszawa.jpg",
+  "ratio": 1.563,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Zbigniewa_Romaszewskiego_w_Warszawie_2021.jpg",
   "auto": "venue"
  },
  "Słowiańska 70c|Poznań": {
