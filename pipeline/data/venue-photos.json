@@ -4655,6 +4655,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Badeni_Palace,_7-9_Pijarska_street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
   "auto": "venue"
  },
+ "Kawiarnia Mleko Uciekło|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Kawiarnia Pomorska15|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
   "ratio": 3.422,
@@ -12497,6 +12505,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Akademia_Sztuk_Pi%C4%99knych_w_Poznaniu.jpg",
   "auto": "venue"
  },
+ "Uniwersytet Civitas|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/uniwersytet-civitas-warszawa.jpg",
+  "ratio": 0.646,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Kultury_i_Nauki_2019.jpg",
+  "auto": "venue"
+ },
  "Uniwersytet Kazimierza Wielkiego w Bydgoszczy|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/uniwersytet-kazimierza-wielkiego-w-bydgoszczy-bydgoszcz.jpg",
   "ratio": 1.78,
@@ -13536,6 +13552,14 @@
   "author": "MOs810",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Zamkowa_St._Poznan.JPG",
+  "auto": "venue"
+ },
+ "Zamkowa 3|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/zamkowa-3-rzeszow.jpg",
+  "ratio": 1.333,
+  "author": "Lowdown",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Polskie_Radio_Rzesz%C3%B3w_at_3_Zamkowa_Street_in_Rzesz%C3%B3w.jpg",
   "auto": "venue"
  },
  "Zamoyskiego 50|Kraków": {
