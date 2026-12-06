@@ -637,6 +637,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Bazar Lotników|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/bazar-lotnikow-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "Wistula",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bazar_Lotnikow,_1,_aleja_Lotnik%C3%B3w,_Warsaw_(1).jpg",
+  "auto": "venue"
+ },
  "Bazylika Świętej Trójcy w Krakowie|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/bazylika-swietej-trojcy-w-krakowie-krakow.jpg",
   "ratio": 0.623,
