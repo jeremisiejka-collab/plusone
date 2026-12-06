@@ -4872,6 +4872,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Mikro_01_Vetulani.jpg",
   "auto": "venue"
  },
+ "Kino Muranów|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/kino-muranow-warszawa.jpg",
+  "ratio": 1.506,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Kino_Muran%C3%B3w_w_Warszawie_2017.jpg",
+  "auto": "venue"
+ },
  "Kino Muza w Poznaniu|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -8501,6 +8509,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Park_Kombatant%C3%B3w_w_Warszawie_2019a.jpg",
   "auto": "venue"
  },
+ "Park Kępa Potocka|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/park-kepa-potocka-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "Emptywords",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lacha_Potocka_Kepa_Potocka_Warsaw_2022_aerial.jpg",
+  "auto": "venue"
+ },
  "Park Lotników Polskich|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/park-lotnikow-polskich-krakow.jpg",
   "ratio": 0.651,
@@ -10882,6 +10898,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:UlicaSkawi%C5%84ska-WidokNaZach%C3%B3d-POL,_Krak%C3%B3w.jpg",
   "auto": "venue"
+ },
+ "Skawiński Rynek|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Skoki gmina|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
