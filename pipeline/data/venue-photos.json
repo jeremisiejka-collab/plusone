@@ -11132,6 +11132,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Stadion_Widzewa_%C5%81%C3%B3d%C5%BA_przy_zachodzie_s%C5%82o%C5%84ca_-_mecz_(cropped).png"
  },
+ "Stadion Miejski Widzewa|Łódź": {
+  "image": "https://plusoneapp.pl/img/obiekty/stadion-miejski-widzewa-lodz.png",
+  "ratio": 2.078,
+  "author": "Domajnik87 (FlightLevel.pl)",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stadion_Widzewa_%C5%81%C3%B3d%C5%BA_przy_zachodzie_s%C5%82o%C5%84ca_-_mecz_(cropped).png",
+  "auto": "venue"
+ },
  "Stadion Miejski im. Floriana Krygiera|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/stadion-miejski-im-floriana-krygiera-szczecin.jpg",
   "ratio": 1.5,
