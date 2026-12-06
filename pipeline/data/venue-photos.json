@@ -2370,6 +2370,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Dębowa 18|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/debowa-18-krakow.jpg",
+  "ratio": 1.333,
+  "author": "SuperTank17",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:White_Zastava_1100p_on_D%C4%99bowa_street_in_Krak%C3%B3w_(6).jpg",
+  "auto": "venue"
+ },
  "Długa 16a|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -5984,6 +5992,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Kurkowa_Street_in_Szczecin,_September_2022_01.jpg",
   "auto": "venue"
  },
+ "Kuźnia Kulturalna|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "LKJ Zabajka|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
   "ratio": 0.75,
@@ -6341,6 +6358,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:2024-07_Katowice_MDK_Bogucice-Zawodzie_(1).jpg",
   "auto": "venue"
+ },
+ "MDK Dom Harcerza Reymonta 18|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "MDK Łaziska Górne|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
@@ -6931,6 +6956,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
+ },
+ "Mikołaja Reja 9|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/mikolaja-reja-9-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "lelekwp",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Plac_Grunwaldzki,_Wroc%C5%82aw,_Poland_-_panoramio_(49).jpg",
+  "auto": "venue"
  },
  "Mikołajska 4/6|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/mikolajska-4-6-krakow.jpg",
@@ -13116,6 +13149,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
+ "Wietora 13-15|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Wilcza 31/4A|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -14008,6 +14049,14 @@
  },
  "os. Górali 4|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/os-gorali-4-krakow.jpg",
+  "ratio": 1.805,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:OsiedleG%C3%B3rali-WidokOdWschodu-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
+ "os. Górali 5|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/os-gorali-5-krakow.jpg",
   "ratio": 1.805,
   "author": "Mach240390",
   "license": "CC BY 4.0",
