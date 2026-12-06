@@ -7924,6 +7924,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Order_of_White_Eagle_Poland.jpg",
   "auto": "venue"
  },
+ "Osada Bernadowo 15|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Osiedle Fabianowo-Kotowo|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/osiedle-fabianowo-kotowo-poznan.jpg",
   "ratio": 1.333,
@@ -11631,6 +11639,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Szkoła Podstawowa nr 81 w Gdańsku|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Szkoła Podstawowa w Janowcu Wielkopolskim|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
   "ratio": 3.422,
@@ -13951,6 +13967,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Ulica_Nowy_%C5%9Awiat_w_Warszawie_2015.JPG",
   "auto": "venue"
+ },
+ "ul.Warszawska 111|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
  },
  "ul.noakowskiego 10|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/ul-noakowskiego-10-warszawa.jpg",
