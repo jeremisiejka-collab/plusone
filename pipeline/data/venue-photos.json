@@ -50,6 +50,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "AGH Kraków|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/agh-krakow-krakow.jpg",
+  "ratio": 1.333,
+  "author": "Паўлюк Шапецька",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%96%D1%81%D0%BB%D0%B0_%D0%91%D1%8B%D0%B4%D0%B3%D0%B0%D1%88%D1%87_-_%D0%90%D0%97%D0%A1_%D0%90%D0%93%D0%A5_%D0%9A%D1%80%D0%B0%D0%BA%D0%B0%D1%9E.jpg",
+  "auto": "venue"
+ },
  "ALOHA - Food|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
   "ratio": 0.75,
@@ -9360,6 +9368,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "Przed·Pokój H13 - Centrum Aktywności Lokalnej na Przedmieściu Świdnickim|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Przejście Garncarskie 2|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/przejscie-garncarskie-2-wroclaw.jpg",
   "ratio": 1.333,
@@ -9407,6 +9423,14 @@
   "author": "Lestat (Jan Mehlich)",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
+  "auto": "city"
+ },
+ "Przewrotki|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Przyborowo|Poznań": {
@@ -10083,6 +10107,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Rynek Podgórski w Krakowie|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/rynek-podgorski-w-krakowie-krakow.jpg",
+  "ratio": 1.928,
+  "author": "Zygmunt Put",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Podg%C3%B3rski_Market_Square,_view_from_S,_Podg%C3%B3rze,_Krak%C3%B3w,_Poland.jpg",
+  "auto": "venue"
+ },
  "Rynek Podgórski|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/rynek-podgorski-krakow.jpg",
   "ratio": 1.928,
@@ -10169,6 +10201,14 @@
   "author": "Emptywords",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Ulica_Rzymowskiego_w_Warszawie_2021.jpg",
+  "auto": "venue"
+ },
+ "Rękawka 10/2|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/rekawka-10-2-krakow.jpg",
+  "ratio": 1.285,
+  "author": "autor nieznany",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rekawki_Krakow.jpg",
   "auto": "venue"
  },
  "SALA ZIEMI POZNAŃ CONGRESS CENTER|Poznań": {
@@ -10793,6 +10833,14 @@
   "author": "Pit1233",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
+ "Solne Miasto w Wieliczce|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Sopoteka|Gdynia": {
