@@ -4300,6 +4300,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Katowice-%C5%9Ar%C3%B3dmie%C5%9Bcie_N_-_ul._Sobieskiego_(2).jpg",
   "auto": "venue"
  },
+ "Jana Kochanowskiego 4|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/jana-kochanowskiego-4-wroclaw.jpg",
+  "ratio": 0.646,
+  "author": "Jan Kochanowski (1530-1584)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kochanowski_-_Treny_(1583).jpg",
+  "auto": "venue"
+ },
  "Jana Kossakowskiego 26/28|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -11850,6 +11858,14 @@
  },
  "Synagoga Pod Białym Bocianem we Wrocławiu|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/synagoga-pod-bialym-bocianem-we-wroclawiu-wroclaw.jpg",
+  "ratio": 1.499,
+  "author": "Isabelles Knowledge",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Synagoge_zum_Wei%C3%9Fen_Storch_Fotografin_Isabelle_Knispel.jpg",
+  "auto": "venue"
+ },
+ "Synagoga Pod Białym Bocianem|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/synagoga-pod-bialym-bocianem-wroclaw.jpg",
   "ratio": 1.499,
   "author": "Isabelles Knowledge",
   "license": "CC BY-SA 4.0",
