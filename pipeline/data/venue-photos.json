@@ -269,6 +269,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Ambasada Muzyki Tradycyjnej|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Amor por Tango|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -6667,6 +6676,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:PL-PK_Rzesz%C3%B3w,_Jana_Matejki_4_2016-08-30--10-35-32-001.jpg",
   "auto": "venue"
  },
+ "Mazowiecka 12|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/mazowiecka-12-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "Cybularny",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:2022_Warszawa-Weso%C5%82a_przystanek_Mazowiecka_01,_1.jpg",
+  "auto": "venue"
+ },
  "Mazowiecka 2/4|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/mazowiecka-2-4-warszawa.jpg",
   "ratio": 1.007,
@@ -8864,6 +8881,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Pijarska 119|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Piknik Nauki|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
