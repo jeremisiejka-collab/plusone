@@ -8932,6 +8932,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "Piastów 7|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/piastow-7-szczecin.jpg",
+  "ratio": 1.501,
+  "author": "Szczecinolog",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Piast%C3%B3w_Avenue_in_Szczecin_(1).JPG",
+  "auto": "venue"
+ },
  "Pierwszej Brygady 35|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -13708,6 +13716,14 @@
   "author": "SuperGlob",
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
+ "Wydział Prawa i Administracji Uniwersytetu Szczecińskiego ul. Narutowicza 17a|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
  "Wydział Prawa i Administracji Uniwersytetu Szczecińskiego|Szczecin": {
