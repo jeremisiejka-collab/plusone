@@ -2036,6 +2036,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
+ "Dmowskiego 105|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
  "DoSopotu Cocktails&Food - Wrocław|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -2426,6 +2434,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Dąbrówka Poznań|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/dabrowka-poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Jerzy",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Poznan_LOVII.jpg",
+  "auto": "venue"
  },
  "Dębowa 18|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/debowa-18-krakow.jpg",
@@ -15038,6 +15054,14 @@
   "auto": "venue"
  },
  "Święty Marcin 80/82|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "św. Marcin 45/Pasaż pod Złotą Kulą|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
   "author": "Radomil",
