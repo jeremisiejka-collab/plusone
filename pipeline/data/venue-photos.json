@@ -6588,6 +6588,15 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Magazyn Sztuk pracownia Ośrodka Kultury Ochoty|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Make Up Academy by Dorota LANGE|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
   "ratio": 1.501,
@@ -7870,6 +7879,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
+ },
+ "Nowy Teatr|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/nowy-teatr-warszawa.jpg",
+  "ratio": 1.494,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Nowy_Teatr_w_Warszawie_2020.jpg",
+  "auto": "venue"
  },
  "Nowy Świat|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/nowy-swiat-warszawa.jpg",
