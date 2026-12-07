@@ -4218,6 +4218,15 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Instituto Cervantes Varsovia|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Instytut Bliskiego i Dalekiego Wschodu UJ|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/instytut-bliskiego-i-dalekiego-wschodu-uj-krakow.jpg",
   "ratio": 1.333,
@@ -4258,6 +4267,15 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
+ },
+ "Jabeerwocky Warszawa|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Jabłeczna 18|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
@@ -14411,6 +14429,15 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Statuta_Casimiri_Magni._1501-1523_(160073203)_(cropped).jpg",
   "auto": "venue"
+ },
+ "ul.Krucza 23/31|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "ul.Nowy Świat 7|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/ul-nowy-swiat-7-warszawa.jpg",
