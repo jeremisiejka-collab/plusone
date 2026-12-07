@@ -3457,6 +3457,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Ul._Graniczna_32.jpg",
   "auto": "venue"
  },
+ "Grażyńskiego 47|Katowice": {
+  "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
+  "ratio": 0.667,
+  "author": "Lestat (Jan Mehlich)",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
+  "auto": "city"
+ },
  "Green Loft Gdynia|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/green-loft-gdynia-gdynia.jpg",
   "ratio": 1.333,
@@ -13685,6 +13693,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Wodna 24|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/wodna-24-poznan.jpg",
+  "ratio": 1.333,
+  "author": "MOs810",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wodna_Street_in_Poznan.JPG",
+  "auto": "venue"
  },
  "Wojciecha Oczki 1A|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
