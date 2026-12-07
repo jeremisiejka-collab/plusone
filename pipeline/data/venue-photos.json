@@ -3838,6 +3838,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Hala Sportowa|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Hala Sportowo-Widowiskowa w Bolszewie|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
   "ratio": 2.27,
@@ -5770,6 +5778,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul._Stawarza_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Benedykta_A-202M_(1).jpg",
   "auto": "venue"
  },
+ "Kościół św. Idziego w Krakowie|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/kosciol-sw-idziego-w-krakowie-krakow.jpg",
+  "ratio": 1.481,
+  "author": "Zygmunt Put",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Church_of_St._Giles,_67_Grodzka_street,_Old_Town,_Krakow,_Poland.jpg",
+  "auto": "venue"
+ },
  "Krakowska 180|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/krakowska-180-wroclaw.jpg",
   "ratio": 0.559,
@@ -6271,6 +6287,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:02022_0170_Cafe_Liberty_Krak%C3%B3w.jpg",
   "auto": "venue"
+ },
+ "Liceum Ogólnokształcące im. Marii Skłodowskiej Curie w Skawinie|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Lila Park Centrum Bankietowe wesela|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
@@ -11593,6 +11617,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Stary Port|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Stary Rynek 56|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/stary-rynek-56-poznan.jpg",
   "ratio": 1.433,
@@ -14258,6 +14290,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Warszawa_Zlote_Tarasy_(dron).jpg",
   "auto": "venue"
+ },
+ "Złotego Wieku 14|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "barStudio|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
