@@ -2160,6 +2160,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Dom Rzemiosła|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Dom Studencki nr 1|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/dom-studencki-nr-1-poznan.jpg",
   "ratio": 1.333,
