@@ -4250,6 +4250,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Infor Polska|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/infor-polska-wroclaw.jpg",
+  "ratio": 1.501,
+  "author": "Kontrola",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:00_Wroclaw_Wikimedia_Polska_2019_max.jpg",
+  "auto": "venue"
+ },
  "Instituto Cervantes Varsovia|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -11354,6 +11362,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Stacyjna 4|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/stacyjna-4-wroclaw.jpg",
+  "ratio": 1.778,
+  "author": "Grzegorz W. Tężycki",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-Stacyjna-Legnicka-Zachodnia-131114.jpg",
+  "auto": "venue"
  },
  "Stadion Cracovii im. Józefa Piłsudskiego|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/stadion-cracovii-im-jozefa-pilsudskiego-krakow.jpg",
