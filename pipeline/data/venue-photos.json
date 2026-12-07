@@ -11903,6 +11903,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Szczecin Floating Garden|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-floating-garden-szczecin.jpg",
+  "ratio": 1.333,
+  "author": "Szczecinolog",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Konstal_105Na_1065,_tram_line_6,_Szczecin,_2010.jpg",
+  "auto": "venue"
+ },
  "Szczecin|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
