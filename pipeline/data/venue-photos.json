@@ -4739,6 +4739,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Ulica_Karowa_w_Warszawie_2019.jpg",
   "auto": "venue"
  },
+ "Kasina Wielka 672|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Kaskada|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/kaskada-warszawa.jpg",
   "ratio": 1.333,
