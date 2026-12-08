@@ -706,6 +706,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Berka Joselewicza 23|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/berka-joselewicza-23-krakow.jpg",
+  "ratio": 1.778,
+  "author": "Pere prlpz",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Q132735039,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
  "Beyond Music Club & Mundo 71 Music Club|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -4503,6 +4511,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_Jatki_(3).jpg",
   "auto": "venue"
+ },
+ "Jaz Opatowice (Braci Gierymskich 151)|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
  },
  "Jazdów 1|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/jazdow-1-warszawa.jpg",
