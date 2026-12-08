@@ -7548,6 +7548,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw_Muzeum_Architektury.jpg",
   "auto": "venue"
  },
+ "Muzeum Armii Krajowej im. gen. Emila Fieldorfa \"Nila\" w Krakowie|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/muzeum-armii-krajowej-im-gen-emila-fieldorfa-nila-w-krakowie-krakow.jpg",
+  "ratio": 1.499,
+  "author": "Muzeum1942",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Muzeum_AK.jpg",
+  "auto": "venue"
+ },
  "Muzeum Drukarstwa|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/muzeum-drukarstwa-warszawa.jpg",
   "ratio": 1.612,
@@ -10491,6 +10499,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Robotnicza 5 Wrocław|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Rodríguez Foundation|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -10595,6 +10611,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Ruska 46A lok. 401.4|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
  "Ruska 46A|Wrocław": {
