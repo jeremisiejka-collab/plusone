@@ -66,6 +66,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
+ "AMONDO Kino|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "ARTzona / Ośrodek Kultury Norwida|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -2458,6 +2467,15 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Dzielnicowy Ośrodek Kultury Ursynów|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Dąbrówka Poznań|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/dabrowka-poznan-poznan.jpg",
@@ -5936,6 +5954,14 @@
   "author": "Jakub Hałun",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_kosciol_sw_Katarzyny_20070930_1522.jpg",
+  "auto": "venue"
+ },
+ "Kościół św. Anny w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/kosciol-sw-anny-w-warszawie-warszawa.jpg",
+  "ratio": 1.559,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Anny_w_Warszawie_2020.jpg",
   "auto": "venue"
  },
  "Kościół św. Benedykta w Krakowie|Kraków": {
