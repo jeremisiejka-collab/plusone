@@ -2133,6 +2133,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Dom Kultury \"Śródmieście\" w Białymstoku|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Dom Kultury 13 Muz|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -5456,6 +5464,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
   "auto": "city"
+ },
+ "Klub Progresja|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/klub-progresja-warszawa.jpg",
+  "ratio": 0.54,
+  "author": "M kutera",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tim_Yeung_warszawa_progresja_m_kutera_camera.JPG",
+  "auto": "venue"
  },
  "Klub Proxima|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/klub-proxima-warszawa.jpg",
@@ -9488,6 +9504,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Pomnik Jana Kilińskiego w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/pomnik-jana-kilinskiego-w-warszawie-warszawa.jpg",
+  "ratio": 0.75,
+  "author": "Alina Zienowicz Ala z",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Jan_Kilinski_Monument_in_Warsaw_(1).jpg",
+  "auto": "venue"
  },
  "Pomorska 19|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
