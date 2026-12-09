@@ -11,7 +11,7 @@
    }
 */
 
-export const CATEGORIES = ['Clubs', 'Concerts', 'Festivals', 'Theatre', 'Comedy', 'Culture', 'Sport', 'Family', 'Other'];
+export const CATEGORIES = ['Clubs', 'Concerts', 'Festivals', 'Theatre', 'Comedy', 'Culture', 'Sport', 'Family', 'Active', 'Social', 'Games', 'Trips', 'Other'];
 
 /* ISO UTC -> lokalny czas Warszawy "YYYY-MM-DDTHH:mm" */
 const fmt = new Intl.DateTimeFormat('sv-SE', {

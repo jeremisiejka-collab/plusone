@@ -32,7 +32,7 @@ const TOP_HALLS = ['teatr wielki', 'opera narodowa', 'filharmonia narodowa', 'na
 // mniej "wyjściowe": targi, jedzenie, warsztaty, edukacja, wystawy stałe
 const MEH = /\b(food|targi|kiermasz|jarmark|warsztat|zwiedzani|wycieczk|spacer|kurs|szkoleni|konferencj|webinar|wyklad|wystawa|ekspozycj|spotkanie autorskie|kino|seans|bazar|giełd|gield|degustacj|mecz towarzyski)/;
 
-const CAT = { Concerts: 3, Festivals: 3, Clubs: 2.5, Comedy: 2, Theatre: 2, Sport: 2, Family: 1, Culture: 0.5, Other: 0 };
+const CAT = { Concerts: 3, Festivals: 3, Clubs: 2.5, Comedy: 2, Theatre: 2, Sport: 2, Family: 1, Active: 1.5, Social: 1.5, Games: 1, Trips: 0.5, Culture: 0.5, Other: 0 };
 
 export function hotScore(e) {
   const text = fold([e.title, ...(e.artists || []), ...(e.tags || [])].join(' | '));

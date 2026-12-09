@@ -406,7 +406,7 @@ const EVENTS = [
    /data/events.json (public/data w repo) generuje pipeline (pipeline/run.mjs) co 4h przez GitHub Actions.
    Mocki powyżej zostają dla demo biletów, portfela i zaproszeń. */
 const CAT_PL = {Clubs:'Kluby', Concerts:'Koncerty', Festivals:'Festiwale', Theatre:'Teatr', Comedy:'Stand-up',
-  Culture:'Kultura', Sport:'Sport', Family:'Dzieci', Other:'Inne'};
+  Culture:'Kultura', Sport:'Sport', Family:'Dzieci', Active:'Aktywnie', Social:'Poznaj ludzi', Games:'Gry', Trips:'Wycieczki', Other:'Inne'};
 const SRC_PL = {going:'Bilety online', ebilet:'eBilet', ra:'Resident Advisor', go2warsaw:'go2warsaw.pl', sport:'Terminarz ligi', allevents:'Wydarzenia w mieście', pik:'PIK Warszawa', kluby:'Strona klubu'};
 const LIVE = {state:'loading', updatedAt:null, cities:{}};
 const DNI = ['nd','pon','wt','śr','czw','pt','sob'];
@@ -1468,6 +1468,7 @@ function quickRow(){
   return items.length ? `<div class="sc quick-row" style="display:flex;gap:8px;overflow-x:auto">
     ${items.map(([k,l,n])=>`<button class="chip quick" data-act="quick:${k}">${l}<span class="quick-n">${n}</span></button>`).join('')}</div>` : '';
 }
+const OUT_CATS = ['Active','Social','Games','Trips'];
 const scHome = () => {
   const f = collapse(inCity());
   // żadne wydarzenie nie powtarza się między sekcjami: „Już niedługo” bez tego, co jest „Na topie”
@@ -1517,6 +1518,15 @@ const scHome = () => {
       'Najfajniejsze najbliższe wydarzenia', `<button class="shelf-all" data-act="surprise">Zaskocz mnie</button>`, tp.map((e,i)=>heroCard(e,i)).join(''), 'hero-rail') : ''; })()}
   ${shelf('Już niedługo', 'Wybór wydarzeń na najbliższe dni', `<button class="shelf-all" data-act="upcomingList">Cała lista</button>`,
       soon.map((e,i)=>bigCard(e,i)).join('') + `<button class="rail-more" data-act="upcomingList">${ic('chevR',28)}<span>Więcej wydarzeń</span><span class="shelf-sub">Przejdź do pełnej listy</span></button>`, '', 'upcomingList')}
+  ${(()=>{
+    // wyjścia „na co dzień”: run cluby i biegi, treningi, spotkania towarzyskie, planszówki, wycieczki
+    const out = uniqNames(f.filter(e=>OUT_CATS.includes(e.cat) && e.image)).slice(0,14);
+    if(out.length<3) return '';
+    const n = {}; f.forEach(e=>{ if(OUT_CATS.includes(e.cat)) n[e.cat]=(n[e.cat]||0)+1; });
+    return shelf('Wyjdź z domu', 'Biegi, treningi, planszówki, wycieczki i spotkania z ludźmi',
+      `<span class="out-chips">${OUT_CATS.filter(c=>n[c]).map(c=>`<button class="shelf-all" data-act="catGo:${c}">${CAT_PL[c]} · ${n[c]}</button>`).join('')}</span>`,
+      out.map((e,i)=>bigCard(e,i)).join(''), '');
+  })()}
   ${(()=>{
     const bg = collapse(bigAll().sort((a,b)=>(a.city===S.city?0:1)-(b.city===S.city?0:1) || (b.hot-a.hot) || cmpS(a.start,b.start)));
     if(!bg.length) return '';
@@ -2221,6 +2231,7 @@ function act(a){
     case 'copyInvite': try{ navigator.clipboard.writeText(S.lastInvite.link); toast('Link skopiowany'); }catch(e){ toast('Skopiuj link ręcznie',true); } break;
     case 'shareInvite': navigator.share ? navigator.share({title:S.lastInvite.mail.subject, text:S.lastInvite.mail.text}).catch(()=>{}) : act('copyInvite'); break;
     case 'clearInvite': S.lastInvite=null; S.dir=null; render(); break;
+    case 'catGo': S.big=false; S.cat=p1; S.query=''; S.when='all'; S.price='all'; S.sort='date'; S.limit=40; go('list'); break;
     case 'cat': S.cat = p1; S.limit=40; S.dir=null; haptic(5); sfxTap(); render(); break;
     case 'quick': S.big=false; S.cat='Wszystko'; S.query=''; S.sort='date'; S.limit=40; S.prev='home';
       S.when = ['tonight','weekend'].includes(p1) ? p1 : 'all'; S.price = ['free','cheap'].includes(p1) ? p1 : 'all'; haptic(5); go('list'); break;

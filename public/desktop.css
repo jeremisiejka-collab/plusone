@@ -439,3 +439,7 @@ body:not(.demo) .event-art { --r: .8; height: auto !important; aspect-ratio: var
 @media (min-width: 761px) { .web-hero.has-fan .web-hero-meta { bottom: 12px; } }
 @media (max-width: 380px) { .hero-fan { transform: scale(.82); transform-origin: 100% 0; } }
 @media (max-width: 340px) { .hero-fan { display: none; } .web-hero.has-fan .web-hero-mark { display: block; } }
+
+/* „Wyjdź z domu”: skróty do kategorii obok tytułu półki */
+.out-chips { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width: 760px) { .out-chips .shelf-all:nth-child(n+2) { display: none; } }

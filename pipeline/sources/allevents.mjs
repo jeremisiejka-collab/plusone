@@ -28,10 +28,16 @@ const CITIES = { warsaw: 'Warszawa', krakow: 'Kraków', wroclaw: 'Wrocław', gda
 const BIG = new Set(['warsaw', 'krakow', 'wroclaw', 'gdansk', 'poznan']);
 // kategoria allevents → nasza kategoria i liczba stron (duże miasta / pozostałe)
 const CATS = { parties: ['Clubs', 10, 4], music: [null, 6, 3], concerts: ['Concerts', 4, 2], comedy: ['Comedy', 3, 2], 'food-drinks': ['Other', 3, 2],
-  festivals: ['Festivals', 2, 1], art: ['Culture', 2, 1], theatre: ['Theatre', 2, 1] };
+  festivals: ['Festivals', 2, 1], art: ['Culture', 2, 1], theatre: ['Theatre', 2, 1],
+  // wyjścia „na co dzień”: biegi i run cluby, treningi, joga, spotkania towarzyskie, planszówki, wycieczki
+  running: ['Active', 2, 1], fitness: ['Active', 2, 1], yoga: ['Active', 1, 1], sports: ['Sport', 2, 1],
+  meetups: ['Social', 2, 1], games: ['Games', 1, 1], hiking: ['Trips', 1, 1], 'trips-adventures': ['Trips', 1, 0] };
+// słowa do wyszukiwarki („bieganie”, „planszówki”…) dla nowych kategorii
+const CAT_TAGS = { running: ['bieganie', 'run club'], fitness: ['trening', 'fitness'], yoga: ['joga'], meetups: ['poznaj ludzi', 'spotkanie'],
+  games: ['gry', 'planszówki'], hiking: ['góry', 'wycieczka'], 'trips-adventures': ['wycieczka'] };
 // nie „wyjścia”: szkolenia, kursy, biznes, rekrutacje, religijne i senioralne — tych nie pokazujemy
-const JUNK = /szkoleni|\bkurs|webinar|konferencj|networking|rekrutac|\bpraca\b|career|training|workshop for business|seminar|seminari|biznes|business|\bwarsztat(y)? (dla firm|biznes)|discount group|bal seniora|seniorów|msza|trener|rekolekc|modlitw|egzamin|dzień otwarty|targi pracy|\bonline\b|zoom|masterclass|coaching|inwest|kryptowalut|mlm|nieruchomo/i;
-const PER_RUN = 50;          // stron listy na przebieg (co godzinę) — pełny obieg w ok. 7 h
+const JUNK = /szkoleni|\bkurs|webinar|konferencj|networking|rekrutac|\bpraca\b|career|training|workshop for business|seminar|seminari|biznes|business|\bwarsztat(y)? (dla firm|biznes)|discount group|bal seniora|seniorów|msza|trener|rekolekc|modlitw|egzamin|dzień otwarty|targi pracy|\bonline\b|zoom|masterclass|coaching|inwest|kryptowalut|mlm|nieruchomo|półkoloni|kolonie|nabożeństw|church|osteopat|instruktor|fizjoterap|dietetyk/i;
+const PER_RUN = 70;          // stron listy na przebieg (co godzinę) — pełny obieg w ok. 6,5 h
 const KEEP_DAYS = 14;        // wydarzenia widziane w ostatnich 2 tygodniach zostają, nawet gdy allevents chwilowo blokuje
 
 const MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
@@ -167,7 +173,7 @@ export default async function allevents() {
       venue,
       address: e.address.replace(/,?\s*Poland$/i, ''),
       category: cat === 'Other' ? guessCategory(e.title) === 'Other' ? 'Other' : guessCategory(e.title) : cat,
-      tags: [],
+      tags: CAT_TAGS[e.cat] || [],
       image: e.image,
       description: e.interested > 20 ? `${e.interested}+ osób zainteresowanych.` : '',
       url: e.link

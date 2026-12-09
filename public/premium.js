@@ -296,7 +296,7 @@ const scPlan = () => {
 
 /* ---------- podsumowanie wyjść ---------- */
 async function wrappedLoad(){ try{ PREM.wrapped = await apiCall('/api/wrapped'); }catch(e){ PREM.wrapped = {error:e.message}; } if(S.screen==='mywrapped'){ S.dir=null; render(); } }
-const CAT_NAME = {Clubs:'Kluby', Concerts:'Koncerty', Festivals:'Festiwale', Theatre:'Teatr', Comedy:'Stand-up', Culture:'Kultura', Sport:'Sport', Family:'Dla dzieci'};
+const CAT_NAME = {Clubs:'Kluby', Concerts:'Koncerty', Festivals:'Festiwale', Theatre:'Teatr', Comedy:'Stand-up', Culture:'Kultura', Sport:'Sport', Family:'Dla dzieci', Active:'Aktywnie', Social:'Poznaj ludzi', Games:'Gry', Trips:'Wycieczki'};
 /* przykładowe podsumowanie miesiąca (gość, podgląd albo konto bez historii) — prawdziwe miejsca z bazy, liczby przykładowe; bez konfetti */
 function sampleWrapped(){
   const MIES = ['styczeń','luty','marzec','kwiecień','maj','czerwiec','lipiec','sierpień','wrzesień','październik','listopad','grudzień'];
