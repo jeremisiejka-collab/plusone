@@ -156,10 +156,10 @@ body:not(.demo) .demo-only, body:not(.demo) #jumpbar, body.demo .live-only{displ
 /* komputer: przyciski przyklejone do dołu ekranu (Doładuj, Zapłać…) w szerokości strony */
 @media (min-width:761px){
   body:not(.demo) #view > div[style*="position:absolute;bottom:0"]{position:fixed !important;left:50% !important;right:auto !important;
-    width:min(1200px,calc(100% - 80px));transform:translateX(-50%);padding-left:0 !important;padding-right:0 !important}
+    width:min(1360px,calc(100% - 80px));transform:translateX(-50%);padding-left:0 !important;padding-right:0 !important}
 }
 @media (min-width:761px){
-  body:not(.demo) .mapgrid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:40px;align-items:start}
+  body:not(.demo) .mapgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(320px,1fr);gap:40px;align-items:start}
   body:not(.demo) .mapside > div:first-child{padding-top:0 !important}
 }
 .regcard{position:absolute;left:12px;bottom:12px;padding:10px 13px;border-radius:14px;color:#fff;max-width:70%;
@@ -1125,7 +1125,20 @@ const scMap = () => {
   const cities = ok ? mapCities() : [];
   const max = cities[0]?.n || 1, total = cities.reduce((s,c)=>s+c.n,0);
   const byRegion = {}; cities.forEach(c=>byRegion[c.r]=(byRegion[c.r]||0)+c.n);
-  const rad = n => (5 + 17*Math.sqrt(n/max)).toFixed(1);
+  const dot = n => (3.5 + 6*Math.sqrt(n/max)).toFixed(1);
+  // największe miasta = okrągłe zdjęcie najgorętszego wydarzenia z licznikiem; bąble nie nachodzą na siebie
+  // (bliskie mniejsze miasto, np. Gdynia przy Gdańsku, zostaje zwykłym punktem). --s = średnica w % szerokości mapy
+  const bub = new Map(), usedPosters = new Set();
+  if(ok) for(const c of cities){
+    if(bub.size>=12 || c.n<Math.max(8, max*.04)) break;
+    const s = +(8.5 + 7.5*Math.sqrt(c.n/max)).toFixed(1);
+    if([...bub.values()].some(b=>Math.hypot(b.c.x-c.x, b.c.y-c.y) < (b.s+s)*M.w/200*1.15 + 34)) continue;
+    // ta sama trasa gra w kilku miastach — każdy bąbel dostaje inne zdjęcie
+    const pool = c.list.filter(e=>e.image).sort((a,b)=>b.hot-a.hot), best = pool.find(e=>!usedPosters.has(nameKey(e))) || pool[0];
+    if(best) usedPosters.add(nameKey(best));
+    const m = Math.max(s/2, 8.5) + 1.5;
+    bub.set(c.city, {c, s, img:best && best.image, left:clamp(100*c.x/M.w, m, 100-m)});
+  }
   const pin = MAP.pinned && cities.find(c=>c.city===MAP.pinned);
   return `
 <div class="pg" style="padding:64px 0 112px">
@@ -1140,25 +1153,22 @@ const scMap = () => {
     <div id="mapbox" style="position:relative;border-radius:24px;overflow:hidden;background:var(--bg);border:1px solid var(--line);touch-action:manipulation">
       ${!ok ? `<div style="aspect-ratio:1/0.95;display:grid;place-items:center"><span class="mono">Ładuję mapę…</span></div>` : `
       <svg id="mapsvg" viewBox="0 0 ${M.w} ${M.h}" style="display:block;width:100%;height:auto">
-        <defs>
-          <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="7"/></filter>
-          <radialGradient id="dot"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="${PINK_HEX}"/><stop offset="1" stop-color="${PINK_HEX}" stop-opacity=".85"/></radialGradient>
-        </defs>
         <g id="regions">
           ${M.regions.map((r,i)=>`<path class="reg" data-region="${i}" d="${r.rings.map(ringPath).join('')}"/>`).join('')}
         </g>
-        <g id="glows" style="pointer-events:none">
-          ${cities.map(c=>`<circle cx="${c.x}" cy="${c.y}" r="${(rad(c.n)*2.2).toFixed(1)}" fill="${PINK_HEX}" opacity="${(.18+.5*Math.sqrt(c.n/max)).toFixed(2)}" filter="url(#glow)"/>`).join('')}
-        </g>
         <g id="dots">
-          ${[...cities].reverse().map(c=>`<g class="city ${c.city===MAP.pinned?'on':''}" data-city="${esc(c.city)}" transform="translate(${c.x} ${c.y})">
-            ${c.n>=max*.35?`<circle class="pulse" r="${rad(c.n)}"/>`:''}
-            <circle class="hit" r="${Math.max(18,+rad(c.n)+8)}"/>
-            <circle class="core" r="${rad(c.n)}" fill="url(#dot)"/>
-            ${c.n>=Math.max(10,max*.08)?`<text y="${-(+rad(c.n))-12}" text-anchor="middle">${esc(c.city)}</text>`:''}
-          </g>`).join('')}
+          ${[...cities].reverse().map(c=>{ const b = bub.get(c.city), r = b ? (b.s*M.w/200).toFixed(1) : dot(c.n);
+            return `<g class="city ${b?'big':''} ${c.city===MAP.pinned?'on':''}" data-city="${esc(c.city)}" transform="translate(${c.x} ${c.y})">
+            <circle class="hit" r="${Math.max(18,+r+6)}"/>
+            <circle class="core" r="${r}"/>
+          </g>`; }).join('')}
         </g>
       </svg>
+      <div class="mb-layer" aria-hidden="true">
+        ${[...bub.values()].reverse().map(b=>`<div class="mb ${b.c.city===MAP.pinned?'on':''}" data-b="${esc(b.c.city)}" style="left:${b.left.toFixed(2)}%;top:${(100*b.c.y/M.h).toFixed(2)}%;--s:${b.s}">
+          <span class="mb-img">${b.img?`<img src="${esc(b.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</span>
+          <span class="mb-tag"><b>${esc(b.c.city)}</b><i>${b.c.n}</i></span></div>`).join('')}
+      </div>
       <div id="mapcard" class="mapcard"></div>
       <div id="regcard" class="regcard"></div>`}
     </div>
@@ -1202,6 +1212,7 @@ function attachMap(){
   const showCity = (g) => {
     const c = byCity[g.getAttribute('data-city')]; if(!c) return;
     if(cur) cur.classList.remove('hov'); cur = g; g.classList.add('hov');
+    $$('.mb.hov', box).forEach(x=>x.classList.remove('hov')); $$('.mb', box).find(x=>x.dataset.b===c.city)?.classList.add('hov');
     const next = c.list.slice(0,3);
     card.innerHTML = `<div class="row" style="justify-content:space-between;gap:10px">
         <span style="font:600 17px/1.1 var(--d);letter-spacing:-.01em">${esc(c.city)}</span>
@@ -1229,7 +1240,7 @@ function attachMap(){
     card.style.transform = `translate(${left}px,${top}px)`;
     reg.classList.remove('on');
   };
-  const hideCity = () => { if(cur) cur.classList.remove('hov'); cur=null; card.classList.remove('on'); };
+  const hideCity = () => { if(cur) cur.classList.remove('hov'); cur=null; card.classList.remove('on'); $$('.mb.hov', box).forEach(x=>x.classList.remove('hov')); };
   const showRegion = (p) => {
     const i = +p.getAttribute('data-region'), r = byRegion[i];
     reg.innerHTML = `<span class="mono" style="color:var(--t3);letter-spacing:.12em">WOJEWÓDZTWO</span>
