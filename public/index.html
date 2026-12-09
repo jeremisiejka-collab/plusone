@@ -1219,7 +1219,7 @@ function attachMap(){
         <span class="mono" style="color:${PINK_HEX}">${c.n}</span></div>
       <span class="mono" style="display:block;margin:3px 0 10px;color:var(--t3)">${MAP_WHEN.find(w=>w[0]===MAP.when)[1].toLowerCase()} · ${c.n===1?'wydarzenie':'wydarzeń'}</span>
       ${next.map(e=>`<div data-act="ev:${e.id}" style="padding:7px 0;border-top:1px solid var(--line);cursor:pointer">
-        <div style="font:600 13px/1.25 var(--d);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden">${esc(e.name)}</div>
+        <div style="font:600 13px/1.25 var(--d);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden">${esc(sn(e))}</div>
         <div class="mono" style="margin-top:3px;color:var(--t3)">${esc(e.when)}</div></div>`).join('')}
       <button data-act="mapGo:${esc(c.city)}" style="margin-top:8px;width:100%;height:36px;border-radius:11px;background:${PINK_HEX};color:#000;font:700 12px/1 var(--d)">Pokaż wydarzenia</button>`;
     bind(card);
@@ -1316,6 +1316,55 @@ function filtered(){
   }));
 }
 /* ten sam tytuł w tym samym miejscu (spektakl grany 20 razy, festiwal na 3 dni) = jedna karta z liczbą terminów */
+/* Krótki tytuł na kartach (pełny zostaje na stronie wydarzenia): bez dat, miasta, miejsca i dopisków, WERSALIKI → zwykłe litery */
+const ST_SMALL = new Set(['w','we','i','z','ze','na','do','o','u','od','dla','po','pod','nad','przy','czyli','oraz','a','the','of','and','in','at','by','vs','feat','pres']);
+const stFold = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ł/g,'l');
+const ST_GENERIC = /^(koncert|spektakl|wystawa|festiwal|sylwester|impreza|stand-?up|kabaret|gala|warsztaty|teatr|noc|wieczor|bal|pokaz|turniej|mecz|bieg|kino|film|premiera|trasa|urodziny|otwarcie|potancowka|dancing|karaoke|quiz|pub ?quiz|jam session)\b/;
+function shortTitle(t, venue, city, cat){
+  let s = String(t).replace(/\s+/g,' ').trim();
+  if(s.length <= 34 || cat==='Sport') return stCase(s);
+  s = s.replace(/^(sold out|wyprzedane|nowy termin|zmiana terminu)\s*[:!|–-]\s*/i,'');
+  const v = venue && venue!==city ? stFold(venue) : '', c = city ? stFold(city) : '';
+  // data / miasto na początku: „21.03.2027 Rzeszów - …”, „31.12 - …”
+  s = s.replace(/^\d{1,2}[.\/]\d{1,2}(?:[.\/]\d{2,4})?\s*(?:r\.)?\s*[-–|•:]?\s*/,'');
+  if(c && stFold(s).startsWith(c)) { const r = s.slice(city.length).replace(/^\s*[-–|•:,!]+\s*/,''); if(r.length>=10 && r!==s.slice(city.length)) s = r; }
+  // dopiski w nawiasach i po znakach podziału
+  s = s.replace(/\s*[\[(][^\])]{0,60}[\])]\s*$/,'').replace(/\s*\((?:dla dzieci|wiek|\d)[^)]*\)/gi,'');
+  const drop = (p, i) => { const f = stFold(p).trim();
+    if(i===0) return !f || /^\d{1,2}[.\/]\d{1,2}([.\/]\d{2,4})?$/.test(f) || (c && f===c);
+    return !f || /^\d{1,2}[.\/]\d{1,2}([.\/]\d{2,4})?( g\. ?\d+)?$/.test(f) || (c && (f===c || f==='warsaw')) || (v && (f.includes(v) || (v.includes(f) && f.length>3)))
+      || /^(wstep wolny|zmiana terminu|nowy termin|wyprzedane|sold out|poland debut|premiera|live|\d+\+|vinyl only|bilety|zapisy|voucher|lista fb)\b/.test(f) && f.length<26; };
+  const drop_ = (p, i) => !drop(p, i);
+  let parts = s.split(/\s+(?:\|\|?|•|·)\s+|\s*\|\s*|\s+\/\/?\s+(?!\d)/).filter(drop_);
+  if(parts.length) s = parts[0].length>=12 || parts.length===1 ? parts[0] : parts.slice(0,2).join(' · ');
+  if(s.length > 44){
+    const m = s.split(/\s+[-–—:]\s+|:\s+/).filter(drop_);
+    // „Koncert przy świecach: Hans Zimmer” — sam początek nic nie mówi, zostają dwie części
+    if(m.length>1) s = m[0].length>=14 && !ST_GENERIC.test(stFold(m[0])) ? m[0] : (m[0]+' – '+m[1]);
+  }
+  // „… w Warszawie”, „in Poznań”, „- Warszawa” na końcu
+  if(c){ const r = s.replace(new RegExp('\\s+(?:in|w|we)\\s+\\S*'+city.slice(0,Math.max(4,city.length-2)).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\S*\\s*$','i'),''); if(r.length>=14) s = r; }
+  // długa lista wykonawców: dwóch pierwszych
+  const sep = s.includes(' + ') ? ' + ' : (s.split(', ').length>=3 ? ', ' : null);
+  if(sep && s.length>40){ const a = s.split(sep).map(x=>x.replace(/\s*\([^)]*\)/g,'').trim()).filter(Boolean); if(a.length>=3 && !/^\d/.test(a[0]) && !/^\d/.test(a[1]) && a[0].length<=28) s = a.slice(0,2).join(sep===', '?', ':' + ')+' i inni'; }
+  s = s.replace(/[\s\-–—:,|•·\/!.]+$/,'').replace(/^[\s\-–—:,|•·\/]+/,'');
+  if(s.length<6) s = String(t).trim();
+  if(s.length > 62){ const cut = s.slice(0,60); s = cut.slice(0, Math.max(30, cut.lastIndexOf(' '))).replace(/[\s\-–—:,]+$/,'')+'…'; }
+  return stCase(s);
+}
+function stCase(s){
+  const L = s.replace(/[^A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]/g,''), U = L.replace(/[^A-ZĄĆĘŁŃÓŚŹŻ]/g,'');
+  if(L.length < 12 || U.length/L.length < .7) return s;
+  return s.split(' ').map((w,i)=>{
+    const core = w.replace(/[^A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]/g,'');
+    if(!core) return w;
+    const lw = w.toLowerCase();
+    if(i>0 && ST_SMALL.has(core.toLowerCase())) return lw;
+    if(/^[IVXLC]+$/.test(core) && core.length<=5 && !['I','LIL','MIX','VIC'].includes(core) || core.length<=3 && i>0 && !/[AEIOUYĄĘÓ]/.test(core)) return w;        // skróty: DJ, WBW, MMA
+    return lw.replace(/[a-ząćęłńóśźż]/, ch=>ch.toUpperCase());
+  }).join(' ');
+}
+const sn = e => e.real ? (e._st || (e._st = shortTitle(e.name, e.venue, e.city, e.cat))) : e.name;
 const seriesKey = e => e._sk || (e._sk = fold(e.name)+'|'+e.city+'|'+fold(e.venue));
 function collapse(list){
   const seen = new Map(), out = [];
@@ -1397,7 +1446,7 @@ const bigCard = (e, i=0, withCity=false) => `
 <article data-act="ev:${e.id}" class="ev" data-ar data-poster="${posterFormat(e)}" style="--i:${i};${arStyle(e)}">
   <div class="ev-media ds">${artBox(e)}${dateTag(e)}</div>
   <div class="ev-body">
-    <h3 class="ev-title clamp2">${esc(e.name)}</h3>
+    <h3 class="ev-title clamp2">${esc(sn(e))}</h3>
     <p class="ev-sub">${subLine(e, withCity)}</p>
     <div class="ev-foot">${extra(e)}${moreTag(e)}</div>
   </div>
@@ -1409,7 +1458,7 @@ const heroCard = (e, i=0) => `
   <div class="ev-media ds">${artBox(e)}${dateTag(e)}</div>
   <div class="ev-body">
     <span class="ev-kicker">${esc(CAT_PL[e.cat]||'')}${e.city!==S.city?' · '+esc(e.city):''}</span>
-    <h3 class="ev-title clamp2">${esc(e.name)}</h3>
+    <h3 class="ev-title clamp2">${esc(sn(e))}</h3>
     <p class="ev-sub">${esc(e.venue)}${e.more?' · +'+e.more+' '+terms(e.more):''}</p>
   </div>
 </article>`;
@@ -1431,7 +1480,7 @@ const listRow = e => `
   <div class="cat-thumb" data-ar data-poster="${posterFormat(e)}" style="${arStyle(e)}">
     ${artBox(e)}</div>
   <div style="flex:1;min-width:0" class="col">
-    <span class="h4 clamp2">${esc(e.name)}</span>
+    <span class="h4 clamp2">${esc(sn(e))}</span>
     <span class="ev-sub" style="margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(e.time||e.when)} · ${esc(e.venue)}</span>
     <span class="ev-foot" style="margin-top:6px">${extra(e)}${moreTag(e)}</span>
   </div>
@@ -1589,7 +1638,7 @@ const bigListRow = e => `
 <div data-act="ev:${e.id}" class="event-row cat-row">
   <div class="ds cat-thumb" data-ar data-poster="${posterFormat(e)}" style="${arStyle(e)}">${artBox(e)}</div>
   <div style="flex:1;min-width:0" class="col">
-    <span class="h4 clamp2">${esc(e.name)}</span>
+    <span class="h4 clamp2">${esc(sn(e))}</span>
     <span class="ev-sub" style="margin-top:5px">${esc(e.ongoing ? 'trwa '+e.tag : (S.sort==='date' ? (e.time||'cały dzień') : e.when))}</span>
     <span class="ev-sub" style="margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${subLine(e, S.big)}</span>
     <div class="ev-foot" style="margin-top:8px">${extra(e)}${moreTag(e)}</div>
@@ -1932,7 +1981,7 @@ const mineRow = (e, kind) => `
   <div data-act="ev:${e.id}" class="ds" style="flex:none;width:74px;height:92px;border-radius:14px;overflow:hidden;position:relative;background:var(--surface-2);cursor:pointer">${artBox(e)}</div>
   <div data-act="ev:${e.id}" class="col" style="flex:1;min-width:0;gap:4px;cursor:pointer">
     <span class="mono" style="color:${PINK};letter-spacing:.06em">${esc(countdown(e).toUpperCase())}</span>
-    <span class="h4 clamp2">${esc(e.name)}</span>
+    <span class="h4 clamp2">${esc(sn(e))}</span>
     <span class="mono" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(e.when)} · ${esc(e.venue)}</span>
   </div>
   ${kind==='going'&&ACC.user?`<button data-act="ticketQR:${e.id}" aria-label="Bilet z kodem QR" style="width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--surface-2);color:var(--t1)">${ic('qr',18)}</button>`:''}
