@@ -7139,6 +7139,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:UlicaMeiselsa-WidokNaZach%C3%B3d-Kazimierz-POL,_Krak%C3%B3w.jpg",
   "auto": "venue"
  },
+ "Mennica 10|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/mennica-10-bydgoszcz.jpg",
+  "ratio": 1.501,
+  "author": "Mariusz Guć",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mennica_Bydgoszcz_2023.jpg",
+  "auto": "venue"
+ },
  "Messa Marina|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -12571,6 +12579,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
+ "Szkoła Podstawowa im. Adama Mickiewicza w Wapnie|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Szkoła Podstawowa im. ks. Wawrzyńca Bochenka w Czeszowie|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -14834,6 +14850,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "bronikowskiego 45|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
  },
  "empik (Klub Empik)|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/empik-klub-empik-warszawa.jpg",
