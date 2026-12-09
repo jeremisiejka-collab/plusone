@@ -852,6 +852,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Biskupia 18|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/biskupia-18-krakow.jpg",
+  "ratio": 1.622,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:UlicaBiskupia-WidokOdZachodu-Piasek-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
  "Biskupińska 21|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -2540,6 +2548,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Bydgoska_Aleja_Autograf%C3%B3w_2023.jpg",
   "auto": "venue"
+ },
+ "ECHO Miasta|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "EXBUD Arena|Kielce": {
   "image": "https://plusoneapp.pl/img/obiekty/exbud-arena-kielce.jpg",
@@ -6592,6 +6608,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Lodowisko OSiR Świdnica|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
  "Lodowisko Orbita Spartan|Wrocław": {
@@ -10901,6 +10925,14 @@
   "license": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:WROC%C5%81AW,_AB._072.JPG",
   "auto": "venue"
+ },
+ "Rynek.przestrzeń - sale balowe|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Rynek|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/rynek-wroclaw.jpg",
