@@ -8121,6 +8121,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Novotel Warszawa Airport|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/novotel-warszawa-airport-warszawa.jpg",
+  "ratio": 1.292,
+  "author": "Panek",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:G%C5%82az_narzutowy_novotel_warszawa.jpg",
+  "auto": "venue"
+ },
  "Nowa Bukowa 1|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
   "ratio": 0.667,
@@ -8532,6 +8540,15 @@
   "author": "WikipedyjniAK",
   "license": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Orlen_Stadion_2025.jpg"
+ },
+ "Orlik Kazimierzowska|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Os. Orła Białego 20|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/os-orla-bialego-20-poznan.jpg",
