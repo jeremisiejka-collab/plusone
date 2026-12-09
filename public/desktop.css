@@ -376,3 +376,51 @@ body:not(.demo) .event-art { --r: .8; height: auto !important; aspect-ratio: var
 .pl-g .col > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pl-more { margin-top: 4px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line-2); background: var(--surface); color: var(--t1); font: 600 13px/1 var(--d); text-align: center; }
 @media (hover: hover) and (pointer: fine) { .pl-more:hover { border-color: var(--pink); } }
+
+/* ===== Wachlarz plakatów w nagłówku strony głównej (prawdziwe wydarzenia „Na topie”) ===== */
+.web-hero.has-fan .web-hero-mark { display: none; }
+.hero-fan { position: absolute; right: 5%; top: 4px; width: 440px; height: 320px; z-index: 1; }
+.hero-card { position: absolute; top: 26px; width: 192px; aspect-ratio: 3 / 4; padding: 0; border: 0; border-radius: 18px; overflow: hidden; cursor: pointer;
+  background: var(--surface-2); box-shadow: 0 18px 44px rgba(0,0,0,.26), 0 2px 6px rgba(0,0,0,.18); transform-origin: 50% 130%;
+  transition: transform .38s cubic-bezier(.2,.8,.2,1), box-shadow .38s; animation: fanIn .75s cubic-bezier(.2,.8,.2,1) backwards; }
+.hero-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hc0 { left: 0; transform: rotate(-9deg); z-index: 1; }
+.hc1 { left: 122px; transform: rotate(1deg) translateY(-12px); z-index: 3; animation-delay: .09s; }
+.hc2 { left: 244px; transform: rotate(10deg); z-index: 2; animation-delay: .18s; }
+.hero-tag { position: absolute; left: 10px; top: 10px; padding: 6px 9px; border-radius: 999px; background: #000; color: #fff;
+  font: 500 10px/1 var(--m); letter-spacing: .06em; text-transform: uppercase; }
+@keyframes fanIn { from { opacity: 0; transform: translateY(46px) rotate(0deg) scale(.88); } }
+@media (hover: hover) and (pointer: fine) {
+  .hero-card:hover { transform: rotate(0deg) translateY(-18px) scale(1.05); z-index: 5; box-shadow: 0 28px 60px rgba(0,0,0,.34); }
+}
+.hero-card:active { transform: rotate(0deg) scale(.97); }
+@media (min-width: 761px) and (max-width: 1050px) { .hero-fan { width: 330px; right: 0; top: 20px; } .hero-card { width: 144px; } .hc1 { left: 92px; } .hc2 { left: 184px; } }
+@media (max-width: 760px) {
+  .hero-fan { right: 6px; top: 30px; width: 132px; height: 120px; }
+  .hero-card { top: 8px; width: 62px; border-radius: 9px; box-shadow: 0 8px 18px rgba(0,0,0,.24); }
+  .hc1 { left: 33px; transform: rotate(1deg) translateY(-5px); } .hc2 { left: 66px; }
+  .hero-tag { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-card { animation: none; transition: none; } }
+
+/* ===== Kalendarz na pasku (lista wydarzeń) ===== */
+.day-strip { display: flex; align-items: flex-end; gap: 6px; overflow-x: auto; padding: 2px 20px 16px; overscroll-behavior-x: contain; }
+.day-m { flex: none; align-self: center; padding: 0 2px 0 6px; font: 500 10px/1 var(--m); letter-spacing: .1em; text-transform: uppercase; color: var(--t3); writing-mode: vertical-rl; transform: rotate(180deg); }
+.day-m:first-child { padding-left: 0; }
+.day { flex: none; width: 50px; height: 66px; padding: 9px 0 7px; display: flex; flex-direction: column; align-items: center; gap: 5px; border-radius: 15px;
+  border: 1px solid var(--line-2); background: transparent; color: var(--t1); cursor: pointer; touch-action: manipulation;
+  transition: transform .18s cubic-bezier(.2,.8,.2,1), background .18s, border-color .18s, color .18s; }
+.day-w { font: 500 10px/1 var(--m); letter-spacing: .06em; text-transform: uppercase; color: var(--t3); }
+.day-n { font: 600 19px/1 var(--d); letter-spacing: -.02em; }
+.day-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--pink); opacity: .45; }
+.day-dot.l2 { opacity: .75; } .day-dot.l3 { opacity: 1; width: 14px; border-radius: 3px; }
+.day.we .day-w { color: var(--pink); }
+.day.none { opacity: .35; cursor: default; } .day.none .day-dot { visibility: hidden; }
+.day.on { background: var(--pink); border-color: var(--pink); color: #000; }
+.day.on .day-w { color: #000; } .day.on .day-dot { background: #000; opacity: 1; }
+.day:active:not(.none) { transform: scale(.93); }
+@media (hover: hover) and (pointer: fine) { .day:not(.none):not(.on):hover { border-color: var(--pink); } }
+@media (min-width: 761px) { body:not(.demo) .day-strip { padding-left: 0; padding-right: 0; } }
+@media (min-width: 761px) { .web-hero.has-fan .web-hero-meta { bottom: 12px; } }
+@media (max-width: 380px) { .hero-fan { transform: scale(.82); transform-origin: 100% 0; } }
+@media (max-width: 340px) { .hero-fan { display: none; } .web-hero.has-fan .web-hero-mark { display: block; } }

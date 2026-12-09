@@ -413,8 +413,12 @@ const DNI = ['nd','pon','wt','śr','czw','pt','sob'];
 const MIES = ['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru'];
 const MIES_D = ['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
 
-const localDay = (d=new Date()) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-const addDays = n => { const d=new Date(); d.setDate(d.getDate()+n); return localDay(d); };
+/* daty liczymy raz na pół minuty, nie przy każdym z tysięcy wydarzeń (strona nie może się zacinać) */
+const dayStr = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const DAYC = {t:0, m:new Map()};
+const dayMemo = () => { const n=Date.now(); if(n-DAYC.t>30000){ DAYC.t=n; DAYC.m.clear(); } return DAYC.m; };
+const localDay = d => { if(d) return dayStr(d); const m=dayMemo(); let v=m.get(0); if(!v){ v=dayStr(new Date()); m.set(0,v); } return v; };
+const addDays = n => { if(!n) return localDay(); const m=dayMemo(); let v=m.get(n); if(!v){ const d=new Date(); d.setDate(d.getDate()+n); v=dayStr(d); m.set(n,v); } return v; };
 
 function liveEvent(x){
   let [day, hm] = x.start.split('T'); const d = new Date(day+'T12:00');
@@ -440,17 +444,37 @@ function liveEvent(x){
   };
 }
 
+function applyLive(d){
+  for(let i=EVENTS.length-1;i>=0;i--) if(EVENTS[i].real) EVENTS.splice(i,1);
+  EVENTS.push(...d.events.map(liveEvent));
+  LIVE.cities = d.cities; LIVE.updatedAt = d.updatedAt; LIVE.sources = d.sources; LIVE.count = d.count; LIVE.geo = d.geo; LIVE.state = 'ok';
+  if(!LIVE.cities[S.city]) S.city = 'Warszawa';
+}
+/* Kolejna wizyta startuje od razu: pokazujemy wydarzenia zapamiętane w przeglądarce, a świeże dociągamy w tle
+   i podmieniamy tylko wtedy, gdy coś się zmieniło (i nikt akurat nie pisze w wyszukiwarce). */
 async function loadLive(){
+  const URL_ = '/data/events.json';
+  let store = null, shown = null;
+  try{ store = await caches.open('plusone-events-1'); }catch(e){}
+  if(store && LIVE.state!=='ok'){
+    try{ const hit = await store.match(URL_); if(hit){ applyLive(await hit.json()); shown = LIVE.updatedAt; S._animOnce = true; render(); } }catch(e){}
+  }
   try{
-    const r = await fetch('/data/events.json', {cache:'no-cache'});
+    const r = await fetch(URL_, {cache:'no-cache'});
     if(!r.ok) throw new Error(r.status);
+    const copy = store ? r.clone() : null;
     const d = await r.json();
-    for(let i=EVENTS.length-1;i>=0;i--) if(EVENTS[i].real) EVENTS.splice(i,1);
-    EVENTS.push(...d.events.map(liveEvent));
+    if(copy) store.put(URL_, copy).catch(()=>{});
+    if(shown && d.updatedAt===shown) return;
+    applyLive(d);
+    if(shown){
+      // świeże dane w tle: nie przerywamy pisania ani oglądania wydarzenia
+      const busy = document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
+      if(busy || !['home','list','map'].includes(S.screen) || document.querySelector('.sheet.on,.modal.on')) return;
+      const y = scrollY_(); S.dir = null; render(); scrollTo_(y); return;
+    }
     S._animOnce = true;
-    LIVE.cities = d.cities; LIVE.updatedAt = d.updatedAt; LIVE.sources = d.sources; LIVE.count = d.count; LIVE.geo = d.geo; LIVE.state = 'ok';
-    if(!LIVE.cities[S.city]) S.city = 'Warszawa';
-  }catch(e){ LIVE.state = 'error'; }
+  }catch(e){ if(shown) return; LIVE.state = 'error'; }
   render();
 }
 
@@ -765,9 +789,14 @@ function artLoad(img){
     if(box.hasAttribute('data-poster')) box.dataset.poster = r>1 ? 'landscape' : 'portrait';
   }
 }
+/* zastępczy rysunek tylko wtedy, gdy zdjęcie się nie wczyta — nie wkładamy go pod każde zdjęcie (5x mniej elementów na ekranie) */
+function artFail(img){
+  const e = EVENTS.find(x=>x.id===img.dataset.id), b = img.parentNode; img.remove();
+  if(e && b && !b.querySelector('svg')) b.insertAdjacentHTML('afterbegin', art(e));
+}
 const artBox = e => e.image
-  ? `<div class="art" style="background:hsl(${e.hue} 34% 8%)">${art(e)}<img src="${esc(e.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"
-      data-k="${esc(e.image)}" class="${IMG_OK.has(e.image)?'on':''}" onload="artLoad(this)" onerror="this.remove()"></div>`
+  ? `<div class="art" style="background:hsl(${e.hue} 34% 8%)"><img src="${esc(e.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+      data-k="${esc(e.image)}" data-id="${esc(e.id)}" class="${IMG_OK.has(e.image)?'on':''}" onload="artLoad(this)" onerror="artFail(this)"></div>`
   : `<div class="art">${art(e)}</div>`;
 const cover = e => `background:hsl(${e.hue} 34% 8%)`;
 
@@ -891,13 +920,16 @@ async function apiCall(path, method='GET', data){
 }
 
 async function loadAccount(){
+  // gość bez ukrytych i polecanych wydarzeń: nic się nie zmieniło, więc nie przebudowujemy całej strony drugi raz
+  const sig = () => [ACC.user?.id||'', ACC.preview?1:0, ACC.api===false?0:1, [...ACC.hidden].join(), (ACC.featured||[]).join()].join('|');
+  const was = sig();
   try{
     const [me, st] = await Promise.all([apiCall('/api/me'), apiCall('/api/state')]);
     ACC.preview = (await apiCall('/api/preview-access')).allowed;
     ACC.hidden = new Set(st.hidden); ACC.featured = st.featured;
     if(me.user){ ACC.user = me.user; await mergeMine(me); if(S.screen==='start'){ S.screen='home'; } }
   }catch(e){ ACC.api = false; }
-  S.dir=null; render();
+  if(sig()!==was){ S.dir=null; render(); }
   if(ACC.user?.mustChange) passwordSheet(true);
 }
 
@@ -1251,9 +1283,16 @@ function okWhen(e){
   if(S.when==='tomorrow') return e.day===addDays(1);
   if(S.when==='weekend') return weekendDays().includes(e.day);
   if(S.when==='week') return e.day<=addDays(6);
+  if(S.when[0]==='d' && S.when.length===11) return e.day===S.when.slice(1);
   return true;
 }
-const fold = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ł/g,'l');
+/* daty ISO porównujemy zwykłym <, localeCompare jest kilkanaście razy wolniejsze */
+const cmpS = (a,b) => a<b ? -1 : a>b ? 1 : 0;
+const foldRaw = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ł/g,'l');
+const FOLDC = new Map();
+const fold = s => { s=String(s); let v=FOLDC.get(s); if(v===undefined){ v=foldRaw(s); if(FOLDC.size>60000) FOLDC.clear(); FOLDC.set(s,v); } return v; };
+/* tekst do wyszukiwania i klucze łączenia kart liczymy raz na wydarzenie */
+const hay = e => e._hay || (e._hay = foldRaw(e.name+' '+e.venue+' '+e.lineup.join(' ')+' '+(CAT_PL[e.cat]||'')+' '+e.tags.join(' ')));
 function inCity(){ return EVENTS.filter(e=>e.real && e.city===S.city && e.day>=localDay() && !ACC.hidden.has(e.id)); }
 /* wielkie wydarzenia z całej Polski (festiwale, stadiony, areny) */
 function bigAll(){ return EVENTS.filter(e=>e.real && e.big && e.day>=localDay() && !ACC.hidden.has(e.id)); }
@@ -1261,12 +1300,12 @@ function filtered(){
   const q = fold(S.query.trim());
   return collapse((S.big ? bigAll().sort((a,b)=>(a.city===S.city?0:1)-(b.city===S.city?0:1)) : inCity()).filter(e=>{
     const okCat = S.cat==='Wszystko' || e.cat===S.cat;
-    const okQ = !q || fold(e.name+' '+e.venue+' '+e.lineup.join(' ')+' '+(CAT_PL[e.cat]||'')+' '+e.tags.join(' ')).includes(q);
+    const okQ = !q || hay(e).includes(q);
     return okCat && okQ && okWhen(e) && okPrice(e);
   }));
 }
 /* ten sam tytuł w tym samym miejscu (spektakl grany 20 razy, festiwal na 3 dni) = jedna karta z liczbą terminów */
-const seriesKey = e => fold(e.name)+'|'+e.city+'|'+fold(e.venue);
+const seriesKey = e => e._sk || (e._sk = fold(e.name)+'|'+e.city+'|'+fold(e.venue));
 function collapse(list){
   const seen = new Map(), out = [];
   for(const e of list){
@@ -1277,19 +1316,24 @@ function collapse(list){
   return out;
 }
 const series = e => EVENTS.filter(x=>x.real && x.day>=localDay() && !ACC.hidden.has(x.id) && seriesKey(x)===seriesKey(e))
-  .sort((a,b)=>a.start.localeCompare(b.start));
+  .sort((a,b)=>cmpS(a.start,b.start));
 const terms = n => n===1 ? 'termin' : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 'terminy' : 'terminów';
 /* to samo wydarzenie pod różnymi tytułami i w różnych miastach (trasa) — w sekcjach strony głównej pokazujemy je raz */
 const NAME_STOP = /\b(tour|trasa|koncert|concert|live|in|w|we|na|the|i|x|vs|warszawa|warsaw|krakow|wroclaw|gdansk|poznan|lodz|katowice|lublin|szczecin|gdynia|sopot|torun|bydgoszcz|bialystok|rzeszow|listopada|grudnia|stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|wrzesnia|pazdziernika|edycja|edition)\b/g;
-const nameKey = e => fold(e.name).replace(/[0-9]+/g,' ').replace(NAME_STOP,' ').split(/[^a-z]+/).filter(w=>w.length>1).slice(0,3).join(' ') || e.id;
+const nameKey = e => e._nk || (e._nk = fold(e.name).replace(/[0-9]+/g,' ').replace(NAME_STOP,' ').split(/[^a-z]+/).filter(w=>w.length>1).slice(0,3).join(' ') || e.id);
 function uniqNames(list, seen = new Set()){
   return list.filter(e=>{ const k = nameKey(e); if(seen.has(k)) return false; seen.add(k); return true; });
 }
 /* „Na topie”: najfajniejsze najbliższe wydarzenia (hot z pipeline/lib/hot.mjs; polecane przez admina na początku) */
+const TOPC = {k:'', m:new Map()};
 function topPicks(n=10){
+  const key = LIVE.updatedAt+'|'+EVENTS.length+'|'+S.city+'|'+localDay()+'|'+[...ACC.hidden].join()+'|'+(ACC.featured||[]).join();
+  if(TOPC.k!==key){ TOPC.k=key; TOPC.m.clear(); }
+  if(TOPC.m.has(n)) return TOPC.m.get(n).slice();
   const lim = addDays(45), fe = new Set(ACC.featured);
-  return uniqNames(collapse(EVENTS.filter(e=>e.real && e.day>=localDay() && e.day<=lim && !ACC.hidden.has(e.id) && (e.city===S.city || e.big) && (e.hot>=6 || fe.has(e.id)))
-    .sort((a,b)=>(fe.has(b.id)-fe.has(a.id)) || ((b.hot+(b.city===S.city?4:0))-(a.hot+(a.city===S.city?4:0))) || a.start.localeCompare(b.start)))).slice(0,n);
+  const out = uniqNames(collapse(EVENTS.filter(e=>e.real && e.day>=localDay() && e.day<=lim && !ACC.hidden.has(e.id) && (e.city===S.city || e.big) && (e.hot>=6 || fe.has(e.id)))
+    .sort((a,b)=>(fe.has(b.id)-fe.has(a.id)) || ((b.hot+(b.city===S.city?4:0))-(a.hot+(a.city===S.city?4:0))) || cmpS(a.start,b.start)))).slice(0,n);
+  TOPC.m.set(n, out); return out.slice();
 }
 function surprise(){
   const pool = topPicks(20).filter(e=>e.day<=addDays(7));
@@ -1395,13 +1439,13 @@ function byDay(list, row){
 /* Kilka propozycji na każdy z siedmiu najbliższych dni z wydarzeniami. */
 function upcomingPreview(events){
   const days = new Map();
-  for(const e of [...events].sort((a,b)=>a.day.localeCompare(b.day)||a.start.localeCompare(b.start))){
+  for(const e of [...events].sort((a,b)=>a.day.localeCompare(b.day)||cmpS(a.start,b.start))){
     if(!days.has(e.day)) days.set(e.day, []);
     days.get(e.day).push(e);
   }
   return [...days.values()].slice(0,7).flatMap(day => day
-    .sort((a,b)=>Number(!!b.image&&!b.multi)-Number(!!a.image&&!a.multi)||a.start.localeCompare(b.start))
-    .slice(0,3).sort((a,b)=>a.start.localeCompare(b.start)));
+    .sort((a,b)=>Number(!!b.image&&!b.multi)-Number(!!a.image&&!a.multi)||cmpS(a.start,b.start))
+    .slice(0,3).sort((a,b)=>cmpS(a.start,b.start)));
 }
 
 /* szybkie filtry na stronie głównej: jedno stuknięcie = lista z gotowym filtrem; liczba wydarzeń przy każdym */
@@ -1463,7 +1507,7 @@ const scHome = () => {
   ${shelf('Już niedługo', 'Wybór wydarzeń na najbliższe dni', `<button class="shelf-all" data-act="upcomingList">Cała lista</button>`,
       soon.map((e,i)=>bigCard(e,i)).join('') + `<button class="rail-more" data-act="upcomingList">${ic('chevR',28)}<span>Więcej wydarzeń</span><span class="shelf-sub">Przejdź do pełnej listy</span></button>`, '', 'upcomingList')}
   ${(()=>{
-    const bg = collapse(bigAll().sort((a,b)=>(a.city===S.city?0:1)-(b.city===S.city?0:1) || (b.hot-a.hot) || a.start.localeCompare(b.start)));
+    const bg = collapse(bigAll().sort((a,b)=>(a.city===S.city?0:1)-(b.city===S.city?0:1) || (b.hot-a.hot) || cmpS(a.start,b.start)));
     if(!bg.length) return '';
     const shown = new Set([...topPicks(), ...soon].map(nameKey)), rest = bg.filter(e=>!shown.has(nameKey(e)));
     const pick = uniqNames([...rest.filter(e=>e.city===S.city), ...rest.filter(e=>e.city!==S.city&&e.image&&!e.multi), ...rest.filter(e=>e.city!==S.city&&(!e.image||e.multi))]).slice(0,10);
@@ -1532,6 +1576,20 @@ const bigListRow = e => `
   <span style="color:var(--t3);display:flex">${ic('chevR',17)}</span>
 </div>`;
 
+/* Kalendarz na pasku: najbliższe 3 tygodnie, kropka = tego dnia coś się dzieje, klik = wydarzenia z tego dnia */
+function dayStrip(){
+  if(LIVE.state!=='ok') return '';
+  const cnt = new Map(); (S.big ? bigAll() : inCity()).forEach(e=>cnt.set(e.day, (cnt.get(e.day)||0)+1));
+  let out = '', lastM = -1;
+  for(let i=0;i<21;i++){
+    const day = addDays(i), d = new Date(day+'T12:00'), n = cnt.get(day)||0, we = d.getDay()===0 || d.getDay()===6;
+    if(d.getMonth()!==lastM){ lastM = d.getMonth(); out += `<span class="day-m">${MIES[lastM]}</span>`; }
+    out += `<button class="day${S.when==='d'+day?' on':''}${we?' we':''}${n?'':' none'}" data-act="when:d${day}" ${n?'':'disabled'}
+      aria-label="${d.getDate()} ${MIES_D[d.getMonth()]}, wydarzeń: ${n}" aria-pressed="${S.when==='d'+day}">
+      <span class="day-w">${i===0?'dziś':DNI[d.getDay()]}</span><span class="day-n">${d.getDate()}</span><i class="day-dot${n>=25?' l3':n>=8?' l2':''}"></i></button>`;
+  }
+  return `<div class="sc day-strip" aria-label="Kalendarz">${out}</div>`;
+}
 const scList = () => {
   const f = sorted(filtered());
   const sorts = [['date','Najbliższe'],['price','Najtańsze']];
@@ -1556,6 +1614,7 @@ const scList = () => {
     </div>
   </div>
 
+  ${dayStrip()}
   <div class="sc filter-row" style="display:flex;gap:8px;overflow-x:auto;padding:0 20px 12px">
     ${catList().map(c=>`<button class="chip ${S.cat===c?'on':''}" data-act="cat:${c}">${catLabel(c)}</button>`).join('')}
   </div>
@@ -1609,7 +1668,7 @@ const slugify = s => fold(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').sli
 const venueSlug = e => slugify(e.venue) + (fold(e.venue).includes(fold(e.city)) ? '' : '-'+slugify(e.city));
 const hasVenue = e => e.venue && e.venue!==e.city && !/^(tba|tbc|online)\b/i.test(e.venue);
 const upcoming = () => EVENTS.filter(x=>x.real && x.day>=localDay() && !ACC.hidden.has(x.id));
-function venueEvents(slug){ return upcoming().filter(x=>hasVenue(x) && venueSlug(x)===slug).sort((a,b)=>a.start.localeCompare(b.start)); }
+function venueEvents(slug){ return upcoming().filter(x=>hasVenue(x) && venueSlug(x)===slug).sort((a,b)=>cmpS(a.start,b.start)); }
 function openVenue(slug){ if(!slug) return; S.venue=slug; if(S.screen==='venue'){ render(); scrollTo_(0); } else go('venue'); }
 const SITE = 'https://plusoneapp.pl';
 const eventUrl = e => SITE+'/e/'+encodeURIComponent(e.id);
@@ -1670,7 +1729,7 @@ function suggestHtml(q){
     const k = venueSlug(e), v = vm.get(k) || {k, name:e.venue, city:e.city, n:0, img:null};
     v.n++; if(!v.img && e.image) v.img = e.image; vm.set(k, v); }
   const venues = [...vm.values()].sort((a,b)=>mine(b)-mine(a) || b.n-a.n).slice(0,3);
-  const evs = collapse(pool.filter(e=>fold(e.name).includes(fq)).sort((a,b)=>mine(b)-mine(a) || (b.hot||0)-(a.hot||0) || a.start.localeCompare(b.start))).slice(0,5);
+  const evs = collapse(pool.filter(e=>fold(e.name).includes(fq)).sort((a,b)=>mine(b)-mine(a) || (b.hot||0)-(a.hot||0) || cmpS(a.start,b.start))).slice(0,5);
   const am = new Map();
   for(const e of pool) for(const a of e.lineup||[]) if(fold(a).includes(fq)){ const k=fold(a); const o=am.get(k)||{a,n:0}; o.n++; am.set(k,o); }
   const arts = [...am.values()].sort((a,b)=>b.n-a.n).slice(0,3);
@@ -1695,7 +1754,7 @@ function laterTonight(e){
   const t0 = new Date(e.start).getTime();
   return collapse(upcoming().filter(x=>x.id!==e.id && x.city===e.city && x.time && !x.multi && fold(x.venue)!==fold(e.venue) && (()=>{
     const t = new Date(x.start).getTime(); return t>=t0+90*60e3 && t<=t0+7*3600e3 && (x.cat==='Clubs' || x.time>='21:30' || x.time<'05:00'); })())
-    .sort((a,b)=>(b.hot||0)-(a.hot||0) || a.start.localeCompare(b.start))).slice(0,2);
+    .sort((a,b)=>(b.hot||0)-(a.hot||0) || cmpS(a.start,b.start))).slice(0,2);
 }
 const walk = m => m<=1 ? '1 min pieszo' : Math.round(m)+' min pieszo';
 const KIND = {restaurant:'restauracja', bar:'bar', pub:'pub', cafe:'kawiarnia', fast_food:'szybkie jedzenie', nightclub:'klub', biergarten:'ogródek piwny'};
@@ -1862,7 +1921,7 @@ const mineRow = (e, kind) => `
 const scMyTickets = () => {
   const tab = S.mineTab || 'going';
   const byId = id => EVENTS.find(e=>e.real && e.id===id);
-  const list = k => [...MINE[k]].map(byId).filter(Boolean).sort((a,b)=>a.start.localeCompare(b.start));
+  const list = k => [...MINE[k]].map(byId).filter(Boolean).sort((a,b)=>cmpS(a.start,b.start));
   const going = list('going'), saved = list('saved');
   const up = (tab==='going'?going:saved).filter(e=>e.day>=localDay() || (e.multi)), past = (tab==='going'?going:[]).filter(e=>e.day<localDay() && !e.multi);
   const next = tab==='going' && up[0];
@@ -1974,10 +2033,14 @@ const DARK_SCREENS = ['ticket','nfc','scanner','wrapped','scanpay'];
 
 function webHero(){
   const printMark = '<g transform="translate(6.45 8.3)"><path d="M27.4 22.9H40.6V34.8H53.8V48.8H40.6V60.5H27.4V48.8H13.7V34.8H27.4Z"/><rect x="59.4" y="22.9" width="14" height="37.6"/></g>';
-  return `<section class="web-only web-hero" aria-label="Odkrywaj wydarzenia">
+  // trzy najgorętsze wydarzenia w mieście jako wachlarz plakatów — strona od razu pokazuje, co się dzieje
+  const fan = LIVE.state==='ok' ? topPicks(8).filter(e=>e.image && (ratioOf(e)||.75)<=1.1).slice(0,3) : [];
+  return `<section class="web-only web-hero${fan.length===3?' has-fan':''}" aria-label="Odkrywaj wydarzenia">
     <span class="eyebrow">Twoje miasto. Twoi ludzie. Twój plan.</span>
     <h1>Where are<br>we going?</h1>
     <p>Koncerty, kluby, teatr i wszystko pomiędzy.<br>Znajdź swój powód, żeby wyjść z domu.</p>
+    ${fan.length===3?`<div class="hero-fan">${fan.map((e,i)=>`<button class="hero-card hc${i}" data-act="ev:${e.id}" aria-label="${esc(e.name)}">
+      <img src="${esc(e.image)}" alt="" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.web-hero').classList.remove('has-fan');this.closest('.hero-fan').remove()"><span class="hero-tag">${esc(e.tag)}</span></button>`).join('')}</div>`:''}
     <div class="web-hero-mark" aria-hidden="true">
       <svg class="web-hero-print" viewBox="10 10 80 80">
         <g class="web-print-outline" fill="none">${printMark}</g>
@@ -2151,7 +2214,7 @@ function act(a){
     case 'quick': S.big=false; S.cat='Wszystko'; S.query=''; S.sort='date'; S.limit=40; S.prev='home';
       S.when = ['tonight','weekend'].includes(p1) ? p1 : 'all'; S.price = ['free','cheap'].includes(p1) ? p1 : 'all'; haptic(5); go('list'); break;
     case 'price': S.price = S.price===p1 ? 'all' : p1; S.limit=40; S.dir=null; haptic(5); sfxTap(); render(); break;
-    case 'when': S.when = p1; S.limit=40; S.dir=null; haptic(5); sfxTap(); render(); break;
+    case 'when': S.when = S.when===p1 && p1[0]==='d' ? 'all' : p1; S.limit=40; S.dir=null; haptic(5); sfxTap(); render(); break;
     case 'city': S.city = a.slice(5); S.cat='Wszystko'; S.limit=40; try{localStorage.setItem('city',S.city)}catch(e){}
       closeSheet(); S.dir=null; render(); break;
     case 'surprise': surprise(); break;
@@ -2726,7 +2789,7 @@ function attachRails(){
       if(+b.dataset.railGo>0 && next && atEnd()){ act(next); return; }
       rail.scrollBy({left:+b.dataset.railGo*(next ? rail.clientWidth*.85 : step()*perView()), behavior:'smooth'});
     });
-    paint();
+    requestAnimationFrame(paint);   // pomiar po narysowaniu, bez wymuszania układu strony w trakcie budowania
     // karuzela wielkich wydarzeń sama przesuwa się co kilka sekund, dopóki nikt jej nie dotyka
     if(rail.classList.contains('hero-rail') && !still && cards.length>1){
       let busy = false;
