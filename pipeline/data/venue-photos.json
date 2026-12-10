@@ -4932,6 +4932,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Dietla_and_Stradomska_IMG_7416.jpg",
   "auto": "venue"
  },
+ "Józefowska 40 (MOSIR)|Katowice": {
+  "image": "https://plusoneapp.pl/img/obiekty/jozefowska-40-mosir-katowice.jpg",
+  "ratio": 1.494,
+  "author": "Marek Mróz",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:We%C5%82nowiec-J%C3%B3zefowiec_168.jpg",
+  "auto": "venue"
+ },
  "K-Bar Powiśle|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -6060,6 +6068,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Kopernika 14|Katowice": {
+  "image": "https://plusoneapp.pl/img/obiekty/kopernika-14-katowice.jpg",
+  "ratio": 1.501,
+  "author": "Adrian Tync",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Katowice_I_LO_Kopernika_aerial_2026.jpg",
+  "auto": "venue"
  },
  "Kopernika 17a|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/kopernika-17a-krakow.jpg",
