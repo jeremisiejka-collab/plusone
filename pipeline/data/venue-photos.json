@@ -15758,6 +15758,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "ul. Krakowskie Przedmieście|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/ul-krakowskie-przedmiescie-warszawa.jpg",
+  "ratio": 2.23,
+  "author": "Slawek L",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Widok_na_krakowskie_przedmiescie_po_remoncie.jpg",
+  "auto": "venue"
+ },
  "ul.Dąbrowskich 41|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
