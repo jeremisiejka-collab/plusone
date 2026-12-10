@@ -2601,6 +2601,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Dąbrowskiego 12 A|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/dabrowskiego-12-a-bialystok.jpg",
+  "ratio": 1.333,
+  "author": "Dąb Wielki",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Dom_XIX-XX_wiek,_Bia%C5%82ystok_ul_D%C4%85browskiego_22..JPG",
+  "auto": "venue"
+ },
  "Dąbrówka Poznań|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/dabrowka-poznan-poznan.jpg",
   "ratio": 1.333,
@@ -4120,6 +4128,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Hala_Sportowa_Stulecia_w_Sopocie.JPG"
  },
  "Hala Sportowa ACS ul. Wiejska 41|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
+ "Hala Sportowa Vi Lo Ul. Warszawska 8 Bialystok|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
   "ratio": 1.501,
   "author": "Szymon Staniec",
@@ -6615,6 +6631,14 @@
   "license": "CC BY 2.0",
   "source": "https://commons.wikimedia.org/wiki/File:New_bridge_(R%C4%99dzi%C5%84ski)2.jpg",
   "auto": "venue"
+ },
+ "Las Pietrasze|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
  },
  "Las Turczyński|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
