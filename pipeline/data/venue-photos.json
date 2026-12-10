@@ -12428,6 +12428,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Stary Ratusz w Gnieźnie|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
  "Stary Rynek 56|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/stary-rynek-56-poznan.jpg",
   "ratio": 1.433,
@@ -13357,6 +13365,14 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
+ },
+ "Teatr Animacji|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/teatr-animacji-poznan.jpg",
+  "ratio": 1.4,
+  "author": "Ziko",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:2008_Kaiserschloss_Posen_04.JPG",
+  "auto": "venue"
  },
  "Teatr Atelier Sopot|Sopot": {
   "image": "https://plusoneapp.pl/img/obiekty/teatr-atelier-sopot-sopot.jpg",
