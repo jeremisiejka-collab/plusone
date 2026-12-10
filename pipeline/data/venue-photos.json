@@ -3453,6 +3453,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Plac_G%C3%B3rno%C5%9Bl%C4%85ski_9-11,_Gdynia.jpg",
   "auto": "venue"
  },
+ "Gdynia Ul Widna|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Gdynia Wiczlino|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-wiczlino-gdynia.jpg",
   "ratio": 1.333,
@@ -6922,6 +6930,14 @@
   "author": "Ingo Mehling",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
+ "MDK RUMIA|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
  "MDK Łaziska Górne|Katowice": {
