@@ -2164,6 +2164,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "DanceZone Bydgoszcz|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Dawna Pralnia Loft Design|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/dawna-pralnia-loft-design-wroclaw.jpg",
   "ratio": 1.333,
@@ -13111,6 +13119,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Konstal_105Na_1065,_tram_line_6,_Szczecin,_2010.jpg",
   "auto": "venue"
  },
+ "Szczecin Główny|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-glowny-szczecin.jpg",
+  "ratio": 1.333,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Glowny_dron_(2).jpg",
+  "auto": "venue"
+ },
  "Szczecin|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -13997,6 +14013,14 @@
   "license": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Bdg_ulTorunska_07-2013.jpg",
   "auto": "venue"
+ },
+ "Toruń|Toruń": {
+  "image": "https://plusoneapp.pl/img/obiekty/torun-torun.jpg",
+  "ratio": 0.667,
+  "author": "Frkinhere",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%C5%9Eehir_merkezinden_bir_kolaj_Torun,Polanya.jpg",
+  "auto": "city"
  },
  "Torwar|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/torwar-warszawa.jpg",
