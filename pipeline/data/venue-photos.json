@@ -2612,6 +2612,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
+ "Dworzec PKP Rumia|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/dworzec-pkp-rumia-gdynia.jpg",
+  "ratio": 1.333,
+  "author": "Paweł Zdziarski from Rumia, Poland",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2007.04.13_-_041_Gdynia,_Dworzec_PKP,_ET22-365_-_Flickr_-_faxepl.jpg",
+  "auto": "venue"
+ },
  "Dworzec Pks Szczecin|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/dworzec-pks-szczecin-szczecin.jpg",
   "ratio": 1.333,
