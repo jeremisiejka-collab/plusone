@@ -13455,6 +13455,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w,_ul._S%C5%82awkowska_10.JPG",
   "auto": "venue"
  },
+ "Sławkowska 23|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/slawkowska-23-krakow.jpg",
+  "ratio": 1.586,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:UlicaS%C5%82awkowska-WidokNaP%C3%B3%C5%82nocnyWsch%C3%B3d-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
  "Słodowiec|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/slodowiec-warszawa.jpg",
   "ratio": 1.563,
@@ -14278,6 +14286,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_University_of_Economics,_main_building,_1887_design._W%C5%82adys%C5%82aw_Ekielski_and_Tadeusz_Stryje%C5%84ski,_27_Rakowicka_street,_Krak%C3%B3w,_Poland.jpg",
   "auto": "venue"
+ },
+ "Uniwersytet Jagielloński - Collegium Wróblewskiego|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Uniwersytet Kazimierza Wielkiego w Bydgoszczy|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/uniwersytet-kazimierza-wielkiego-w-bydgoszczy-bydgoszcz.jpg",
