@@ -197,6 +197,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Akademia Zdrowia BE HAPPY|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Akademicka 5|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/akademicka-5-warszawa.jpg",
   "ratio": 0.75,
@@ -9644,6 +9652,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
  },
+ "Park Południowy|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/park-poludniowy-wroclaw.jpg",
+  "ratio": 1.335,
+  "author": "Motor at Polish Wikipedia",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw-Park_Po%C5%82udniowy_noc.jpg",
+  "auto": "venue"
+ },
  "Park Szczodre|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -11774,6 +11790,14 @@
   "auto": "city"
  },
  "Sala Balkon|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
+ "Sala Gimnastyczna OSiR|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
   "author": "Jar.ciurus",
