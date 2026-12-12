@@ -4341,6 +4341,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw_-_Hala_Stulecia_03.jpg",
   "auto": "venue"
  },
+ "Hala Stulecia ul. Wystawowa 1|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/hala-stulecia-ul-wystawowa-1-wroclaw.jpg",
+  "ratio": 0.667,
+  "author": "Kriskros",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:PL-DS,_Wroc%C5%82aw,_ul._Wystawowa_1;_Zesp%C3%B3%C5%82_Hali_Stulecia-_Hala_Stulecia;_A-5259-343-Wm.jpg",
+  "auto": "venue"
+ },
  "Hala Stulecia|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/hala-stulecia-wroclaw.jpg",
   "ratio": 1.537,
@@ -4598,6 +4606,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Pl.Kolegiacki_Poznan.jpg",
   "auto": "venue"
+ },
+ "Hotel Orbita|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
  },
  "Hotel Pod Orłem w Bydgoszczy|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
@@ -7569,6 +7585,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Masyw Ślęży|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/masyw-slezy-wroclaw.jpg",
+  "ratio": 1.333,
+  "author": "WiWok",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Masyw_%C5%9Al%C4%99%C5%BCy.jpg",
+  "auto": "venue"
  },
  "Matejki 10|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/matejki-10-rzeszow.jpg",
@@ -12255,6 +12279,14 @@
   "auto": "venue"
  },
  "Sikalafą Freaky Neon Bar|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
+ "Sikorskiego 6|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
   "author": "Jar.ciurus",
