@@ -1357,6 +1357,15 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "CSR WUM|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "CUKR - Ukrainian Centre for Culture and Development|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -6909,6 +6918,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
+ },
+ "Las Wolski|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/las-wolski-krakow.jpg",
+  "ratio": 1.333,
+  "author": "Kraków - moje miasto",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:LasWolski-KrajobrazJesienny-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
  },
  "Las Zabierzowski|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/las-zabierzowski-krakow.jpg",
