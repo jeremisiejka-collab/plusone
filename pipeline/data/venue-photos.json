@@ -1120,6 +1120,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Botanical_garden_of_UKW_Bydgoszcz_(4).jpg",
   "auto": "venue"
  },
+ "Bożejewiczki|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Breslavia|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -2636,6 +2644,14 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
+ },
+ "Dworzec Autobusowy Szczecin|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/dworzec-autobusowy-szczecin-szczecin.jpg",
+  "ratio": 1.333,
+  "author": "Ingolf from Berlin , Deutschland",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_-_Dworzec_Autobusowy_(8487357132).jpg",
+  "auto": "venue"
  },
  "Dworzec PKP Rumia|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/dworzec-pkp-rumia-gdynia.jpg",
@@ -13363,6 +13379,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
+ "Szkoła Muzyczna Yamaha Bydgoszcz|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Szkoła Podstawowa Nr 267 im. Juliusza Słowackiego w Warszawie|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -13477,6 +13501,14 @@
   "author": "Lestat (Jan Mehlich)",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
+  "auto": "city"
+ },
+ "Szosa Gdańska 46|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
  },
  "Szpitalna 5|Rzeszów": {
