@@ -4846,6 +4846,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Jana III Sobieskiego 18|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/jana-iii-sobieskiego-18-rzeszow.jpg",
+  "ratio": 1.494,
+  "author": "Lowdown",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:12_Sobieskiego_Street_in_Sanok_2013.jpg",
+  "auto": "venue"
+ },
  "Jana III Sobieskiego 27|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/jana-iii-sobieskiego-27-katowice.jpg",
   "ratio": 1.494,
@@ -11661,6 +11669,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
+ "Rzeszów Rynek|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rynek-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "Kroton",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:PL-PK_Rzesz%C3%B3w,_Rynek_19_2016-08-30--10-40-06-001.jpg",
+  "auto": "venue"
+ },
  "Rzeszów|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
   "ratio": 0.75,
@@ -14311,6 +14327,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Unity_Centre_i_Unity_Tower_.jpg",
   "auto": "venue"
  },
+ "Uniwersyteckie Centrum Kultury i Nauki|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "Uniwersytet Artystyczny im. Magdaleny Abakanowicz w Poznaniu|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/uniwersytet-artystyczny-im-magdaleny-abakanowicz-w-poznaniu-poznan.jpg",
   "ratio": 1.501,
@@ -15568,6 +15592,14 @@
   "author": "Kapitel",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
+ },
+ "Zespół Szkół Muzycznych im. I. Paderewskiego w Białymstoku|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
  "Zespół Szkół Technicznych w Sopocie|Gdynia": {
