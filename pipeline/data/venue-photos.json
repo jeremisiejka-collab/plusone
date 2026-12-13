@@ -458,6 +458,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Aula Collegium Novum|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Aula Nova|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/aula-nova-poznan.jpg",
   "ratio": 1.333,
@@ -713,6 +721,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bazar_Lotnikow,_1,_aleja_Lotnik%C3%B3w,_Warsaw_(1).jpg",
   "auto": "venue"
  },
+ "Bazar klub Warszawa|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Bazylika Świętej Trójcy w Krakowie|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/bazylika-swietej-trojcy-w-krakowie-krakow.jpg",
   "ratio": 0.623,
@@ -773,6 +790,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Bemowo Airport|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/bemowo-airport-warszawa.jpg",
+  "ratio": 1.6,
+  "author": "Audrius P.",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bemowo_Airport,_Warsaw._-_panoramio.jpg",
+  "auto": "venue"
  },
  "Berka Joselewicza 23|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/berka-joselewicza-23-krakow.jpg",
@@ -2131,6 +2156,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Czułe drogi|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "DAG Fabrik Bromberg|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/dag-fabrik-bromberg-bydgoszcz.jpg",
@@ -4172,6 +4206,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
   "auto": "city"
  },
+ "Hala Arena Ursynów|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/hala-arena-ursynow-warszawa.jpg",
+  "ratio": 1.533,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Arena_Ursyn%C3%B3w_w_Warszawie_2020.jpg",
+  "auto": "venue"
+ },
  "Hala Cracovia|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/hala-cracovia-krakow.jpg",
   "ratio": 1.036,
@@ -5361,6 +5403,14 @@
  },
  "Karowa 20|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/karowa-20-warszawa.jpg",
+  "ratio": 1.499,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Karowa_w_Warszawie_2019.jpg",
+  "auto": "venue"
+ },
+ "Karowa 31|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/karowa-31-warszawa.jpg",
   "ratio": 1.499,
   "author": "Adrian Grycuk",
   "license": "CC BY-SA 3.0 pl",
@@ -10035,6 +10085,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:PKiN_widziany_z_WFC.jpg",
   "auto": "venue"
  },
+ "Pałac Larischa w Krakowie|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/palac-larischa-w-krakowie-krakow.jpg",
+  "ratio": 1.667,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pa%C5%82acLarischa-PlacWszystkich%C5%9Awi%C4%99tych6-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
  "Pałac Młodzieży - Pomorskie Centrum Edukacji w Szczecinie|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -12613,6 +12671,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Sound Garden Hotel|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Spacerowa 20|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -13246,6 +13313,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Studio Jogi Satya|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Studio Kolorów|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -13319,6 +13395,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Studio Tańca Skalski Dance School|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Studium Wychowania Fizycznego I Sportu|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
@@ -13692,6 +13776,14 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
+ },
+ "Szpitalna 4|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/szpitalna-4-warszawa.jpg",
+  "ratio": 1.391,
+  "author": "Adrian Grycuk",
+  "license": "CC BY 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Szpitalna_w_Warszawie_2024.jpg",
+  "auto": "venue"
  },
  "Szpitalna 5|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
@@ -14803,6 +14895,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "WARSZAWA - POŁUDNIE|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-poludnie-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "Zbyszko Siemaszko",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Stacja_kolejowa_Warszawa_Po%C5%82udniowa_cropped.jpg",
+  "auto": "venue"
+ },
  "WARSZTATOWA5|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -14883,6 +14983,14 @@
   "author": "Adrian Grycuk",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Warszawa_G%C5%82%C3%B3wna_widziana_z_k%C5%82adki_2023.jpg",
+  "auto": "venue"
+ },
+ "Warszawa Pge Narodowy|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-pge-narodowy-warszawa.jpg",
+  "ratio": 1.501,
+  "author": "Fred Romero from Paris, France",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warszawa_-_Most_%C5%9Awi%C4%99tokrzyski_%26_PGE_Narodowy.jpg",
   "auto": "venue"
  },
  "Warszawa Śródmieście|Warszawa": {
@@ -16392,6 +16500,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
+ },
+ "zbiórka w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/zbiorka-w-warszawie-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "Cybularny",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:2022_Warszawa_ArcelorMittal,_zbi%C3%B3rka_nakr%C4%99tek.jpg",
+  "auto": "venue"
  },
  "Łabiszyjski Dom Kultury|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
