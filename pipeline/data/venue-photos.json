@@ -9099,6 +9099,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "Ogród Botaniczny Leśnego Parku Kultury i Wypoczynku „Myślęcinek”|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/ogrod-botaniczny-lesnego-parku-kultury-i-wypoczynku-myslecinek-bydgosz.jpg",
+  "ratio": 1.333,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bydgsozcz_OB_wiosn%C4%85_10.jpg",
+  "auto": "venue"
+ },
  "Ogród Kreacji|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
   "ratio": 2.27,
@@ -14941,6 +14949,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Weranda|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
  },
  "Wesola Immersive|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
