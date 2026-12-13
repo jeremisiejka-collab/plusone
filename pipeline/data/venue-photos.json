@@ -7134,6 +7134,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Leśniakówka|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Leśny Park Kultury i Wypoczynku \"Myślęcinek\"|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
   "ratio": 3.422,
@@ -7840,6 +7848,14 @@
   "author": "Lestat (Jan Mehlich)",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
+  "auto": "city"
+ },
+ "Metropolitan Boutique Hotel|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Miasto Poznań|Poznań": {
@@ -9758,6 +9774,14 @@
   "author": "autor nieznany",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Kosciol_Najswietszego_Serca_Jezusa_i_sw_Floriana_w_Poznaniu.jpg",
+  "auto": "venue"
+ },
+ "Parafia Najświętszej Maryi Panny Królowej Pokoju|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/parafia-najswietszej-maryi-panny-krolowej-pokoju-wroclaw.jpg",
+  "ratio": 1.761,
+  "author": "Masur",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-kosc_NMP_Krolowej_Pokoju.jpg",
   "auto": "venue"
  },
  "Parafia pw. Trójcy Przenajświętszej w Głogowie Małopolskim|Rzeszów": {
@@ -11755,6 +11779,14 @@
   "author": "czernik.jerzy",
   "license": "CC BY 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw_Polska_rynek_-_panoramio_(5).jpg",
+  "auto": "venue"
+ },
+ "Rynek 71|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/rynek-71-krakow.jpg",
+  "ratio": 1.501,
+  "author": "Igor123121",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025,_Krak%C3%B3w,_Rynek_G%C5%82%C3%B3wny_11_(3).jpg",
   "auto": "venue"
  },
  "Rynek Bochnia|Kraków": {
