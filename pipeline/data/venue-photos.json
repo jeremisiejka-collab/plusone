@@ -1716,6 +1716,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Centrum Sportu i Rekreacji Jelcz-Laskowice|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Centrum Sztuk Performatywnych Instytutu Grotowskiego|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -2230,6 +2238,15 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Dawna_Pralnia_Loft_Design_Wroc%C5%82aw_Poland_(2026-11-01)_1.jpg",
   "auto": "venue"
+ },
+ "Decepticon Gym|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Deptak ul. Kościuszki w Łebie|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
@@ -5026,6 +5043,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Jazdów 10/5|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Jazdów 1|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/jazdow-1-warszawa.jpg",
   "ratio": 1.407,
@@ -5283,6 +5309,14 @@
   "author": "Emptywords",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Sopot_Molo_and_main_square_2024_aerial.jpg",
+  "auto": "city"
+ },
+ "Kampus Wielicki|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Karczma Kaszubi i Górale|Gdynia": {
@@ -8415,6 +8449,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "MyPub Bracka|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Myślenicki Ośrodek Kultury i Sportu|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -10501,6 +10543,14 @@
   "author": "Alina Zienowicz Ala z",
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Jan_Kilinski_Monument_in_Warsaw_(1).jpg",
+  "auto": "venue"
+ },
+ "Pomnik Tysiąclecia Jazdy Polskiej|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/pomnik-tysiaclecia-jazdy-polskiej-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "Grzegorz Polak",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warszawa,_Pomnik_Tysi%C4%85clecia_Jazdy_Polskiej.jpg",
   "auto": "venue"
  },
  "Pomorska 19|Wrocław": {
