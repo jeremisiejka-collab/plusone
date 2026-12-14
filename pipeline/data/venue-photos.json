@@ -2363,6 +2363,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Dobra 55|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/dobra-55-warszawa.jpg",
+  "ratio": 1.471,
+  "author": "Adrian Grycuk",
+  "license": "CC BY 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Dobra_w_Warszawie_2025a.jpg",
+  "auto": "venue"
+ },
  "Dobrocin|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
