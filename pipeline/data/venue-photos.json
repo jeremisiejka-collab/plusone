@@ -10437,6 +10437,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Piwnica TPS|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
+ },
  "Piwnica pod Baranami|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/piwnica-pod-baranami-krakow.jpg",
   "ratio": 1.333,
@@ -15255,6 +15263,14 @@
   "author": "Jar.ciurus",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
+ "Warsztaty Fotografii Artystycznej: Wiele dróg - Jedna pasja|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
  },
  "Warsztat|Kraków": {
