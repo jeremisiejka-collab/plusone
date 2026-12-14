@@ -3190,6 +3190,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w,_Filharmonia_Krakowska_-_fotopolska.eu_(338459).jpg",
   "auto": "venue"
  },
+ "Filharmonia Narodowa w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Filharmonia Podkarpacka im. Artura Malawskiego w Rzeszowie|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/filharmonia-podkarpacka-im-artura-malawskiego-w-rzeszowie-rzeszow.jpg",
   "ratio": 1.333,
@@ -3244,6 +3253,14 @@
   "author": "Zygmunt Put",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:St._Florian%27s_Gate,_view_from_S,_Pijarska_street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+  "auto": "venue"
+ },
+ "Focus building|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/focus-building-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Marcin Białek",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warszawa-Focus.jpg",
   "auto": "venue"
  },
  "Fordońska 112a|Bydgoszcz": {
@@ -4071,6 +4088,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Opole_-_katedra.jpg",
   "auto": "venue"
+ },
+ "Głogoczów|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Głogowska 35|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
@@ -6849,6 +6874,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
   "auto": "city"
  },
+ "Królewska|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/krolewska-warszawa.jpg",
+  "ratio": 1.553,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Kr%C3%B3lewska_przy_Zach%C4%99cie_2018.jpg",
+  "auto": "venue"
+ },
  "Królewskie Morsy Gniezno|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -7156,6 +7189,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
   "auto": "city",
   "query": "Warsaw skyline"
+ },
+ "Legia Warszawa|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/legia-warszawa-warszawa.png",
+  "ratio": 0.793,
+  "author": "on Wiki",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Legia_Warszawa.png",
+  "auto": "venue"
  },
  "Leniwa Zagroda|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
@@ -9725,6 +9766,15 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
+ },
+ "PONAD Pionem|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "PROM Kultury Saska Kępa|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
@@ -14956,6 +15006,15 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
+ },
+ "Vidalenta Studio|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Vienna House Andel's (Kraków)|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/vienna-house-andel-s-krakow-krakow.jpg",
