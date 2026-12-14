@@ -4537,6 +4537,15 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Hala sportowo-widowiskowa COS Torwar|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Hala widowiskowo - sportowa w Gryfinie|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -10110,6 +10119,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Parkowa|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/parkowa-wroclaw.jpg",
+  "ratio": 1.506,
+  "author": "Neo[EZN]",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ul_Parkowa_we_Wroc%C5%82awiu_(2011).jpg",
+  "auto": "venue"
  },
  "Park|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
