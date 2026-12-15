@@ -231,10 +231,10 @@ html.standalone #view [style*="top:52px"]{top:12px !important}
 .anim .event-grid > :nth-child(4),.anim .pad > .event-row:nth-child(4){animation-delay:.15s}
 .anim .event-grid > :nth-child(5),.anim .pad > .event-row:nth-child(5){animation-delay:.2s}
 .anim .event-grid > :nth-child(n+6),.anim .pad > .event-row:nth-child(n+6){animation-delay:.25s}
-.event-card .event-img img{transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.3,1)}
-.event-card:active .event-img{transform:scale(.98)}
-.event-img{transition:transform .2s}
-@media (hover:hover){ .event-card:hover .event-img img{transform:scale(1.04)} }
+/* karty wydarzeń: bez powiększania zdjęcia przy dotknięciu — tylko lekkie przygaszenie pod palcem (myszką karta unosi się jak na stronie, app.css) */
+.event-card .event-img img{transition:opacity .5s}
+.event-card,.event-row{transition:opacity .18s ease,transform .25s cubic-bezier(.2,.7,.3,1)}
+.event-card:active,.event-row:active{opacity:.82}
 .next-ticket{animation:rise .55s cubic-bezier(.2,.7,.3,1) both}
 .mine-empty > span:first-child{animation:floaty 3.2s ease-in-out infinite}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
