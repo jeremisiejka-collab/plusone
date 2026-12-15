@@ -8345,6 +8345,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:MasterandMargaritaFirstEdition.jpg",
   "auto": "venue"
  },
+ "Miszewo|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Międzynarodowe Centrum Kongresowe w Katowicach|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/miedzynarodowe-centrum-kongresowe-w-katowicach-katowice.jpg",
   "ratio": 1.49,
