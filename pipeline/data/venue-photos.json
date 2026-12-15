@@ -395,6 +395,14 @@
   "auto": "venue",
   "file": "2025-04 Katowice stadion Arena Katowice (47).jpg"
  },
+ "Arena Wydarzen|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
+ },
  "Areszt Śledczy Wrocław Ul.świebodzka 1|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/areszt-sledczy-wroclaw-ul-swiebodzka-1-wroclaw.jpg",
   "ratio": 1.501,
