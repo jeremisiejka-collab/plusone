@@ -1089,7 +1089,7 @@ const scProfile = () => {
 /* =========================================================
    MAPA: województwa (public/data/poland.json) + miasta z wydarzeniami (events.json → geo)
    ========================================================= */
-const MAP = { data:null, loading:false, when:'all', pinned:null };
+const MAP = { data:null, loading:false, when:'all', pinned:null, zoom:null, from:null, box:{} };
 const MAP_WHEN = [['all','Wszystko'],['today','Dziś'],['tomorrow','Jutro'],['weekend','Weekend'],['week','7 dni']];
 
 async function loadMap(){
@@ -1117,34 +1117,49 @@ function mapCities(){
   return Object.entries(by).map(([city,list])=>({city, list, n:list.length, x:geo[city][0], y:geo[city][1], r:geo[city][2]}))
     .sort((a,b)=>b.n-a.n);
 }
+/* kadr mapy: cała Polska albo jedno województwo (te same proporcje, więc ramka nie zmienia wysokości) */
+function mapView(){
+  const M = MAP.data, i = MAP.zoom, R = M && M.regions && M.regions[i];
+  if(i==null || !R) return {x:0, y:0, w:M.w, h:M.h, k:1};
+  if(MAP.box[i]) return MAP.box[i];
+  let x0=1e9, y0=1e9, x1=-1e9, y1=-1e9;
+  for(const ring of R.rings) for(const p of ring){ if(p[0]<x0) x0=p[0]; if(p[0]>x1) x1=p[0]; if(p[1]<y0) y0=p[1]; if(p[1]>y1) y1=p[1]; }
+  const w = Math.min(M.w, Math.max((x1-x0)*1.14, (y1-y0)*1.14*M.w/M.h, M.w*.24)), h = w*M.h/M.w;
+  return MAP.box[i] = {x:clamp((x0+x1)/2-w/2, 0, M.w-w), y:clamp((y0+y1)/2-h/2, 0, M.h-h), w, h, k:w/M.w};
+}
+function mapZoom(i, pin){
+  if(!MAP.data || MAP.data.error) return;
+  MAP.from = mapView(); MAP.zoom = i; MAP.pinned = pin||null; haptic(10); sfxTap(); S.dir=null; render();
+}
 const ringPath = ring => 'M'+ring.map(p=>p[0]+','+p[1]).join('L')+'Z';
 
 const scMap = () => {
   if(!MAP.data){ setTimeout(loadMap,0); }
   const M = MAP.data, ok = M && !M.error && LIVE.state==='ok';
   const cities = ok ? mapCities() : [];
-  const max = cities[0]?.n || 1, total = cities.reduce((s,c)=>s+c.n,0);
-  const byRegion = {}; cities.forEach(c=>byRegion[c.r]=(byRegion[c.r]||0)+c.n);
-  const dot = n => (3.5 + 6*Math.sqrt(n/max)).toFixed(1);
+  const Z = ok && MAP.zoom!=null && M.regions[MAP.zoom] ? MAP.zoom : null, V = ok ? mapView() : null;
+  const scope = Z==null ? cities : cities.filter(c=>c.r===Z);
+  const max = scope[0]?.n || 1, total = scope.reduce((s,c)=>s+c.n,0);
+  const dot = n => ((3.5 + 6*Math.sqrt(Math.min(1,n/max)))*V.k).toFixed(1);
   // największe miasta = okrągłe zdjęcie najgorętszego wydarzenia z licznikiem; bąble nie nachodzą na siebie
   // (bliskie mniejsze miasto, np. Gdynia przy Gdańsku, zostaje zwykłym punktem). --s = średnica w % szerokości mapy
   const bub = new Map(), usedPosters = new Set();
-  if(ok) for(const c of cities){
-    if(bub.size>=12 || c.n<Math.max(8, max*.04)) break;
+  if(ok) for(const c of scope){
+    if(bub.size>=12 || c.n<(Z==null ? Math.max(8, max*.04) : (bub.size?2:1))) break;
     const s = +(8.5 + 7.5*Math.sqrt(c.n/max)).toFixed(1);
-    if([...bub.values()].some(b=>Math.hypot(b.c.x-c.x, b.c.y-c.y) < (b.s+s)*M.w/200*1.15 + 34)) continue;
+    if([...bub.values()].some(b=>Math.hypot(b.c.x-c.x, b.c.y-c.y) < (b.s+s)*V.w/200*1.15 + 34*V.k)) continue;
     // ta sama trasa gra w kilku miastach — każdy bąbel dostaje inne zdjęcie
     const pool = c.list.filter(e=>e.image).sort((a,b)=>b.hot-a.hot), best = pool.find(e=>!usedPosters.has(nameKey(e))) || pool[0];
     if(best) usedPosters.add(nameKey(best));
     const m = Math.max(s/2, 8.5) + 1.5;
-    bub.set(c.city, {c, s, img:best && best.image, left:clamp(100*c.x/M.w, m, 100-m)});
+    bub.set(c.city, {c, s, img:best && best.image, left:clamp(100*(c.x-V.x)/V.w, m, 100-m), top:100*(c.y-V.y)/V.h});
   }
   const pin = MAP.pinned && cities.find(c=>c.city===MAP.pinned);
   return `
 <div class="pg" style="padding:64px 0 112px">
   <div class="pad row" style="justify-content:space-between;align-items:baseline;padding-bottom:14px">
     <div class="col" style="gap:3px"><div class="h2">Mapa</div>
-      <span class="mono">${ok?`${pl(total)} wydarzeń · ${cities.length} miast`:'Ładuję mapę…'}</span></div>
+      <span class="mono">${ok?`${Z!=null?'woj. '+esc(M.regions[Z].name)+' · ':''}${pl(total)} wydarzeń · ${scope.length} miast`:'Ładuję mapę…'}</span></div>
   </div>
   <div class="sc" style="display:flex;gap:8px;overflow-x:auto;padding:0 20px 14px">
     ${MAP_WHEN.map(([k,l])=>`<button class="chip ${MAP.when===k?'on':''}" data-act="mapWhen:${k}" style="padding:7px 12px;font-size:12px">${l}</button>`).join('')}
@@ -1152,27 +1167,30 @@ const scMap = () => {
   <div class="pad mapgrid"><div>
     <div id="mapbox" style="position:relative;border-radius:24px;overflow:hidden;background:var(--bg);border:1px solid var(--line);touch-action:manipulation">
       ${!ok ? `<div style="aspect-ratio:1/0.95;display:grid;place-items:center"><span class="mono">Ładuję mapę…</span></div>` : `
-      <svg id="mapsvg" viewBox="0 0 ${M.w} ${M.h}" style="display:block;width:100%;height:auto">
+      <div id="mapzoom" style="position:relative">
+      <svg id="mapsvg" viewBox="${V.x.toFixed(1)} ${V.y.toFixed(1)} ${V.w.toFixed(1)} ${V.h.toFixed(1)}" style="display:block;width:100%;height:auto">
         <g id="regions">
-          ${M.regions.map((r,i)=>`<path class="reg" data-region="${i}" d="${r.rings.map(ringPath).join('')}"/>`).join('')}
+          ${M.regions.map((r,i)=>`<path class="reg ${Z==null?'':i===Z?'cur':'dim'}" data-region="${i}" d="${r.rings.map(ringPath).join('')}"/>`).join('')}
         </g>
         <g id="dots">
-          ${[...cities].reverse().map(c=>{ const b = bub.get(c.city), r = b ? (b.s*M.w/200).toFixed(1) : dot(c.n);
-            return `<g class="city ${b?'big':''} ${c.city===MAP.pinned?'on':''}" data-city="${esc(c.city)}" transform="translate(${c.x} ${c.y})">
-            <circle class="hit" r="${Math.max(18,+r+6)}"/>
+          ${[...cities].reverse().filter(c=>c.x>V.x-20 && c.x<V.x+V.w+20 && c.y>V.y-20 && c.y<V.y+V.h+20).map(c=>{ const b = bub.get(c.city), r = b ? (b.s*V.w/200).toFixed(1) : dot(c.n);
+            return `<g class="city ${b?'big':''} ${Z!=null&&c.r!==Z?'out':''} ${c.city===MAP.pinned?'on':''}" data-city="${esc(c.city)}" transform="translate(${c.x} ${c.y})">
+            <circle class="hit" r="${Math.max(18*V.k,+r+6*V.k).toFixed(1)}"/>
             <circle class="core" r="${r}"/>
           </g>`; }).join('')}
         </g>
       </svg>
       <div class="mb-layer" aria-hidden="true">
-        ${[...bub.values()].reverse().map(b=>`<div class="mb ${b.c.city===MAP.pinned?'on':''}" data-b="${esc(b.c.city)}" style="left:${b.left.toFixed(2)}%;top:${(100*b.c.y/M.h).toFixed(2)}%;--s:${b.s}">
+        ${[...bub.values()].reverse().map(b=>`<div class="mb ${b.c.city===MAP.pinned?'on':''}" data-b="${esc(b.c.city)}" style="left:${b.left.toFixed(2)}%;top:${b.top.toFixed(2)}%;--s:${b.s}">
           <span class="mb-img">${b.img?`<img src="${esc(b.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</span>
           <span class="mb-tag"><b>${esc(b.c.city)}</b><i>${b.c.n}</i></span></div>`).join('')}
       </div>
+      </div>
+      ${Z!=null?`<button class="map-back" data-act="mapZoom:all">${ic('chevL',16)} Cała Polska</button>`:''}
       <div id="mapcard" class="mapcard"></div>
       <div id="regcard" class="regcard"></div>`}
     </div>
-    <div class="mono" style="padding:10px 2px 0;line-height:1.5">${matchMedia('(hover:hover)').matches?'Najedź na miasto, żeby zobaczyć co się dzieje. Kliknij, żeby wybrać.':'Stuknij miasto, żeby zobaczyć co się dzieje.'}</div>
+    <div class="mono" style="padding:10px 2px 0;line-height:1.5">${matchMedia('(hover:hover)').matches?'Kliknij województwo albo miasto, żeby je przybliżyć. Najedź na miasto, żeby zobaczyć co się dzieje.':'Stuknij województwo albo miasto, żeby je przybliżyć.'}</div>
   </div><div class="mapside">
 
   ${pin ? `
@@ -1187,8 +1205,9 @@ const scMap = () => {
 
   ${ok ? `
   <div style="padding-top:26px">
-    <div class="h3" style="padding-bottom:10px">Najwięcej się dzieje</div>
-    ${cities.slice(0,10).map((c,i)=>`
+    <div class="h3" style="padding-bottom:10px;text-transform:${Z!=null?'capitalize':'none'}">${Z!=null?esc(M.regions[Z].name):'Najwięcej się dzieje'}</div>
+    ${scope.length?'':`<span class="body">Na razie nie mamy tu wydarzeń w tym terminie.</span>`}
+    ${scope.slice(0,10).map((c,i)=>`
     <button data-act="mapPin:${esc(c.city)}" class="row" style="width:100%;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);text-align:left">
       <span class="mono" style="width:18px;color:${i<3?PINK:'var(--t3)'}">${String(i+1).padStart(2,'0')}</span>
       <span style="flex:1;font:600 15px/1.2 var(--d)">${esc(c.city)}</span>
@@ -1208,6 +1227,18 @@ function attachMap(){
   const byRegion = {}; cities.forEach(c=>{ (byRegion[c.r] = byRegion[c.r] || {n:0, top:[]}); byRegion[c.r].n += c.n; if(byRegion[c.r].top.length<3) byRegion[c.r].top.push(c.city); });
   const hover = matchMedia('(hover:hover)').matches;
   let cur = null;
+  // płynne przejście między kadrami: nowy kadr startuje w miejscu starego
+  const zb = $('#mapzoom'), P = MAP.from; MAP.from = null;
+  if(zb && P && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const V = mapView();
+    if(P.x!==V.x || P.y!==V.y || P.w!==V.w){
+      zb.style.transformOrigin = '0 0';
+      zb.style.transform = `translate(${((V.x-P.x)/P.w*100).toFixed(3)}%,${((V.y-P.y)/P.h*100).toFixed(3)}%) scale(${(V.w/P.w).toFixed(4)})`;
+      zb.getBoundingClientRect();
+      zb.style.transition = 'transform .55s cubic-bezier(.2,.8,.2,1)'; zb.style.transform = 'none';
+      setTimeout(()=>{ zb.style.transition = ''; zb.style.transform = ''; }, 600);
+    }
+  }
 
   const showCity = (g) => {
     const c = byCity[g.getAttribute('data-city')]; if(!c) return;
@@ -1264,13 +1295,15 @@ function attachMap(){
     const g = e.target.closest('.city');
     if(g){
       const name = g.getAttribute('data-city');
+      if(byCity[name] && byCity[name].r!==MAP.zoom){ mapZoom(byCity[name].r, name); return; }   // miasto spoza kadru: najpierw zbliżenie
       if(!hover && cur!==g){ showCity(g); return; }    // dotyk: pierwsze stuknięcie pokazuje kartę
       MAP.pinned = name; haptic(10); sfxTap(); S.dir=null; render();
       setTimeout(()=>{ const t=$('#view'); t && t.scrollTo({top:t.scrollTop+320,behavior:'smooth'}); }, 60);
       return;
     }
     hideCity();
-    const p = e.target.closest('.reg'); if(p) showRegion(p);
+    const p = e.target.closest('.reg'); if(!p) return;
+    if(+p.getAttribute('data-region')!==MAP.zoom) mapZoom(+p.getAttribute('data-region')); else if(!hover) showRegion(p);
   };
 }
 
@@ -1573,15 +1606,6 @@ const scHome = () => {
   ${shelf('Już niedługo', 'Wybór wydarzeń na najbliższe dni', `<button class="shelf-all" data-act="upcomingList">Cała lista</button>`,
       soon.map((e,i)=>bigCard(e,i)).join('') + `<button class="rail-more" data-act="upcomingList">${ic('chevR',28)}<span>Więcej wydarzeń</span><span class="shelf-sub">Przejdź do pełnej listy</span></button>`, '', 'upcomingList')}
   ${(()=>{
-    // wyjścia „na co dzień”: run cluby i biegi, treningi, spotkania towarzyskie, planszówki, wycieczki
-    const out = uniqNames(f.filter(e=>OUT_CATS.includes(e.cat) && e.image && e.hot>=2.5).sort((a,b)=>cmpS(a.day,b.day) || (b.hot-a.hot) || cmpS(a.start,b.start))).slice(0,14);
-    if(out.length<3) return '';
-    const n = {}; f.forEach(e=>{ if(OUT_CATS.includes(e.cat)) n[e.cat]=(n[e.cat]||0)+1; });
-    return shelf('Wyjdź z domu', 'Biegi, treningi, planszówki, wycieczki i spotkania z ludźmi',
-      `<span class="out-chips">${OUT_CATS.filter(c=>n[c]).map(c=>`<button class="shelf-all" data-act="catGo:${c}">${CAT_PL[c]} · ${n[c]}</button>`).join('')}</span>`,
-      out.map((e,i)=>bigCard(e,i)).join(''), '');
-  })()}
-  ${(()=>{
     const bg = collapse(bigAll().sort((a,b)=>(a.city===S.city?0:1)-(b.city===S.city?0:1) || (b.hot-a.hot) || cmpS(a.start,b.start)));
     if(!bg.length) return '';
     const shown = new Set([...topPicks(), ...soon].map(nameKey)), rest = bg.filter(e=>!shown.has(nameKey(e)));
@@ -1590,6 +1614,15 @@ const scHome = () => {
       bg.some(e=>e.city===S.city) ? 'Najpierw '+esc(S.city)+', potem reszta Polski' : 'Festiwale, stadiony i areny w całej Polsce',
       `<button class="shelf-all" data-act="bigList">Wszystkie · ${bg.length}</button>`,
       pick.map((e,i)=>heroCard(e,i)).join(''), 'hero-rail'); })()}
+  ${(()=>{
+    // wyjścia „na co dzień”: run cluby i biegi, treningi, spotkania towarzyskie, planszówki, wycieczki
+    const out = uniqNames(f.filter(e=>OUT_CATS.includes(e.cat) && e.image && e.hot>=2.5).sort((a,b)=>cmpS(a.day,b.day) || (b.hot-a.hot) || cmpS(a.start,b.start))).slice(0,14);
+    if(out.length<3) return '';
+    const n = {}; f.forEach(e=>{ if(OUT_CATS.includes(e.cat)) n[e.cat]=(n[e.cat]||0)+1; });
+    return shelf('Wyjdź z domu', 'Biegi, treningi, planszówki, wycieczki i spotkania z ludźmi',
+      `<span class="out-chips">${OUT_CATS.filter(c=>n[c]).map(c=>`<button class="shelf-all" data-act="catGo:${c}">${CAT_PL[c]} · ${n[c]}</button>`).join('')}</span>`,
+      out.map((e,i)=>bigCard(e,i)).join(''), '');
+  })()}
   ${later.length?`<section class="reveal">
     <h2 class="shelf-title" style="padding-bottom:4px">Dalej w kalendarzu</h2>
     <div class="calendar-grid">${byDay(later.slice(0,12), listRow)}</div>
@@ -2247,7 +2280,9 @@ function act(a){
     case 'fabHome': S.cat='Wszystko'; S.query=''; S.when='all'; S.price='all'; S.big=false; S.limit=40;
       if(S.screen==='home'){ if(!DEMO) window.scrollTo({top:0,behavior:'smooth'}); $('#view').scrollTo({top:0,behavior:'smooth'}); S.dir=null; render(); } else { S.prev='home'; go('home'); } break;
     case 'mapWhen': MAP.when=p1; haptic(5); sfxTap(); S.dir=null; render(); break;
-    case 'mapPin': MAP.pinned=a.slice(7); S.dir=null; render(); setTimeout(()=>{ const t=$('#view'); t && t.scrollTo({top:520,behavior:'smooth'}); },60); break;
+    case 'mapZoom': mapZoom(p1==='all' ? null : +p1); break;
+    case 'mapPin': { const g = (LIVE.geo||{})[a.slice(7)]; if(g && MAP.data && !MAP.data.error && g[2]!==MAP.zoom){ MAP.from = mapView(); MAP.zoom = g[2]; } }
+      MAP.pinned=a.slice(7); S.dir=null; render(); setTimeout(()=>{ const t=$('#view'); t && t.scrollTo({top:520,behavior:'smooth'}); },60); break;
     case 'mapGo': S.city=a.slice(6); try{localStorage.setItem('city',S.city)}catch(e){}
       S.cat='Wszystko'; S.query=''; S.price='all'; S.limit=40; S.when = MAP.when==='all' ? 'all' : MAP.when; S.prev='map'; go('list'); break;
     case 'big': S.big=!S.big; S.limit=40; S.dir=null; haptic(5); sfxTap(); render(); break;
