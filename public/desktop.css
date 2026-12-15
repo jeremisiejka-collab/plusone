@@ -449,3 +449,7 @@ body:not(.demo) .event-art { --r: .8; height: auto !important; aspect-ratio: var
 /* „Wyjdź z domu”: skróty do kategorii obok tytułu półki */
 .out-chips { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
 @media (max-width: 760px) { .out-chips .shelf-all:nth-child(n+2) { display: none; } }
+
+/* przerysowanie tego samego ekranu (filtr, świeże dane, konto): nic nie wjeżdża drugi raz */
+.fan-still .hero-card, .calm .mb { animation: none; }
+body.booting #web-footer { visibility: hidden; }

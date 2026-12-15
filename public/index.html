@@ -36,6 +36,12 @@
 <meta property="og:description" content="Imprezy, koncerty, teatr i stand-up w Warszawie i całej Polsce. Codziennie aktualne.">
 <meta property="og:image" content="https://plusoneapp.pl/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/space-grotesk-latin-600-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/space-grotesk-latin-500-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/space-grotesk-latin-400-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/space-grotesk-latin-ext-600-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/space-grotesk-latin-ext-500-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/jetbrains-mono-latin-400-normal.woff2">
 <link rel="stylesheet" href="/vendor/fonts/fonts.css">
 <style>
 :root,.ds{
@@ -108,6 +114,7 @@ body:not(.demo) .demo-only, body:not(.demo) #jumpbar, body.demo .live-only{displ
 #view{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;background:var(--bg);color:var(--t1);
   overscroll-behavior:contain}
 .pg{min-height:844px;animation:in .34s cubic-bezier(.2,.7,.3,1)}
+.calm .pg{animation:none}
 @media (max-width:760px){.pg{min-height:100dvh}}
 @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
@@ -457,7 +464,7 @@ async function loadLive(){
   let store = null, shown = null;
   try{ store = await caches.open('plusone-events-1'); }catch(e){}
   if(store && LIVE.state!=='ok'){
-    try{ const hit = await store.match(URL_); if(hit){ applyLive(await hit.json()); shown = LIVE.updatedAt; S._animOnce = true; render(); } }catch(e){}
+    try{ const hit = await store.match(URL_); if(hit){ applyLive(await hit.json()); shown = LIVE.updatedAt; render(); } }catch(e){}
   }
   try{
     const r = await fetch(URL_, {cache:'no-cache'});
@@ -466,8 +473,12 @@ async function loadLive(){
     const d = await r.json();
     if(copy) store.put(URL_, copy).catch(()=>{});
     if(shown && d.updatedAt===shown) return;
+    const stale = Date.parse(d.updatedAt) - Date.parse(shown) > 6*3600e3;
     applyLive(d);
     if(shown){
+      // zapamiętane dane sprzed chwili: świeże wchodzą po cichu przy następnym kliknięciu — strona nie przeskakuje.
+      // Przerysowujemy od razu tylko po dłuższej przerwie (ponad 6 h), bez animacji.
+      if(!stale) return;
       // świeże dane w tle: nie przerywamy pisania ani oglądania wydarzenia
       const busy = document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
       if(busy || !['home','list','map'].includes(S.screen) || document.querySelector('.sheet.on,.modal.on')) return;
@@ -1556,6 +1567,18 @@ function quickRow(){
     ${items.map(([k,l,n])=>`<button class="chip quick" data-act="quick:${k}">${l}<span class="quick-n">${n}</span></button>`).join('')}</div>` : '';
 }
 const OUT_CATS = ['Active','Social','Games','Trips'];
+/* strona główna w trakcie wczytywania: te same klocki co gotowa (chipy, półka z kartami), żeby treść weszła w miejscu, bez przeskoku */
+const homeSkeleton = () => `
+  <div class="sc quick-row" style="display:flex;gap:8px;overflow:hidden" aria-hidden="true">
+    ${[130,120,96,104].map(w=>`<span class="chip quick sk" style="width:${w}px;border-color:transparent;color:transparent">.<span class="quick-n">.</span></span>`).join('')}</div>
+  <section class="shelf" aria-hidden="true">
+    <div class="shelf-hd"><div class="col" style="gap:4px;min-width:0"><h2 class="shelf-title">Na topie</h2><p class="shelf-sub">Najfajniejsze najbliższe wydarzenia</p></div><span class="shelf-all" style="visibility:hidden">Zaskocz mnie</span></div>
+    <div class="rail-wrap"><div class="rail sc hero-rail" style="overflow:hidden">
+      ${[1.5,.75,1.5,.75,.75].map(r=>`<article class="ev ev-hero" data-ar data-poster="${r>1?'landscape':'portrait'}" style="--r:${r}">
+        <div class="ev-media sk" style="border-radius:inherit"></div>
+        <div class="ev-body"><span class="ev-kicker">&nbsp;</span><h3 class="ev-title clamp2">&nbsp;</h3><p class="ev-sub">&nbsp;</p></div></article>`).join('')}
+    </div></div>
+  </section>`;
 const scHome = () => {
   const f = collapse(inCity());
   // żadne wydarzenie nie powtarza się między sekcjami: „Już niedługo” bez tego, co jest „Na topie”
@@ -1593,7 +1616,7 @@ const scHome = () => {
     <button class="btn g" data-act="upcomingList">${ic('search',18)} Znajdź wydarzenie</button>
   </div>
   ${LIVE.state==='ok' && f.length ? quickRow() : ''}
-  ${LIVE.state!=='ok' ? loadingBox() : f.length===0 ? `
+  ${LIVE.state==='loading' ? homeSkeleton() : LIVE.state!=='ok' ? loadingBox() : f.length===0 ? `
     <div class="pad col" style="gap:12px;padding-top:40px;align-items:flex-start">
       <span class="h3">Nic nie pasuje</span>
       <span class="body">Nie ma jeszcze nadchodzących wydarzeń w mieście ${esc(S.city)}. Sprawdź inne miasto.</span>
@@ -2219,6 +2242,11 @@ function render(){
   if(S.screen!=='scanpay') stopCam();
   $('#shell').classList.toggle('ds', DARK_SCREENS.includes(S.screen) && !walletSoon());
   const fn = walletSoon() ? scWalletSoon : (!DEMO && S.screen==='tickets') ? scMyTickets : (SCREENS[S.screen] || scHome);
+  // animacja wejścia tylko przy zmianie ekranu; filtry, dociągnięte dane i konto przerysowują bez ruchu
+  $('#view').classList.toggle('calm', S._shown===S.screen && !S.dir && !S._animOnce);
+  S._shown = S.screen;
+  $('#view').classList.toggle('fan-still', !!$('#view .hero-fan'));   // wachlarz wjeżdża raz, nie przy każdym przerysowaniu
+  document.body.classList.toggle('booting', LIVE.state==='loading');
   $('#view').innerHTML = fn();
   renderWebChrome();
   const pg = $('#view').firstElementChild;
