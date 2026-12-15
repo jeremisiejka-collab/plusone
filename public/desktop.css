@@ -453,3 +453,7 @@ body:not(.demo) .event-art { --r: .8; height: auto !important; aspect-ratio: var
 /* przerysowanie tego samego ekranu (filtr, świeże dane, konto): nic nie wjeżdża drugi raz */
 .fan-still .hero-card, .calm .mb { animation: none; }
 body.booting #web-footer { visibility: hidden; }
+/* zanim skrypt narysuje nagłówek, trzymamy jego miejsce — treść nie zjeżdża w dół po chwili */
+body:not(.demo) #web-header:empty { min-height: 89px; box-sizing: border-box; }
+@media (min-width: 761px) and (max-width: 900px) { body:not(.demo) #web-header:empty { min-height: 119px; } }
+@media (max-width: 760px) { body:not(.demo) #web-header:empty { min-height: 109px; } }

@@ -528,6 +528,8 @@ const CONTACTS = [
 /* Publiczna witryna. Prototyp jest dostępny wyłącznie przez chronione /app. */
 const DEMO = false;
 document.body.classList.toggle('demo', DEMO);
+// treść rysuje skrypt, więc przeglądarka nie może sama przywracać przewinięcia po odświeżeniu (skakała w trakcie wczytywania); pozycje ekranów pamięta SCROLL
+try{ history.scrollRestoration = 'manual'; }catch(e){}
 
 /* ---------------- state ---------------- */
 const S = {
