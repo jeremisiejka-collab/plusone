@@ -2,7 +2,7 @@
 
 Ten plik to punkt startowy dla zespołu, który przejmuje projekt. **Zasady produktowe i każda decyzja „dlaczego tak, a nie inaczej” są w [`CLAUDE.md`](../CLAUDE.md)** — to obowiązujący regulamin projektu (np. brak emoji, brak słowa „Going”, zamrożony wygląd aplikacji, zakaz pasów wokół plakatów). Przeczytajcie go w całości przed pierwszą zmianą.
 
-Stan na 23.11.2026: około 6 400 nadchodzących wydarzeń w ponad 40 miastach, 8 źródeł, wszystkie działają.
+Stan na 15.12.2026: około 7 500 nadchodzących wydarzeń w 240 miejscowościach, 8 źródeł. Zmiany od poprzedniej wersji tego pliku (23.11) są w sekcji 11.
 
 ---
 
@@ -141,7 +141,7 @@ npx wrangler@4 dev --local --port 8799 \
 | `ra` | `sources/ra.mjs` | Resident Advisor (GraphQL) | kluby i elektronika |
 | `go2warsaw` | `sources/go2warsaw.mjs` | oficjalny serwis Warszawy | |
 | `sport` | `sources/sport.mjs` | Ekstraklasa, PlusLiga, PLK | zdjęcia stadionów z Wikimedia; hale w `data/sport-venues.json` |
-| `allevents` | `sources/allevents.mjs` | allevents.in (publiczne wydarzenia, w dużej części z Facebooka), 15 miast | blokuje IP GitHub Actions → idzie przez nasz Worker `GET /api/feed/allevents` (limit 1500/h); 50 stron na przebieg, pamięć `data/allevents.json` |
+| `allevents` | `sources/allevents.mjs` | allevents.in (publiczne wydarzenia, w dużej części z Facebooka), 15 miast | blokuje IP GitHub Actions → idzie przez nasz Worker `GET /api/feed/allevents` (limit 1500/h); 70 stron na przebieg, pamięć `data/allevents.json`; także kategorie „na co dzień” (biegi, fitness, joga, spotkania, gry, wycieczki, sport) i pole `interested` (liczba zainteresowanych → ocena `hot`) |
 | `pik` | `sources/pik.mjs` | pik.warszawa.pl, schema.org/Event | odrzucamy linki do widżetów osadzanych |
 | `kluby` | `sources/kluby.mjs` | własne czytniki: Sektor 6D, Progresja, Stodoła | nowy klub z schema.org/Event = wpis w `SITES` |
 
@@ -195,3 +195,18 @@ Schemat w `migrations/`. Najważniejsze tabele: `users`, `sessions` (sha256 toke
 4. **Więcej źródeł**: kolejne kluby (wpisy w `SITES`), piłka ręczna i hokej, TAURON Liga (patrz CLAUDE.md, dlaczego wyłączona).
 5. **Nominatim** (lokale w pobliżu) ma limit 1 zapytanie/s i politykę użycia dla małych serwisów; przy dużym ruchu — własna instancja albo płatne API map. Wyniki są w pamięci 7 dni.
 6. **README.md** jest częściowo historyczne — aktualny opis to ten plik i `CLAUDE.md`.
+7. **Miejsca bez dat** („Co robić dziś”: kina z repertuarem, lodowiska, karting, kręgle, escape roomy) — nie ma; potrzebna osobna baza miejsc (np. z OpenStreetMap) i źródło repertuarów kin.
+8. **Mniejsze pobieranie na start:** `events.json` ma ok. 6,7 MB (1,5 MB po kompresji) — do rozważenia podział na miasta.
+9. **Ranking z własnego ruchu:** ocena `hot` korzysta dziś z popularności w źródłach; dane o oglądanych wydarzeniach są w D1 (`worker/stats.js`) i można je dołożyć do oceny.
+10. **Mapa na telefonie:** karta miasta po pierwszym stuknięciu potrafi zasłonić punkt; brak drugiego poziomu przybliżenia (ulice i miejsca w mieście).
+
+## 11. Zmiany 23.11 – 15.12.2026 (szczegóły i nazwy funkcji w `CLAUDE.md`)
+
+- **Szybkość:** mniej elementów na kartach (`artFail`), pamięci dla dat i wyszukiwania, wydarzenia zapamiętane w przeglądarce (Cache API `plusone-events-1`) pokazywane od razu — na stronie i w aplikacji.
+- **Odświeżenie bez przeskoków:** animacja wejścia tylko przy zmianie ekranu (`#view.calm`), szkielet wczytywania w układzie gotowej strony (`homeSkeleton`), zarezerwowane miejsce na nagłówek, czcionki z `preload` i roczną pamięcią (`public/_headers`), świeże dane wchodzą po cichu.
+- **Strona główna:** wachlarz trzech plakatów w nagłówku, szybkie filtry, półki w kolejności Na topie → Już niedługo → Duże wydarzenia → Wyjdź z domu.
+- **Lista:** pasek kalendarza na 21 dni, chipy nowych kategorii (Aktywnie, Poznaj ludzi, Gry, Wycieczki).
+- **Mapa:** bąble miast ze zdjęciami, klik przybliża do województwa (`mapZoom`/`mapView`), treść strony do 1440 px.
+- **Krótkie tytuły na kartach** (`shortTitle`/`sn`) — pełny tytuł zostaje w danych i na stronie wydarzenia.
+- **Ranking:** `pipeline/lib/hot.mjs` liczy popularność (`interested`, liczba serwisów biletowych), podbija wyjścia do ludzi (`GOOUT`), obniża niszę (`NICHE`); `sorted()` układa dzień według oceny.
+- **Aplikacja:** karty bez powiększania przy dotknięciu (lekkie przygaszenie), te same poprawki szybkości i startu co strona; wygląd ekranów bez zmian.
