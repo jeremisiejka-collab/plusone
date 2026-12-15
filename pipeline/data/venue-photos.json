@@ -9355,6 +9355,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bydgsozcz_OB_wiosn%C4%85_10.jpg",
   "auto": "venue"
  },
+ "Ogród Dendrologiczny w Przelewicach|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/ogrod-dendrologiczny-w-przelewicach-szczecin.jpg",
+  "ratio": 1.499,
+  "author": "Kapitel",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Przelewice_palac_(1).jpg",
+  "auto": "venue"
+ },
  "Ogród Kreacji|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
   "ratio": 2.27,
@@ -13582,6 +13590,14 @@
   "author": "Szymon Staniec",
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
+ "Studio Tańca Adelante|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
   "auto": "city"
  },
  "Studio Tańca Anna Kowalska|Szczecin": {
