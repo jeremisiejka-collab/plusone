@@ -134,6 +134,7 @@ export function makeEvent(e) {
     image: e.image || null,
     description: clean(e.description, 600),
     links: [{ source: e.source, url: e.url, price: e.priceFrom ?? null }],
-    sources: [e.source]
+    sources: [e.source],
+    ...(e.interested > 0 ? { interested: e.interested } : {})   // ile osób kliknęło „zainteresowany” u źródła (allevents)
   };
 }

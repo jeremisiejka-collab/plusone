@@ -1401,9 +1401,13 @@ function surprise(){
   if(!list.length){ toast('Na razie nic nie wpadło — zajrzyj później', true); return; }
   haptic(14); sfxCoin(); openEvent(list[Math.floor(Math.random()*list.length)].id);
 }
+/* W każdym dniu najpierw najfajniejsze (ocena hot z pipeline/lib/hot.mjs: gwiazdy, duże sceny, ilu ludzi się interesuje),
+   potem zwykłe, na końcu nisza (zebrania klubów, wykłady…); w grupie po godzinie. Trwające wystawy zostają na początku. */
+const tier = e => e.hot>=6 ? 0 : e.hot>=1 ? 1 : 2;
 function sorted(arr){
   const a=[...arr];
   if(S.sort==='price') a.sort((x,y)=>(x.from??1e9)-(y.from??1e9));
+  else a.sort((x,y)=>(y.ongoing?1:0)-(x.ongoing?1:0) || cmpS(x.day,y.day) || tier(x)-tier(y) || cmpS(x.start,y.start));
   return a;
 }
 /* kategorie obecne w danym mieście, od najliczniejszej */
@@ -1503,9 +1507,10 @@ function upcomingPreview(events){
     if(!days.has(e.day)) days.set(e.day, []);
     days.get(e.day).push(e);
   }
-  return [...days.values()].slice(0,7).flatMap(day => day
-    .sort((a,b)=>Number(!!b.image&&!b.multi)-Number(!!a.image&&!a.multi)||cmpS(a.start,b.start))
-    .slice(0,3).sort((a,b)=>cmpS(a.start,b.start)));
+  // z każdego dnia trzy najlepiej oceniane (nisza z oceną poniżej 1 tylko wtedy, gdy nie ma nic innego)
+  return [...days.values()].slice(0,7).flatMap(day => { const good = day.filter(e=>e.hot>=1); return (good.length ? good : day)
+    .sort((a,b)=>Number(!!b.image&&!b.multi)-Number(!!a.image&&!a.multi)||(b.hot-a.hot)||cmpS(a.start,b.start))
+    .slice(0,3).sort((a,b)=>cmpS(a.start,b.start)); });
 }
 
 /* szybkie filtry na stronie głównej: jedno stuknięcie = lista z gotowym filtrem; liczba wydarzeń przy każdym */
@@ -1569,7 +1574,7 @@ const scHome = () => {
       soon.map((e,i)=>bigCard(e,i)).join('') + `<button class="rail-more" data-act="upcomingList">${ic('chevR',28)}<span>Więcej wydarzeń</span><span class="shelf-sub">Przejdź do pełnej listy</span></button>`, '', 'upcomingList')}
   ${(()=>{
     // wyjścia „na co dzień”: run cluby i biegi, treningi, spotkania towarzyskie, planszówki, wycieczki
-    const out = uniqNames(f.filter(e=>OUT_CATS.includes(e.cat) && e.image)).slice(0,14);
+    const out = uniqNames(f.filter(e=>OUT_CATS.includes(e.cat) && e.image && e.hot>=2.5).sort((a,b)=>cmpS(a.day,b.day) || (b.hot-a.hot) || cmpS(a.start,b.start))).slice(0,14);
     if(out.length<3) return '';
     const n = {}; f.forEach(e=>{ if(OUT_CATS.includes(e.cat)) n[e.cat]=(n[e.cat]||0)+1; });
     return shelf('Wyjdź z domu', 'Biegi, treningi, planszówki, wycieczki i spotkania z ludźmi',

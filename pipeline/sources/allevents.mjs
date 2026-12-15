@@ -33,8 +33,8 @@ const CATS = { parties: ['Clubs', 10, 4], music: [null, 6, 3], concerts: ['Conce
   running: ['Active', 2, 1], fitness: ['Active', 2, 1], yoga: ['Active', 1, 1], sports: ['Sport', 2, 1],
   meetups: ['Social', 2, 1], games: ['Games', 1, 1], hiking: ['Trips', 1, 1], 'trips-adventures': ['Trips', 1, 0] };
 // słowa do wyszukiwarki („bieganie”, „planszówki”…) dla nowych kategorii
-const CAT_TAGS = { running: ['bieganie', 'run club'], fitness: ['trening', 'fitness'], yoga: ['joga'], meetups: ['poznaj ludzi', 'spotkanie'],
-  games: ['gry', 'planszówki'], hiking: ['góry', 'wycieczka'], 'trips-adventures': ['wycieczka'] };
+const CAT_TAGS = { running: ['bieganie', 'run club'], fitness: ['trening', 'fitness'], yoga: ['joga'], meetups: ['towarzysko'],
+  games: ['gry', 'planszówki'], hiking: ['góry', 'wyjazd'], 'trips-adventures': ['wyjazd'] };   // bez słów z MEH w hot.mjs („wycieczka”, „spotkanie”) — obniżałyby ocenę całej kategorii
 // nie „wyjścia”: szkolenia, kursy, biznes, rekrutacje, religijne i senioralne — tych nie pokazujemy
 const JUNK = /szkoleni|\bkurs|webinar|konferencj|networking|rekrutac|\bpraca\b|career|training|workshop for business|seminar|seminari|biznes|business|\bwarsztat(y)? (dla firm|biznes)|discount group|bal seniora|seniorów|msza|trener|rekolekc|modlitw|egzamin|dzień otwarty|targi pracy|\bonline\b|zoom|masterclass|coaching|inwest|kryptowalut|mlm|nieruchomo|półkoloni|kolonie|nabożeństw|church|osteopat|instruktor|fizjoterap|dietetyk/i;
 const PER_RUN = 70;          // stron listy na przebieg (co godzinę) — pełny obieg w ok. 6,5 h
@@ -175,6 +175,7 @@ export default async function allevents() {
       category: cat === 'Other' ? guessCategory(e.title) === 'Other' ? 'Other' : guessCategory(e.title) : cat,
       tags: CAT_TAGS[e.cat] || [],
       image: e.image,
+      interested: e.interested,
       description: e.interested > 20 ? `${e.interested}+ osób zainteresowanych.` : '',
       url: e.link
     });

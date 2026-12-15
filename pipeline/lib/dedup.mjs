@@ -84,7 +84,8 @@ function merge(a, b) {
     image: p.image || q.image,
     description: p.description.length >= q.description.length ? p.description : q.description,
     links: [...p.links, ...q.links.filter(l => !p.links.some(x => x.url === l.url))],
-    sources: [...new Set([...p.sources, ...q.sources])]
+    sources: [...new Set([...p.sources, ...q.sources])],
+    ...(Math.max(p.interested || 0, q.interested || 0) ? { interested: Math.max(p.interested || 0, q.interested || 0) } : {})
   };
 }
 

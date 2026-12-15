@@ -1480,9 +1480,13 @@ function surprise(){
   if(!list.length){ toast('Na razie nic nie wpadło — zajrzyj później', true); return; }
   haptic(14); sfxCoin(); openEvent(list[Math.floor(Math.random()*list.length)].id);
 }
+/* W każdym dniu najpierw najfajniejsze (ocena hot z pipeline/lib/hot.mjs: gwiazdy, duże sceny, ilu ludzi się interesuje),
+   potem zwykłe, na końcu nisza (zebrania klubów, wykłady…); w grupie po godzinie. Trwające wystawy zostają na początku. */
+const tier = e => e.hot>=6 ? 0 : e.hot>=1 ? 1 : 2;
 function sorted(arr){
   const a=[...arr];
   if(S.sort==='price') a.sort((x,y)=>(x.from??1e9)-(y.from??1e9));
+  else a.sort((x,y)=>(y.ongoing?1:0)-(x.ongoing?1:0) || cmpS(x.day,y.day) || tier(x)-tier(y) || cmpS(x.start,y.start));
   return a;
 }
 /* kategorie obecne w danym mieście, od najliczniejszej */

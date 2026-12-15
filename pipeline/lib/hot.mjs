@@ -32,6 +32,13 @@ const TOP_HALLS = ['teatr wielki', 'opera narodowa', 'filharmonia narodowa', 'na
 // mniej "wyjściowe": targi, jedzenie, warsztaty, edukacja, wystawy stałe
 const MEH = /\b(food|targi|kiermasz|jarmark|warsztat|zwiedzani|wycieczk|spacer|kurs|szkoleni|konferencj|webinar|wyklad|wystawa|ekspozycj|spotkanie autorskie|kino|seans|bazar|giełd|gield|degustacj|mecz towarzyski)/;
 
+// nisza, na którą nie idzie się „na miasto”: zebrania klubów, kół i wydziałów, spotkania sąsiedzkie, wigilie uczelniane i firmowe,
+// czytelnie, kluby książki, spotkania autorskie, wykłady, dyżury. Wyjścia (run cluby, planszówki, karaoke, speed friending) tu nie trafiają.
+const NICHE = /\b(spotkanie (swiateczne |oplatkowe |noworoczne )?(klubu|kola|sekcji|czlonkow|stowarzyszenia|zarzadu|rady|grupy wsparcia)|klubu? [a-z]{2,5}\d{2,4}|powiat|wydzialow|ogolnouczelnian|uczelnian|sasiedzk|dla seniorow|zebranie|walne|oplatek|oplatkow|wigilia (firmowa|pracownicza|ogolno|wydzial|kola|klubu)|czytelni|klub ksiazki|klubu ksiazki|dyskusyjny klub|spotkanie autorskie|spotkanie z autor|promocja ksiazki|wyklad|prelekcj|seminarium|sympozjum|obrona|dyzur|konsultacje|dzien otwarty|rekrutacja|grupa wsparcia|msza|nabozenstw|rozaniec|studium biblijne)/;
+
+// typowe wyjścia „do ludzi”: na to się idzie, nawet gdy nikt nie kliknął „zainteresowany”
+const GOOUT = /\b(run ?club|runners|parkrun|bieg|biegamy|trail|hyrox|morsowani|speed ?(friending|dating)|slow dating|singl|integracj|poznaj|language (tables|exchange)|meet ?& ?speak|tandem|pub ?quiz|quiz|planszow|board ?games?|gry planszowe|karaoke|mafia|bingo|potancowk|salsa|bachata|kizomba|zouk|silent disco|open mic|jam session|lodowisk|lyzw|karting|kregl|bowling|scianka|wspinacz|escape room)/;
+
 const CAT = { Concerts: 3, Festivals: 3, Clubs: 2.5, Comedy: 2, Theatre: 2, Sport: 2, Family: 1, Active: 1.5, Social: 1.5, Games: 1, Trips: 0.5, Culture: 0.5, Other: 0 };
 
 export function hotScore(e) {
@@ -44,6 +51,16 @@ export function hotScore(e) {
   if (TOP_HALLS.some(v => venue.includes(v))) s += 3; // opera i najlepsze filharmonie — kultura wysoka na równi z dużymi koncertami
   if (e.priceFrom >= 150) s += 1;
   if (e.priceFrom >= 300) s += 1.5;
+  // ile osób naprawdę się tym interesuje (allevents) i w ilu serwisach biletowych to jest
+  const n = e.interested || 0;
+  const pop = n >= 2000 ? 6 : n >= 500 ? 4.5 : n >= 150 ? 3 : n >= 50 ? 2 : n >= 20 ? 1 : 0;
+  s += MEH.test(text) ? Math.min(pop, 2) : pop;   // targi i wielomiesięczne wystawy zbierają kliknięcia miesiącami — nie wypychamy ich na „Na topie”
+  const shops = new Set((e.sources || []).filter(x => x !== 'allevents')).size;
+  if (shops >= 2) s += 1;
+  if (shops >= 3) s += 1;
+  const title = fold(e.title);
+  if (NICHE.test(title) && n < 50) s -= 4;
+  else if (GOOUT.test(title)) s += 1.5;
   if (MEH.test(text)) s -= 4;
   // wielomiesięczne wystawy i "trwa do" — mniej pilne
   if (e.end && new Date(e.end) - new Date(e.start) > 7 * 864e5) s -= 2;
