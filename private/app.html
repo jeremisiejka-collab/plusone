@@ -34,6 +34,12 @@
 <meta property="og:description" content="Imprezy, koncerty, teatr i stand-up w Warszawie i całej Polsce. Codziennie aktualne.">
 <meta property="og:image" content="https://plusoneapp.pl/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/space-grotesk-latin-600-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/space-grotesk-latin-500-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/space-grotesk-latin-400-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/space-grotesk-latin-ext-600-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/space-grotesk-latin-ext-500-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/vendor/fonts/jetbrains-mono-latin-400-normal.woff2">
 <link rel="stylesheet" href="/vendor/fonts/fonts.css">
 <style>
 :root,.ds{
@@ -148,6 +154,7 @@ html.standalone #view [style*="top:52px"]{top:12px !important}
 #view{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;background:var(--bg);color:var(--t1);
   overscroll-behavior:contain}
 .pg{min-height:844px;animation:in .34s cubic-bezier(.2,.7,.3,1)}
+.calm .pg{animation:none}
 @media (max-width:760px){.pg{min-height:100dvh}}
 @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
@@ -331,7 +338,7 @@ html.standalone #view [style*="top:52px"]{top:12px !important}
 @keyframes slideB{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
 
 /* ---- skeleton ---- */
-.sk{background:linear-gradient(100deg,var(--surface-2) 30%,#1e1e25 50%,var(--surface-2) 70%);background-size:220% 100%;
+.sk{background:linear-gradient(100deg,var(--surface-2) 30%,rgba(var(--fg),.1) 50%,var(--surface-2) 70%);background-size:220% 100%;
   animation:shim 1.2s linear infinite;border-radius:12px}
 @keyframes shim{from{background-position:180% 0}to{background-position:-40% 0}}
 
@@ -552,17 +559,37 @@ function liveEvent(x){
   };
 }
 
+function applyLive(d){
+  for(let i=EVENTS.length-1;i>=0;i--) if(EVENTS[i].real) EVENTS.splice(i,1);
+  EVENTS.push(...d.events.map(liveEvent));
+  LIVE.cities = d.cities; LIVE.updatedAt = d.updatedAt; LIVE.sources = d.sources; LIVE.count = d.count; LIVE.geo = d.geo; LIVE.state = 'ok';
+  if(!LIVE.cities[S.city]) S.city = 'Warszawa';
+}
+/* Kolejne uruchomienie startuje od razu: najpierw wydarzenia zapamiętane w telefonie, świeże dociągamy w tle.
+   Świeże wchodzą po cichu przy następnym dotknięciu; od razu przerysowujemy tylko po przerwie dłuższej niż 6 h. */
 async function loadLive(){
+  const URL_ = '/data/events.json';
+  let store = null, shown = null;
+  try{ store = await caches.open('plusone-events-1'); }catch(e){}
+  if(store && LIVE.state!=='ok'){
+    try{ const hit = await store.match(URL_); if(hit){ applyLive(await hit.json()); shown = LIVE.updatedAt; S.dir = null; render(); } }catch(e){}
+  }
   try{
-    const r = await fetch('/data/events.json', {cache:'no-cache'});
+    const r = await fetch(URL_, {cache:'no-cache'});
     if(!r.ok) throw new Error(r.status);
+    const copy = store ? r.clone() : null;
     const d = await r.json();
-    for(let i=EVENTS.length-1;i>=0;i--) if(EVENTS[i].real) EVENTS.splice(i,1);
-    EVENTS.push(...d.events.map(liveEvent));
+    if(copy) store.put(URL_, copy).catch(()=>{});
+    if(shown && d.updatedAt===shown) return;
+    const stale = shown && Date.parse(d.updatedAt) - Date.parse(shown) > 6*3600e3;
+    applyLive(d);
+    if(shown){
+      const busy = document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
+      if(!stale || busy || !['home','list'].includes(S.screen) || $('#sheetwrap.on')) return;
+      const v = $('#view'), y = v.scrollTop; S.dir = null; render(); v.scrollTop = y; return;
+    }
     S._animOnce = true;
-    LIVE.cities = d.cities; LIVE.updatedAt = d.updatedAt; LIVE.sources = d.sources; LIVE.count = d.count; LIVE.geo = d.geo; LIVE.state = 'ok';
-    if(!LIVE.cities[S.city]) S.city = 'Warszawa';
-  }catch(e){ LIVE.state = 'error'; }
+  }catch(e){ if(shown) return; LIVE.state = 'error'; }
   render();
 }
 
@@ -1536,6 +1563,14 @@ const listRow = e => `
   <span style="color:var(--t3);display:flex">${ic('chevR',17)}</span>
 </div>`;
 
+/* Odkrywaj w trakcie wczytywania: te same klocki co gotowy ekran, żeby treść weszła w miejscu, bez przeskoku */
+const homeSkeleton = () => `
+  <div class="row pad" style="align-items:baseline;justify-content:space-between;padding-bottom:4px"><span class="h3">Na topie</span></div>
+  <div class="pad mono" style="padding-bottom:12px">Najfajniejsze najbliższe wydarzenia</div>
+  <div style="display:flex;gap:12px;overflow:hidden;padding:0 20px 28px" aria-hidden="true">
+    ${[0,1,2].map(()=>`<div style="flex:none;width:262px"><div class="sk" style="height:196px;border-radius:18px"></div>
+      <div class="col" style="padding:12px 2px 0;gap:8px"><div class="sk" style="height:15px;width:80%"></div><div class="sk" style="height:10px;width:50%"></div></div></div>`).join('')}
+  </div>`;
 const scHome = () => {
   const f = collapse(inCity());
   return `
@@ -1552,7 +1587,7 @@ const scHome = () => {
     </div>
   </div>
   ${liveBanner()?`<div class="pad">${liveBanner()}</div>`:''}
-  ${LIVE.state!=='ok' ? loadingBox() : f.length===0 ? `
+  ${LIVE.state==='loading' ? homeSkeleton() : LIVE.state!=='ok' ? loadingBox() : f.length===0 ? `
     <div class="pad col" style="gap:12px;padding-top:40px;align-items:flex-start">
       <span class="h3">Nic nie pasuje</span>
       <span class="body">Nie ma jeszcze nadchodzących wydarzeń w mieście ${esc(S.city)}. Sprawdź inne miasto.</span>
@@ -3090,6 +3125,9 @@ function render(){
   if(S.screen!=='scanpay') stopCam();
   $('#shell').classList.toggle('ds', DARK_SCREENS.includes(S.screen) && !walletSoon());
   const fn = walletSoon() ? scWalletSoon : (SCREENS[S.screen] || scHome);
+  // animacja wejścia tylko przy zmianie ekranu; filtry, dociągnięte dane i konto przerysowują bez ruchu
+  $('#view').classList.toggle('calm', S._shown===S.screen && !S.dir && !S._animOnce);
+  S._shown = S.screen;
   $('#view').innerHTML = fn();
   renderAppChrome();
   const pg = $('#view').firstElementChild;
