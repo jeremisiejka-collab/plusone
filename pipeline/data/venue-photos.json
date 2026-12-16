@@ -3136,6 +3136,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Europejska 33|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
+  "ratio": 1.805,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "city"
+ },
  "Event Hub Gdańsk (CH Osowa|Gdańsk": {
   "image": "https://plusoneapp.pl/img/obiekty/event-hub-gdansk-ch-osowa-gdansk.jpg",
   "ratio": 1.333,
