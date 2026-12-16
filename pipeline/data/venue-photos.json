@@ -3160,6 +3160,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "Expo|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/expo-krakow.jpg",
+  "ratio": 1.37,
+  "author": "Stanisław Rozpędzik",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:EXPO_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
  "FAMA Centrum Biblioteczno-Kulturalne|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -7475,6 +7483,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Lotnisko_Chopina_w_Warszawie_2018b.jpg",
   "auto": "venue"
+ },
+ "Loving Vege|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Lubicz 17 J|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/lubicz-17-j-krakow.jpg",
