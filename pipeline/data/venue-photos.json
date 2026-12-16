@@ -5751,6 +5751,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Kino_Atlantic_w_Warszawie_2019.jpg",
   "auto": "venue"
  },
+ "Kino Baśń|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Kino FORUM|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/kino-forum-bialystok.jpg",
   "ratio": 1.333,
@@ -9143,6 +9152,15 @@
   "query": "Warsaw skyline"
  },
  "Nora|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
+ "Novotel Warszawa Airport (UL. 1 Sierpnia 1|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
   "author": "Scotch Mist",
