@@ -62,7 +62,7 @@ public/                pliki statyczne (to, co widzi przeglądarka)
   data/venues.json     plany sal i stadionów (Capitol, PGE Narodowy, Legia)
   img/obiekty/         zdjęcia miejsc z Wikimedia Commons (autor i licencja w venue-photos.json)
   vendor/              biblioteki i czcionki trzymane u nas (Leaflet, jsQR, qrcode, Space Grotesk, JetBrains Mono)
-  admin/moduly/        moduły 3D (Mapa targów, Obiekty 3D) — patrz CLAUDE.md, nie edytować ręcznie
+  admin/moduly/        moduły 3D (Mapa targów, Obiekty 3D, salon-expo = EXPO XXI / Salon Edukacyjny 2027) — patrz CLAUDE.md, paczek nie edytować ręcznie
 private/app.html       aplikacja na telefon (podawana przez Worker tylko zalogowanym z dostępem)
 worker/
   index.js             router, konta, sesje, admin, poczta, proxy allevents, cron

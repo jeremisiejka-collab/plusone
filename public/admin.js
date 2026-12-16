@@ -247,9 +247,10 @@ function adminAct(cmd, p1, p2, a){
     case 'verifyCode': verifyCode(); return true;
     case 'codeBack': CODE.to=''; ACC.authErr=''; S.dir=null; render(); return true;
     case 'pwMode': ACC.pwMode = !ACC.pwMode; ACC.authErr=''; S.dir=null; render(); return true;
-    case 'expoLogin': { const k = MODS[p1] ? p1 : 'expo'; MODS[k].state=null; S.adminTab=k; S.afterAuth='admin';
+    case 'expoLogin': { const k = MODS[p1] ? p1 : 'expo'; MODS[k].state=null; S.adminTab = k==='salon' ? 'venues' : k; if(k==='salon') S.v3d='salon'; S.afterAuth='admin';
       if(inPreview()){ try{ sessionStorage.setItem('expoLogin',k); }catch(e){} previewEnd(); return true; } }
       ACC.authMode='admin'; ACC.authErr=''; go('auth'); return true;
+    case 'v3d': S.v3d = p1==='salon' ? 'salon' : 'venues'; render(); return true;
     case 'seatPlan': openSeatPlan(a.slice(9)); return true;
     case 'seatHall': VEN.hall = p1; VEN.sel = null; VEN.row=''; VEN.seat=''; VEN.zoom = false; S.dir=null; render(); return true;
     case 'seatZoom': VEN.zoom = !VEN.zoom; S.dir=null; render(); return true;
@@ -1492,11 +1493,15 @@ const scAdmin = () => {
 /* ---- Moduły 3D w iframe pod chronioną ścieżką /admin/moduly/: Mapa targów (paczka PLUS ONE EXPO) i Obiekty 3D (ten sam silnik) ---- */
 const MODS = {
   expo: { src:'/admin/moduly/expo-map/', title:'Mapa targów 3D', path:'mapa-targow', items:'stoisk' },
-  venues: { src:'/admin/moduly/venue-3d/', title:'Obiekty 3D', path:'obiekty-3d', items:'sektorów' }
+  venues: { src:'/admin/moduly/venue-3d/', title:'Obiekty 3D', path:'obiekty-3d', items:'sektorów' },
+  /* w zakładce Obiekty 3D obok stadionów: hala EXPO XXI na Salon Edukacyjny 2027 (własna mapa, public/admin/moduly/salon-expo/) */
+  salon: { src:'/admin/moduly/salon-expo/', title:'Obiekty 3D', path:'obiekty-3d', items:'stoisk', probe:'app.js' }
 };
+/* obiekty w zakładce Obiekty 3D: przełącznik nad mapą */
+const V3D_PICK = [['venues','Stadiony: PGE Narodowy, Legia'],['salon','EXPO XXI: Salon Edukacyjny 2027']];
 function expoCheck(m){
   if(m.state) return; m.state = 'checking';
-  fetch(m.src+'data.js', {cache:'no-store', credentials:'same-origin'})
+  fetch(m.src+(m.probe||'data.js'), {cache:'no-store', credentials:'same-origin'})
     .then(r=>{ m.state = r.status===403 || r.status===401 ? 'denied' : r.ok && (r.headers.get('Content-Type')||'').includes('javascript') ? 'ready' : 'missing'; })
     .catch(()=>{ m.state = 'missing'; }).finally(()=>{ S.dir=null; render(); });
 }
@@ -1513,12 +1518,17 @@ function sizeExpo(){
 }
 addEventListener('resize', () => requestAnimationFrame(sizeExpo));
 function adminExpoTab(key){
+  if(key==='venues'){ const pick = S.v3d==='salon' ? 'salon' : 'venues';
+    return `<div class="row" style="gap:8px;flex-wrap:wrap;margin-bottom:10px">${V3D_PICK.map(([k,l])=>`<button class="chip ${k===pick?'on':''}" data-act="v3d:${k}" aria-pressed="${k===pick}">${l}</button>`).join('')}</div>` + adminExpoBody(pick); }
+  return adminExpoBody(key);
+}
+function adminExpoBody(key){
   setTimeout(sizeExpo, 0);
   const m = MODS[key]; expoCheck(m);
   if(m.state==='checking' || !m.state) return loadingBox();
   if(m.state==='ready') return `<div class="expo-wrap ${typeof renderAppChrome==='function'?'in-app':''}"><iframe src="${m.src}index.html" title="${m.title}" class="expo-frame" allow="fullscreen" loading="lazy"></iframe></div>
     <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:10px"><a class="chip" href="${m.src}index.html" target="_blank" rel="noopener">Otwórz na pełnym ekranie</a></div>
-    <p class="mono" style="line-height:1.6;margin-top:10px">Lewy przycisk: przesuwanie · prawy i strzałki: obrót · scroll, + i −: przybliżenie · Escape: odznaczenie. Statusy ${m.items} są demonstracyjne; lista i notatki zapisują się w tej przeglądarce.${key==='venues'?' PGE Narodowy: sektory, loże i bramy z oficjalnej mapy; bary i toalety orientacyjnie.':''}</p>`;
+    <p class="mono" style="line-height:1.6;margin-top:10px">${key==='salon'?'':'Lewy przycisk: przesuwanie · prawy i strzałki: obrót · scroll, + i −: przybliżenie · Escape: odznaczenie. '}${key==='salon'?'Salon Edukacyjny 2027, EXPO XXI Hala 1: 122 stoiska, statusy z publicznego planu organizatora (stan 16.12.2026, 10:31). Lewy przycisk lub jeden palec: obrót · prawy lub dwa palce: przesuwanie · scroll: przybliżenie · klik w stoisko: szczegóły i trasa od wejścia · / : wyszukiwarka · Escape: odznaczenie.':`Statusy ${m.items} są demonstracyjne; lista i notatki zapisują się w tej przeglądarce.${key==='venues'?' PGE Narodowy: sektory, loże i bramy z oficjalnej mapy; bary i toalety orientacyjnie.':''}`}</p>`;
   if(m.state==='denied') return `<section class="dcard" style="max-width:640px"><header><h2>${m.title}</h2></header>
     <p class="dnote" style="margin:0">Mapa otwiera się tylko na <b style="color:var(--t1)">zalogowanym koncie administratora</b>${inPreview()?' — „Widok demo” działa bez logowania, więc mapy w nim nie ma':''}.</p>
     <p class="dnote">Zaloguj się adresem administratora i wróć do tej zakładki.</p>
