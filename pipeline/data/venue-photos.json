@@ -13214,6 +13214,14 @@
   "license": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Stadion_Radomiaka.jpg"
  },
+ "Stadion Zawisza Bydgoszcz|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Stadion im. Braci Czachorów|Radom": {
   "image": "https://plusoneapp.pl/img/obiekty/stadion-im-braci-czachorow-radom.jpg",
   "ratio": 1.501,
