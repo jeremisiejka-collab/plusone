@@ -14181,6 +14181,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Szkoła Podstawowa nr 31 w Gdyni|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Szkoła Podstawowa nr 81 w Gdańsku|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
   "ratio": 2.27,
