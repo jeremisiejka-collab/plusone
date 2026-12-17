@@ -7358,6 +7358,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Legia_Warszawa.png",
   "auto": "venue"
  },
+ "Lejdis Fitness Club|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Leniwa Zagroda|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -7977,6 +7985,14 @@
   "auto": "city"
  },
  "Mashroom|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
+ "Massolit Books & Cafe|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
   "author": "Ingo Mehling",
@@ -11976,6 +11992,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Reymonta 19|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/reymonta-19-krakow.jpg",
+  "ratio": 1.333,
+  "author": "Kamil Czaiński",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w,_Reymonta_4,_Wydzia%C5%82_Fizyki,_Astronomii_i_Informatyki_Stosowanej_UJ_przed_przebudow%C4%85_19.jpg",
+  "auto": "venue"
  },
  "Robotnicza 5 Wrocław|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
