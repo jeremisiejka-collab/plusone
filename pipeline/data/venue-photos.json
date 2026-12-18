@@ -850,6 +850,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Q132735039,_Krak%C3%B3w.jpg",
   "auto": "venue"
  },
+ "Berka Joselewicza 28|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Betel Klub|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -4016,6 +4024,14 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Sebastian_M%C3%BCnster,_Cosmographia-_Gda%C5%84sk,_Gniezno,_Pozna%C5%84,_Toru%C5%84.png",
   "auto": "venue"
+ },
+ "Gokis Kąty Wrocławskie|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
  },
  "Goleniowska 67|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
