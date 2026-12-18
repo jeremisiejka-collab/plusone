@@ -5479,6 +5479,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Lubin-Dialog-Arena-FlyRecord-2.jpg"
  },
+ "KIKA|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "KINO REGIS|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -11911,6 +11919,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Reformacka 3|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/reformacka-3-krakow.jpg",
+  "ratio": 1.606,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:UlicaReformacka-WidokNaP%C3%B3%C5%82nocnyWsch%C3%B3d-StareMiasto-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
  "Renoma|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/renoma-wroclaw.jpg",
   "ratio": 1.481,
@@ -16966,6 +16982,15 @@
   "query": "Warsaw skyline"
  },
  "stand-up lokal|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
+ "toMy Kawiarnia Warszawa|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
   "author": "Scotch Mist",
