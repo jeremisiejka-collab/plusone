@@ -5030,6 +5030,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "ICE Krakow Congress Centre|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "ICE Kraków Congress Centre|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/ice-krakow-congress-centre-krakow.jpg",
   "ratio": 1.191,
@@ -13761,6 +13769,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Stawowa,_WRO.jpg",
   "auto": "venue"
  },
+ "Stk 47 Warehouse / Pana Tadeusza 6|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Stk 47 Warehouse|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -15386,6 +15402,14 @@
   "author": "Uniwersal2022",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Uniwersytet_SWPS_w_Warszawie.jpg",
+  "auto": "venue"
+ },
+ "Uniwersytet Warszawski|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/uniwersytet-warszawski-warszawa.jpg",
+  "ratio": 1.475,
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Warszawa_Brama_Uniwersytet_Warszawski.jpg",
   "auto": "venue"
  },
  "Uniwersytet Wrocławski|Wrocław": {
