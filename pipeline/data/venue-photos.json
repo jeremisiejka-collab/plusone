@@ -2944,6 +2944,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Dom_XIX-XX_wiek,_Bia%C5%82ystok_ul_D%C4%85browskiego_22..JPG",
   "auto": "venue"
  },
+ "Dąbrowskiego 81|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/dabrowskiego-81-warszawa.jpg",
+  "ratio": 1.506,
+  "author": "Konrad Wąsik",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warszawa_ul._D%C4%85browskiego_-_panoramio_(1).jpg",
+  "auto": "venue"
+ },
  "Dąbrówka Poznań|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/dabrowka-poznan-poznan.jpg",
   "ratio": 1.333,
@@ -5737,6 +5745,15 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Katolickie Centrum Kultury Dobre Miejsce|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Katowice Miasto Ogrodów|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/katowice-miasto-ogrodow-katowice.jpg",
@@ -11362,6 +11379,14 @@
   "author": "autor nieznany",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Pomnik_Powsta%C5%84c%C3%B3w_Wlkp_Pozna%C5%84_detal.jpg",
+  "auto": "venue"
+ },
+ "Powstańców Śląskich 10|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/powstancow-slaskich-10-warszawa.jpg",
+  "ratio": 1.501,
+  "author": "Marek Mróz",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024-04_Katowice_pomnik_Powsta%C5%84c%C3%B3w_%C5%9Al%C4%85skich_(4).jpg",
   "auto": "venue"
  },
  "Powstańców Śląskich 95|Wrocław": {
