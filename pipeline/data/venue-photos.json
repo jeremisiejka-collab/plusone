@@ -1677,6 +1677,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Centrum Kultury Nowy Pafawag|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Centrum Kultury Podgórza - Klub Wola Duchacka|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -16164,6 +16172,14 @@
   "author": "Emptywords",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Legia_Warsaw_Stadium_aerial_2022.jpg",
+  "auto": "venue"
+ },
+ "Wojszyce|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/wojszyce-wroclaw.jpg",
+  "ratio": 1.408,
+  "author": "Julo",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Wojszyce-szkola.jpg",
   "auto": "venue"
  },
  "Wolna Wola Bar|Warszawa": {
