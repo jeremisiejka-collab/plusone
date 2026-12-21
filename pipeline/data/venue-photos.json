@@ -6787,6 +6787,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul._Kopernika_19_budynek_d._kuchni_szpitalnej_A-1541M_(2).jpg",
   "auto": "venue"
  },
+ "Kopiec Krakusa|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/kopiec-krakusa-krakow.jpg",
+  "ratio": 1.458,
+  "author": "Mach240390",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kopiec_Kraka-widok_z_po%C5%82udnia-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
  "Kornatka 137|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -11910,6 +11918,15 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Puławska 73/75|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Pyrzycki Dom Kultury|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -16732,6 +16749,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Zamek Królewski w Niepołomicach|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/zamek-krolewski-w-niepolomicach-krakow.jpg",
+  "ratio": 2.092,
+  "author": "Jakub Hałun",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zamek_w_Niepo%C5%82omicach_20131020_5946.jpg",
+  "auto": "venue"
+ },
  "Zamek Książąt Pomorskich w Szczecinie|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/zamek-ksiazat-pomorskich-w-szczecinie-szczecin.jpg",
   "ratio": 1.563,
@@ -17316,6 +17341,14 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Widok_na_krakowskie_przedmiescie_po_remoncie.jpg",
   "auto": "venue"
+ },
+ "ul.Dietla 75 Kraków|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "ul.Dąbrowskich 41|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
