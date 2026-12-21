@@ -3050,6 +3050,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "EXPO XXI|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/expo-xxi-warszawa.jpg",
+  "ratio": 1.693,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Warszawskie_Centrum_Expo_XXI_w_Warszawie.jpg",
+  "auto": "venue"
+ },
  "East Side Dance Academy|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -8735,6 +8743,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Plac_Mariacki_szkola.jpg",
   "auto": "venue"
+ },
+ "Moon Warsaw|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Morskie Oko 2|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/morskie-oko-2-warszawa.jpg",
