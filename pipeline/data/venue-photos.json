@@ -8550,6 +8550,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
+ "Miejsko-Gminny Ośrodek Kultury w Janowcu Wielkopolskim|Bydgoszcz": {
+  "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
+  "ratio": 3.422,
+  "author": "Pit1233",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Panorama_SM_Bydgoszcz_soft.jpg",
+  "auto": "city"
+ },
  "Mielżyńskiego 27/29|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/mielzynskiego-27-29-poznan.jpg",
   "ratio": 0.669,
@@ -15608,6 +15616,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Urząd Miasta Szczecin|Szczecin": {
+  "image": "https://plusoneapp.pl/img/obiekty/urzad-miasta-szczecin-szczecin.jpg",
+  "ratio": 1.335,
+  "author": "paciana",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Szczecin,_Urz%C4%85d_miasta_-_panoramio_(2).jpg",
+  "auto": "venue"
  },
  "Urząd Miejski Szczecin|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/urzad-miejski-szczecin-szczecin.jpg",
