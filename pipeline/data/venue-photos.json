@@ -246,6 +246,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
+ "Alchemia|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Ale Sztuka|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -889,6 +897,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Białobrzeska 5|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Białorus Hajnówka|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
@@ -6951,6 +6968,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Koński Jar|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/konski-jar-warszawa.jpg",
+  "ratio": 1.333,
+  "author": "Emptywords",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Konski_Jar_west_Warsaw_2022_aerial.jpg",
+  "auto": "venue"
+ },
  "Kościelna 32|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -7175,6 +7200,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Widok_na_krakowskie_przedmiescie_po_remoncie.jpg",
   "auto": "venue"
  },
+ "Krakowskie Przedmieście 68|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakowskie-przedmiescie-68-warszawa.jpg",
+  "ratio": 2.23,
+  "author": "Slawek L",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Widok_na_krakowskie_przedmiescie_po_remoncie.jpg",
+  "auto": "venue"
+ },
  "Krakow|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -7383,6 +7416,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Kufloteka - Craft Beer & Burger|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Kujawsko-Pomorska Arena Toruń|Toruń": {
   "image": "https://plusoneapp.pl/img/obiekty/kujawsko-pomorska-arena-torun-torun.jpg",
@@ -10890,6 +10932,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Pa%C5%82acPotockich-Fasada-WidokOdStronyParku-POL,_Krzeszowice.jpg",
   "auto": "venue"
  },
+ "Pałac Staszica w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/palac-staszica-w-warszawie-warszawa.jpg",
+  "ratio": 1.499,
+  "author": "Tilman2007",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warszawa,_ul._Nowy_%C5%9Awiat_72-74_20170517_001.jpg",
+  "auto": "venue"
+ },
  "Pałac Staszica|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/palac-staszica-warszawa.jpg",
   "ratio": 1.499,
@@ -13914,6 +13964,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "Stara Oranżeria w Łazienkach Krolewskich|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Stara Stolarnia|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
   "ratio": 0.75,
@@ -13944,6 +14003,14 @@
   "author": "Kapitel",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
+  "auto": "venue"
+ },
+ "Stare miasto|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/stare-miasto-warszawa.jpg",
+  "ratio": 3.026,
+  "author": "Kapitel",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warszawa_Stare_Miasto_(dron).jpg",
   "auto": "venue"
  },
  "Stargardzkie Centrum Kultury|Szczecin": {
@@ -14097,6 +14164,14 @@
   "author": "Raf24~commonswiki",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Stawowa,_WRO.jpg",
+  "auto": "venue"
+ },
+ "Stefana Czarnieckiego 51|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/stefana-czarnieckiego-51-warszawa.jpg",
+  "ratio": 0.75,
+  "author": "Loraine",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Che%C5%82m_liceum_dawne_seminarium_prawos%C5%82awne.jpg",
   "auto": "venue"
  },
  "Stk 47 Warehouse / Pana Tadeusza 6|Kraków": {
