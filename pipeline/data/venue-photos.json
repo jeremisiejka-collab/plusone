@@ -10681,6 +10681,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Parkowa 7|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
  "Parkowa|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/parkowa-wroclaw.jpg",
   "ratio": 1.506,
@@ -16997,6 +17005,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Polskie_Radio_Rzesz%C3%B3w_at_3_Zamkowa_Street_in_Rzesz%C3%B3w.jpg",
   "auto": "venue"
+ },
+ "Zamkowa Góra 5|Sopot": {
+  "image": "https://plusoneapp.pl/img/obiekty/sopot-sopot.jpg",
+  "ratio": 1.333,
+  "author": "Emptywords",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sopot_Molo_and_main_square_2024_aerial.jpg",
+  "auto": "city"
  },
  "Zamoyskiego 50|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/zamoyskiego-50-krakow.jpg",
