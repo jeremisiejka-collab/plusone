@@ -1806,6 +1806,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:POL_Swietochlowice_CKS-Zgoda.jpg",
   "auto": "venue"
  },
+ "Centrum Kultury|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
  "Centrum Prasowe Foksal CPF|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -5383,6 +5391,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Katowice-%C5%9Ar%C3%B3dmie%C5%9Bcie_N_-_ul._Sobieskiego_(2).jpg",
   "auto": "venue"
+ },
+ "Jana Kazimierza 17|Gdynia": {
+  "image": "https://plusoneapp.pl/img/obiekty/gdynia-gdynia.jpg",
+  "ratio": 2.27,
+  "author": "Stanisław Węsławski",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
  },
  "Jana Kochanowskiego 4|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/jana-kochanowskiego-4-wroclaw.jpg",
