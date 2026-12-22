@@ -197,6 +197,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bydgoszcz,_Akademia_Muzyczna_-_fotopolska.eu_(330834).jpg",
   "auto": "venue"
  },
+ "Akademia Przyjemności|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Akademia Tańca Tomasza Potockiego|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -1831,6 +1839,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
+ "Centrum Odkrycie|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Centrum Prasowe Foksal CPF|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -2249,6 +2265,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:20200826_Cricoteka_w_Krakowie_1819_1345.jpg",
   "auto": "venue"
+ },
+ "CrossFit Black Star|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
  },
  "Cukrownia Żnin|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
@@ -10215,6 +10239,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Ossolineum / ZNiO|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Ostoja 10|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -11467,6 +11499,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Polskie Radio Wrocław|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/polskie-radio-wroclaw-wroclaw.jpg",
+  "ratio": 1.333,
+  "author": "Diana Łanda",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw-Polskie_Radio.jpg",
+  "auto": "venue"
+ },
  "Pomnik Jana Kilińskiego w Warszawie|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/pomnik-jana-kilinskiego-w-warszawie-warszawa.jpg",
   "ratio": 0.75,
@@ -11900,6 +11940,14 @@
   "query": "Warsaw skyline"
  },
  "Przed·Pokój H13 - Centrum Aktywności Lokalnej na Przedmieściu Świdnickim|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
+ "Przejście Dialogu|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
   "author": "Jar.ciurus",
@@ -12633,6 +12681,14 @@
   "auto": "city"
  },
  "Ruska 47/48a|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
+ "Ruska 51B/317|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
   "author": "Jar.ciurus",
@@ -14342,6 +14398,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Studencka 6/8|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/studencka-6-8-krakow.jpg",
+  "ratio": 1.544,
+  "author": "Zygmunt Put",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Studencka_street,_view_from_E,_Krak%C3%B3w,_Poland.jpg",
+  "auto": "venue"
  },
  "Studio Chaos Wilda|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
