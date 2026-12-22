@@ -12165,6 +12165,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:UlicaRakowicka-WidokNaPo%C5%82udnie-POL,_Krak%C3%B3w.jpg",
   "auto": "venue"
  },
+ "Rakowiecka 21|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/rakowiecka-21-warszawa.jpg",
+  "ratio": 1.494,
+  "author": "Adrian Grycuk",
+  "license": "CC BY 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Rakowiecka_w_Warszawie_2026a.jpg",
+  "auto": "venue"
+ },
  "Ramona Bar|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -17050,6 +17058,14 @@
   "author": "Ingo Mehling",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
+ "Zielony Kompleks Dwór OSTOYA Jasionka 1A|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
   "auto": "city"
  },
  "Zimin|Poznań": {
