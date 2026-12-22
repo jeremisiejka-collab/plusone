@@ -11151,6 +11151,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "Pierwszy Taniec Warszawa by Dancebook|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Pieśniarze|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -13674,6 +13683,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
+ },
+ "Smoleńsk 20/2|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/smolensk-20-2-krakow.jpg",
+  "ratio": 1.48,
+  "author": "Zygmunt Put",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Smole%C5%84sk_street,_Krak%C3%B3w,_Poland.jpg",
+  "auto": "venue"
  },
  "Smolna 38|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/smolna-38-warszawa.jpg",
