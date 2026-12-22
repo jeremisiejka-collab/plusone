@@ -7540,6 +7540,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "LOSIR Luboń|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
  "La Casa del Habano Kraków|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -11231,6 +11239,14 @@
   "author": "KazimierzP",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w,_Rynek_Linia_A-B_-_fotopolska.eu_(338618).jpg",
+  "auto": "city"
+ },
+ "Plaża Kamińsko|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
  "Plaża Poniatówka|Warszawa": {
@@ -17924,6 +17940,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw,_ul._Ba%C5%82uckiego_2020-11-19_32,_ul._Ko%C5%9Bciuszki,_ul._%C5%81%C4%85kowa.jpg",
   "auto": "venue"
  },
+ "ładne rzeczy - Pracownia Ekonomii Społecznej|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
  "ŚWIDNICA rynek z tradycjami|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -17979,6 +18003,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Parafia_MATKI_BO%C5%BBEJ_NIEUSTAJ%C4%84CEJ_POMOCY_i_%C5%9AW._PIOTRA_RYBAKA_03.jpg",
   "auto": "venue"
+ },
+ "Św. Marcin 31/1a|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
  },
  "Św. Marcin 80/82|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/sw-marcin-80-82-poznan.jpg",
