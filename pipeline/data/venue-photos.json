@@ -8418,6 +8418,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Master Lech Sport Bar|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
  "Masyw Ślęży|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/masyw-slezy-wroclaw.jpg",
   "ratio": 1.333,
