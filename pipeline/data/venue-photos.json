@@ -1483,6 +1483,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
  },
+ "CH Biała|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "CH Helios Os. Sloneczne|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -8829,6 +8837,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Miejski_O%C5%9Brodek_Kultury_1.jpg",
   "auto": "venue"
  },
+ "Miejskie Centrum Kultury w Leżajsku|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
  "Miejskie Zakłady Autobusowe Warszawa|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/miejskie-zaklady-autobusowe-warszawa-warszawa.jpg",
   "ratio": 1.535,
@@ -10103,6 +10119,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bydgsozcz_OB_wiosn%C4%85_10.jpg",
   "auto": "venue"
  },
+ "Ogród Botaniczny PAN w Powsinie - Botanical Garden in Powsin Warsaw|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Ogród Botaniczny Uniwersytetu im. Adama Mickiewicza w Poznaniu - oficjalna strona|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
@@ -11028,6 +11053,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Pozna%C5%84,_pawilon_%22Polska_za_Granic%C4%85%22,_ob._biblioteka_Akademii_Medycznej,_1929_01.JPG",
   "auto": "venue"
+ },
+ "Pawła Suzina 6|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Pałac Branickich w Białymstoku|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/palac-branickich-w-bialymstoku-bialystok.jpg",
