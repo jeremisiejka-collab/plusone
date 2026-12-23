@@ -3133,6 +3133,14 @@
   "auto": "city",
   "query": "Warsaw skyline"
  },
+ "Dzwon Pokoju i Przyjaźni Między Narodami|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/dzwon-pokoju-i-przyjazni-miedzy-narodami-poznan.jpg",
+  "ratio": 0.75,
+  "author": "Radomil talk 13:10, 26 March 2007 (UTC)",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dzwon_Pokoju_Pozna%C5%84_RB1.JPG",
+  "auto": "venue"
+ },
  "Dąbrowskiego 12 A|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/dabrowskiego-12-a-bialystok.jpg",
   "ratio": 1.333,
@@ -14611,6 +14619,14 @@
   "author": "Stanisław Węsławski",
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
+  "auto": "city"
+ },
+ "Stowarzyszenie Klanza Poznań|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
  "Stradomska 12/14|Kraków": {
