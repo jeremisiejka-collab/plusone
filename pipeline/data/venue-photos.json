@@ -12275,6 +12275,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Szczecin_Stare_Miasto_dron_(1).jpg",
   "auto": "city"
  },
+ "Prywatna Żeńska Szkoła im. Cecylii Plater-Zyberkówny w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/prywatna-zenska-szkola-im-cecylii-plater-zyberkowny-w-warszawie-warsza.jpg",
+  "ratio": 1.116,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Zesp%C3%B3%C5%82_Szk%C3%B3%C5%82_im._Cecylii_Plater-Zyberk%C3%B3wny_w_Warszawie_2021.jpg",
+  "auto": "venue"
+ },
  "Prywatne Szkoły im. Cecylii Plater-Zyberkówny|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -12669,6 +12677,14 @@
  },
  "Rajska 24|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/rajska-24-krakow.jpg",
+  "ratio": 1.874,
+  "author": "Mach240390",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:UlicaRajska-WidokNaWsch%C3%B3d-Piasek-POL,_Krak%C3%B3w.jpg",
+  "auto": "venue"
+ },
+ "Rajska 3|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/rajska-3-krakow.jpg",
   "ratio": 1.874,
   "author": "Mach240390",
   "license": "CC BY 4.0",
