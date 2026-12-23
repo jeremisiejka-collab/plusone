@@ -6266,6 +6266,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Plac_Wilsona_i_Kino_Wis%C5%82a_lata_60.jpg",
   "auto": "venue"
  },
+ "Kino za Rogiem Café Rzeszów|Rzeszów": {
+  "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
+  "ratio": 0.75,
+  "author": "SuperGlob",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Stare_Miasto,_pomnik_Tadeusza_Nalepy.jpg",
+  "auto": "city"
+ },
  "Kino Światowid|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/kino-swiatowid-katowice.jpg",
   "ratio": 1.333,
@@ -10615,6 +10623,15 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Paradox Cafe sci-fi & fantasy asylum|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Parafia Chrystusa Odkupiciela|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/parafia-chrystusa-odkupiciela-poznan.jpg",
@@ -17959,6 +17976,15 @@
   "auto": "venue"
  },
  "underiolo|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
+ "w Polsce i na świecie|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
   "author": "Scotch Mist",
