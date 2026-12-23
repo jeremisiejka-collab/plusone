@@ -14133,6 +14133,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok._Spodki.jpg",
   "auto": "venue"
  },
+ "Sportowy Reyon|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
  "Spółdzielnia Ogniwo|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
   "ratio": 2.706,
@@ -15076,6 +15084,14 @@
   "auto": "city"
  },
  "Szamarzewskiego 13/15 lokal2|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
+  "ratio": 1.333,
+  "author": "Radomil",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Szamarzewskiego 89C|Poznań": {
   "image": "https://plusoneapp.pl/img/obiekty/poznan-poznan.jpg",
   "ratio": 1.333,
   "author": "Radomil",
@@ -18448,6 +18464,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
+ },
+ "Środa Wlkp|Poznań": {
+  "image": "https://plusoneapp.pl/img/obiekty/sroda-wlkp-poznan.jpg",
+  "ratio": 1.501,
+  "author": "Danuta B.",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Linia_kolejowa_(Pozna%C5%84_Kobylepole_W%C4%85skotorowy)_%C5%9Aroda_Wlkp._Miasto_-_Zaniemy%C5%9Bl_-_fotopolska.eu_(104672).jpg",
+  "auto": "venue"
  },
  "Śródmieście (Gdynia)|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/srodmiescie-gdynia-gdynia.jpg",
