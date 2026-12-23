@@ -1393,6 +1393,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Katowice_-_Rynek_7.jpg",
   "auto": "city"
  },
+ "Butelkownia|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Bydgoskie Centrum Sztuki|Bydgoszcz": {
   "image": "https://plusoneapp.pl/img/obiekty/bydgoszcz-bydgoszcz.jpg",
   "ratio": 3.422,
@@ -2004,6 +2013,15 @@
   "auto": "city"
  },
  "Centrum na Pięknej|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
+ "Centrum ŁOWICKA|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
   "author": "Scotch Mist",
@@ -6056,6 +6074,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Badeni_Palace,_7-9_Pijarska_street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
   "auto": "venue"
+ },
+ "Kawiarnia MOCna! - Kawa Specialty|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Kawiarnia Mleko Uciekło|Białystok": {
   "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
@@ -10754,6 +10780,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-kosc_NMP_Krolowej_Pokoju.jpg",
   "auto": "venue"
  },
+ "Parafia Wniebowstąpienia Pańskiego w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/parafia-wniebowstapienia-panskiego-w-warszawie-warszawa.jpg",
+  "ratio": 1.702,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Wniebowst%C4%85pienia_Pa%C5%84skiego_w_Warszawie_Ursyn%C3%B3w_2021.jpg",
+  "auto": "venue"
+ },
  "Parafia pw. Trójcy Przenajświętszej w Głogowie Małopolskim|Rzeszów": {
   "image": "https://plusoneapp.pl/img/obiekty/rzeszow-rzeszow.jpg",
   "ratio": 0.75,
@@ -15230,6 +15264,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
  },
+ "Szyszka Chmielu|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Sławkowska 11|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/slawkowska-11-krakow.jpg",
   "ratio": 1.586,
@@ -17664,6 +17707,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Ulica_Z%C4%85bkowska_przy_Targowej_2020.jpg",
   "auto": "venue"
+ },
+ "Ząbkowska 23/25 lok. 9 (od Markowskiej)|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Złota 44|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/zlota-44-warszawa.jpg",
