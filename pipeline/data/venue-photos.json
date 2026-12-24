@@ -16,6 +16,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Panorama_miasta_Ostr%C3%B3w_Wielkopolski.jpg",
   "auto": "city"
  },
+ "A100 Cafe|Białystok": {
+  "image": "https://plusoneapp.pl/img/obiekty/bialystok-bialystok.jpg",
+  "ratio": 1.501,
+  "author": "Szymon Staniec",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_Rynek_Ko%C5%9Bciuszki.jpg",
+  "auto": "city"
+ },
  "A2 - Centrum Koncertowe|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -1325,6 +1333,15 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Warzelniaa_Warszawskie_Zak%C5%82ady_Piwowarskie_lata_70..jpg",
   "auto": "venue"
+ },
+ "Bubble L'arte|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Budryka 4|Kraków": {
   "image": "https://plusoneapp.pl/img/obiekty/budryka-4-krakow.jpg",
@@ -5554,6 +5571,14 @@
   "author": "Adrian Tync",
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Biblioteka_Jagiello%C5%84ska_2023.jpg",
+  "auto": "venue"
+ },
+ "Jagiellońska 13|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/jagiellonska-13-warszawa.jpg",
+  "ratio": 1.928,
+  "author": "Adrian Grycuk",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulica_Jagiello%C5%84ska_przy_Stefana_Okrzei_w_Warszawie.JPG",
   "auto": "venue"
  },
  "Jagiellońska 39-47|Bydgoszcz": {
