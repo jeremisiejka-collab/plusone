@@ -2463,6 +2463,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
   "auto": "city"
  },
+ "Czarny Kot Klub|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
+  "ratio": 1.711,
+  "author": "Jar.ciurus",
+  "license": "CC BY-SA 3.0 pl",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
  "Czasoprzestrzeń|Wrocław": {
   "image": "https://plusoneapp.pl/img/obiekty/tutaj-mwk-wroclaw.jpg",
   "ratio": 1.711,
@@ -3725,6 +3733,14 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:St._Florian%27s_Gate,_view_from_S,_Pijarska_street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
   "auto": "venue"
+ },
+ "Focus Hotels (Premium Kraków)|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
  },
  "Focus building|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/focus-building-warszawa.jpg",
@@ -6803,6 +6819,15 @@
   "source": "https://commons.wikimedia.org/wiki/File:Bydgoszcz_M%C3%B3zg_2019.jpg",
   "auto": "venue"
  },
+ "Klub Nugat SM \"Na Skraju\"|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
+ },
  "Klub PODWÓRKO.art / Scena UCHO|Gdynia": {
   "image": "https://plusoneapp.pl/img/obiekty/klub-podworko-art-scena-ucho-gdynia.jpg",
   "ratio": 2.27,
@@ -8163,6 +8188,14 @@
   "author": "Jar.ciurus",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
+ "Lokah Yoga Studio Kraków|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Lokum Stonewall|Poznań": {
@@ -11332,6 +11365,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_2024_281_Krzysztofory_Palace_-_Portico_Clock.jpg",
   "auto": "venue"
  },
+ "Pałac Królewski we Wrocławiu|Wrocław": {
+  "image": "https://plusoneapp.pl/img/obiekty/palac-krolewski-we-wroclawiu-wroclaw.jpg",
+  "ratio": 1.062,
+  "author": "Andrzej Gondek",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw_Palace_2009.jpg",
+  "auto": "venue"
+ },
  "Pałac Kultury i Nauki Sala Starzyńskiego|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -11485,6 +11526,15 @@
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia-centrum.jpg",
   "auto": "city"
+ },
+ "Piaseczno - Górki Szymona - Zimne Doły|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Piaseczno Rynek|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
