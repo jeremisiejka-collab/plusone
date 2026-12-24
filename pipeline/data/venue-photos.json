@@ -132,6 +132,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gdynia,_Abrahama_41_-_fotopolska.eu_(231467).jpg",
   "auto": "venue"
  },
+ "Adama Mickiewicza 26|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/adama-mickiewicza-26-krakow.jpg",
+  "ratio": 0.667,
+  "author": "Lestat (Jan Mehlich)",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_-_Pomnik_Mickiewicza_01.JPG",
+  "auto": "venue"
+ },
  "Adamskiego 11|Katowice": {
   "image": "https://plusoneapp.pl/img/obiekty/katowice-katowice.jpg",
   "ratio": 0.667,
@@ -1929,6 +1937,14 @@
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:MOSiRZielonaGora.jpg"
  },
+ "Centrum Serenada|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/centrum-serenada-krakow.jpg",
+  "ratio": 1.4,
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Centrum_Serenada,_Krak%C3%B3w,_2024,_09.jpg",
+  "auto": "venue"
+ },
  "Centrum Sportowo-Rehabilitacyjne Warszawski Uniwersytet Medyczny|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
   "ratio": 1.504,
@@ -2316,6 +2332,14 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
   "auto": "city"
+ },
+ "Com-Com Zone Nowa Huta|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/com-com-zone-nowa-huta-krakow.jpg",
+  "ratio": 1.333,
+  "author": "Dwxn",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20260323_150728_Com_Com_Zone_Nowa_Huta,_Krak%C3%B3w_01.jpg",
+  "auto": "venue"
  },
  "Community Cup|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
@@ -5721,6 +5745,14 @@
   "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
+ "Jazz Rock Cafe|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
+  "auto": "city"
+ },
  "Jazzment Klub|Szczecin": {
   "image": "https://plusoneapp.pl/img/obiekty/szczecin-szczecin.jpg",
   "ratio": 1.805,
@@ -6889,6 +6921,14 @@
   "author": "Radomil",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Komisariat_Pozna%C5%84-Stare_Miasto_RB1.JPG",
+  "auto": "city"
+ },
+ "Klub Vavavoom|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "Klub Wedrowki|Wrocław": {
@@ -8539,6 +8579,14 @@
   "author": "Jar.ciurus",
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Wroclaw-_Kosciol_sw._Elzbiety.jpg",
+  "auto": "city"
+ },
+ "Mash Room|Kraków": {
+  "image": "https://plusoneapp.pl/img/obiekty/krakow-krakow.jpg",
+  "ratio": 2.706,
+  "author": "Ingo Mehling",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Downtown_from_balloon_-_2.jpg",
   "auto": "city"
  },
  "MashRoom|Kraków": {
@@ -10852,6 +10900,14 @@
   "author": "LoMit",
   "license": "CC BY 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_Kr%C3%B3lowej_Polski_-_front.jpg",
+  "auto": "venue"
+ },
+ "Parafia Matki Bożej Wspomożycielki Wiernych w Warszawie|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/parafia-matki-bozej-wspomozycielki-wiernych-w-warszawie-warszawa.jpg",
+  "ratio": 1.667,
+  "author": "Wojciech Bieńkowski",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warszawa_Chomicz%C3%B3wka,_ko%C5%9Bci%C3%B3%C5%82_MB_Wspomo%C5%BCycielki_Wiernych.jpg",
   "auto": "venue"
  },
  "Parafia Najświętszego Serca Jezusa i św. Floriana w Poznaniu|Poznań": {
@@ -16662,6 +16718,15 @@
   "license": "CC BY-SA 3.0 pl",
   "source": "https://commons.wikimedia.org/wiki/File:Warsaw_Spire_2019.jpg",
   "auto": "venue"
+ },
+ "Warszawa Al. Solidarności 155|Warszawa": {
+  "image": "https://plusoneapp.pl/img/obiekty/warszawa-warszawa.jpg",
+  "ratio": 1.504,
+  "author": "Scotch Mist",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Warsaw_2023_039_Palace_Cathedral_Skyline.jpg",
+  "auto": "city",
+  "query": "Warsaw skyline"
  },
  "Warszawa Główna|Warszawa": {
   "image": "https://plusoneapp.pl/img/obiekty/warszawa-glowna-warszawa.jpg",
